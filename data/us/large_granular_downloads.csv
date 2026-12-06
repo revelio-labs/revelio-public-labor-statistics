@@ -1,0 +1,5 @@
+status,cat,fn,url,bytes
+too_large,employment,employment_all_granularities.csv,https://info0.s3.us-east-2.amazonaws.com/rpls/202611/employment/employment_all_granularities.csv,118381881
+too_large,hiring_and_attrition,hiring_and_attrition_by_sector_occupation_state.csv,https://info0.s3.us-east-2.amazonaws.com/rpls/202611/hiring_attrition/hiring_and_attrition_by_sector_occupation_state.csv,212670227
+too_large,job_openings,postings_by_sector_occupation_state.csv,https://info0.s3.us-east-2.amazonaws.com/rpls/202611/postings/postings_by_sector_occupation_state.csv,118887030
+too_large,salaries,salaries_all_granularities.csv,https://info0.s3.us-east-2.amazonaws.com/rpls/202611/salaries/salaries_all_granularities.csv,130182648

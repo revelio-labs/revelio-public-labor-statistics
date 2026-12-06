@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Revelio Public Labor Statistics (RPLS) in academic research, journalism, or modeling, please cite it as below."
+title: "Revelio Public Labor Statistics (RPLS): US & Global Monthly Labor Market Indicators"
+type: dataset
+authors:
+  - name: "Revelio Labs"
+    website: "https://www.reveliolabs.com"
+repository: "https://github.com/revelio-labs/revelio-public-labor-statistics"
+url: "https://www.reveliolabs.com/public-labor-statistics"
+license: CC-BY-4.0
+version: "2026.11"
+date-released: "2026-12-06"
+keywords:
+  - labor market
+  - employment
+  - job postings
+  - salaries
+  - layoffs
+  - macroeconomics
+  - workforce intelligence
+  - Revelio Labs

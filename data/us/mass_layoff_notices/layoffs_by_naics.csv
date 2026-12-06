@@ -1,0 +1,1075 @@
+month,naics2d_code,naics2d_name,num_employees_notified,num_notices_issued,num_employees_laidoff
+2021-02,11,"Agriculture, Forestry, Fishing and Hunting",137.0,2.0,62.0
+2021-03,11,"Agriculture, Forestry, Fishing and Hunting",334.0,1.0,448.0
+2021-04,11,"Agriculture, Forestry, Fishing and Hunting",160.0,2.0,75.0
+2021-06,11,"Agriculture, Forestry, Fishing and Hunting",925.0,2.0,160.0
+2021-07,11,"Agriculture, Forestry, Fishing and Hunting",576.0,3.0,0.0
+2021-08,11,"Agriculture, Forestry, Fishing and Hunting",0.0,0.0,486.0
+2021-09,11,"Agriculture, Forestry, Fishing and Hunting",181.0,1.0,0.0
+2021-10,11,"Agriculture, Forestry, Fishing and Hunting",91.0,2.0,1100.0
+2021-11,11,"Agriculture, Forestry, Fishing and Hunting",0.0,0.0,181.0
+2021-12,11,"Agriculture, Forestry, Fishing and Hunting",0.0,0.0,6.0
+2022-01,11,"Agriculture, Forestry, Fishing and Hunting",228.0,2.0,0.0
+2022-03,11,"Agriculture, Forestry, Fishing and Hunting",0.0,0.0,78.0
+2022-04,11,"Agriculture, Forestry, Fishing and Hunting",317.0,3.0,285.0
+2022-05,11,"Agriculture, Forestry, Fishing and Hunting",144.0,2.0,0.0
+2022-06,11,"Agriculture, Forestry, Fishing and Hunting",80.0,1.0,262.0
+2022-07,11,"Agriculture, Forestry, Fishing and Hunting",64.0,2.0,102.0
+2022-08,11,"Agriculture, Forestry, Fishing and Hunting",110.0,2.0,152.0
+2022-09,11,"Agriculture, Forestry, Fishing and Hunting",53.0,1.0,64.0
+2022-12,11,"Agriculture, Forestry, Fishing and Hunting",18.0,1.0,53.0
+2023-01,11,"Agriculture, Forestry, Fishing and Hunting",47.0,1.0,18.0
+2023-02,11,"Agriculture, Forestry, Fishing and Hunting",368.0,4.0,0.0
+2023-03,11,"Agriculture, Forestry, Fishing and Hunting",69.0,2.0,47.0
+2023-04,11,"Agriculture, Forestry, Fishing and Hunting",0.0,0.0,355.0
+2023-05,11,"Agriculture, Forestry, Fishing and Hunting",27.0,1.0,212.0
+2023-06,11,"Agriculture, Forestry, Fishing and Hunting",93.0,1.0,0.0
+2023-07,11,"Agriculture, Forestry, Fishing and Hunting",292.0,7.0,0.0
+2023-08,11,"Agriculture, Forestry, Fishing and Hunting",99.0,5.0,45.0
+2023-09,11,"Agriculture, Forestry, Fishing and Hunting",0.0,0.0,224.0
+2023-10,11,"Agriculture, Forestry, Fishing and Hunting",176.0,4.0,112.0
+2023-11,11,"Agriculture, Forestry, Fishing and Hunting",611.0,3.0,0.0
+2023-12,11,"Agriculture, Forestry, Fishing and Hunting",11.0,1.0,176.0
+2024-01,11,"Agriculture, Forestry, Fishing and Hunting",249.0,5.0,752.0
+2024-02,11,"Agriculture, Forestry, Fishing and Hunting",211.0,3.0,11.0
+2024-03,11,"Agriculture, Forestry, Fishing and Hunting",0.0,0.0,68.0
+2024-04,11,"Agriculture, Forestry, Fishing and Hunting",455.0,7.0,301.0
+2024-05,11,"Agriculture, Forestry, Fishing and Hunting",216.0,1.0,0.0
+2024-06,11,"Agriculture, Forestry, Fishing and Hunting",111.0,4.0,445.0
+2024-07,11,"Agriculture, Forestry, Fishing and Hunting",169.0,2.0,0.0
+2024-08,11,"Agriculture, Forestry, Fishing and Hunting",0.0,0.0,350.0
+2024-09,11,"Agriculture, Forestry, Fishing and Hunting",623.0,2.0,104.0
+2024-10,11,"Agriculture, Forestry, Fishing and Hunting",235.0,3.0,132.0
+2024-11,11,"Agriculture, Forestry, Fishing and Hunting",309.0,4.0,311.0
+2024-12,11,"Agriculture, Forestry, Fishing and Hunting",131.0,5.0,788.0
+2025-01,11,"Agriculture, Forestry, Fishing and Hunting",111.0,3.0,109.0
+2025-02,11,"Agriculture, Forestry, Fishing and Hunting",26.0,1.0,48.0
+2025-03,11,"Agriculture, Forestry, Fishing and Hunting",1.0,1.0,23.0
+2025-04,11,"Agriculture, Forestry, Fishing and Hunting",44.0,1.0,0.0
+2025-05,11,"Agriculture, Forestry, Fishing and Hunting",0.0,0.0,70.0
+2025-06,11,"Agriculture, Forestry, Fishing and Hunting",697.0,4.0,21.0
+2025-07,11,"Agriculture, Forestry, Fishing and Hunting",92.0,2.0,1.0
+2025-08,11,"Agriculture, Forestry, Fishing and Hunting",138.0,2.0,11.0
+2025-09,11,"Agriculture, Forestry, Fishing and Hunting",994.0,4.0,749.0
+2025-10,11,"Agriculture, Forestry, Fishing and Hunting",582.0,7.0,1426.0
+2025-11,11,"Agriculture, Forestry, Fishing and Hunting",1351.0,4.0,1302.0
+2025-12,11,"Agriculture, Forestry, Fishing and Hunting",331.0,4.0,257.0
+2026-01,11,"Agriculture, Forestry, Fishing and Hunting",1.0,1.0,180.0
+2026-02,11,"Agriculture, Forestry, Fishing and Hunting",34.0,3.0,240.0
+2026-03,11,"Agriculture, Forestry, Fishing and Hunting",556.0,15.0,0.0
+2026-04,11,"Agriculture, Forestry, Fishing and Hunting",128.0,4.0,121.0
+2026-05,11,"Agriculture, Forestry, Fishing and Hunting",87.0,2.0,410.0
+2026-06,11,"Agriculture, Forestry, Fishing and Hunting",1938.0,9.0,279.0
+2026-07,11,"Agriculture, Forestry, Fishing and Hunting",457.0,3.0,89.0
+2026-08,11,"Agriculture, Forestry, Fishing and Hunting",859.0,5.0,2337.0
+2026-09,11,"Agriculture, Forestry, Fishing and Hunting",2087.0,36.0,284.0
+2026-10,11,"Agriculture, Forestry, Fishing and Hunting",173.0,3.0,632.0
+2026-11,11,"Agriculture, Forestry, Fishing and Hunting",4.0,1.0,2194.0
+2021-01,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,1.0
+2021-02,21,"Mining, Quarrying, and Oil and Gas Extraction",114.0,2.0,100.0
+2021-03,21,"Mining, Quarrying, and Oil and Gas Extraction",150.0,1.0,150.0
+2021-04,21,"Mining, Quarrying, and Oil and Gas Extraction",182.0,1.0,296.0
+2021-05,21,"Mining, Quarrying, and Oil and Gas Extraction",171.0,2.0,0.0
+2021-07,21,"Mining, Quarrying, and Oil and Gas Extraction",239.0,4.0,171.0
+2021-08,21,"Mining, Quarrying, and Oil and Gas Extraction",939.0,6.0,49.0
+2021-09,21,"Mining, Quarrying, and Oil and Gas Extraction",159.0,3.0,189.0
+2021-10,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,1099.0
+2021-11,21,"Mining, Quarrying, and Oil and Gas Extraction",83.0,1.0,0.0
+2021-12,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,83.0
+2022-07,21,"Mining, Quarrying, and Oil and Gas Extraction",32.0,1.0,32.0
+2022-09,21,"Mining, Quarrying, and Oil and Gas Extraction",104.0,1.0,0.0
+2022-10,21,"Mining, Quarrying, and Oil and Gas Extraction",135.0,1.0,0.0
+2022-11,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,135.0
+2022-12,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,104.0
+2023-01,21,"Mining, Quarrying, and Oil and Gas Extraction",136.0,1.0,0.0
+2023-03,21,"Mining, Quarrying, and Oil and Gas Extraction",218.0,1.0,136.0
+2023-04,21,"Mining, Quarrying, and Oil and Gas Extraction",98.0,1.0,0.0
+2023-05,21,"Mining, Quarrying, and Oil and Gas Extraction",483.0,2.0,616.0
+2023-06,21,"Mining, Quarrying, and Oil and Gas Extraction",516.0,2.0,516.0
+2023-07,21,"Mining, Quarrying, and Oil and Gas Extraction",137.0,2.0,0.0
+2023-08,21,"Mining, Quarrying, and Oil and Gas Extraction",60.0,8.0,60.0
+2023-09,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,137.0
+2023-10,21,"Mining, Quarrying, and Oil and Gas Extraction",120.0,7.0,0.0
+2023-11,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,0.0
+2023-12,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,120.0
+2024-01,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,183.0
+2024-02,21,"Mining, Quarrying, and Oil and Gas Extraction",1316.0,5.0,0.0
+2024-04,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,1316.0
+2024-05,21,"Mining, Quarrying, and Oil and Gas Extraction",3.0,1.0,500.0
+2024-06,21,"Mining, Quarrying, and Oil and Gas Extraction",117.0,1.0,120.0
+2024-08,21,"Mining, Quarrying, and Oil and Gas Extraction",89.0,5.0,69.0
+2024-09,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,20.0
+2024-10,21,"Mining, Quarrying, and Oil and Gas Extraction",705.0,5.0,0.0
+2024-11,21,"Mining, Quarrying, and Oil and Gas Extraction",90.0,5.0,112.0
+2024-12,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,103.0
+2025-01,21,"Mining, Quarrying, and Oil and Gas Extraction",11.0,2.0,78.0
+2025-03,21,"Mining, Quarrying, and Oil and Gas Extraction",1039.0,4.0,438.0
+2025-04,21,"Mining, Quarrying, and Oil and Gas Extraction",61.0,1.0,0.0
+2025-05,21,"Mining, Quarrying, and Oil and Gas Extraction",1708.0,13.0,14.0
+2025-06,21,"Mining, Quarrying, and Oil and Gas Extraction",229.0,3.0,1290.0
+2025-07,21,"Mining, Quarrying, and Oil and Gas Extraction",575.0,1.0,1079.0
+2025-08,21,"Mining, Quarrying, and Oil and Gas Extraction",139.0,4.0,229.0
+2025-09,21,"Mining, Quarrying, and Oil and Gas Extraction",202.0,2.0,686.0
+2025-10,21,"Mining, Quarrying, and Oil and Gas Extraction",88.0,2.0,139.0
+2025-11,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,114.0
+2025-12,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,65.0
+2026-02,21,"Mining, Quarrying, and Oil and Gas Extraction",357.0,6.0,55.0
+2026-03,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,1.0,0.0
+2026-04,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,302.0
+2026-05,21,"Mining, Quarrying, and Oil and Gas Extraction",75.0,1.0,0.0
+2026-06,21,"Mining, Quarrying, and Oil and Gas Extraction",85.0,1.0,85.0
+2026-07,21,"Mining, Quarrying, and Oil and Gas Extraction",440.0,3.0,249.0
+2026-09,21,"Mining, Quarrying, and Oil and Gas Extraction",57.0,2.0,266.0
+2026-10,21,"Mining, Quarrying, and Oil and Gas Extraction",77.0,1.0,77.0
+2026-11,21,"Mining, Quarrying, and Oil and Gas Extraction",0.0,0.0,57.0
+2021-01,22,Utilities,0.0,0.0,64.0
+2021-03,22,Utilities,63.0,1.0,0.0
+2021-06,22,Utilities,6.0,1.0,63.0
+2021-08,22,Utilities,1130.0,2.0,0.0
+2021-09,22,Utilities,0.0,0.0,6.0
+2021-12,22,Utilities,118.0,1.0,565.0
+2022-01,22,Utilities,0.0,0.0,118.0
+2022-02,22,Utilities,0.0,0.0,565.0
+2022-03,22,Utilities,530.0,2.0,471.0
+2022-04,22,Utilities,105.0,2.0,0.0
+2022-06,22,Utilities,0.0,0.0,164.0
+2022-10,22,Utilities,180.0,1.0,0.0
+2022-11,22,Utilities,0.0,0.0,180.0
+2022-12,22,Utilities,122.0,1.0,0.0
+2023-01,22,Utilities,0.0,0.0,122.0
+2023-02,22,Utilities,786.0,4.0,0.0
+2023-04,22,Utilities,64.0,1.0,780.0
+2023-05,22,Utilities,0.0,0.0,70.0
+2023-06,22,Utilities,112.0,1.0,0.0
+2023-07,22,Utilities,0.0,0.0,112.0
+2023-10,22,Utilities,144.0,2.0,42.0
+2023-11,22,Utilities,53.0,1.0,155.0
+2024-01,22,Utilities,73.0,3.0,0.0
+2024-02,22,Utilities,40.0,1.0,152.0
+2024-03,22,Utilities,131.0,3.0,10.0
+2024-04,22,Utilities,24.0,1.0,24.0
+2024-05,22,Utilities,0.0,0.0,58.0
+2024-06,22,Utilities,0.0,0.0,24.0
+2024-08,22,Utilities,41.0,3.0,0.0
+2024-10,22,Utilities,107.0,3.0,0.0
+2024-11,22,Utilities,0.0,0.0,43.0
+2024-12,22,Utilities,0.0,0.0,103.0
+2025-01,22,Utilities,0.0,0.0,2.0
+2025-03,22,Utilities,86.0,1.0,0.0
+2025-04,22,Utilities,67.0,2.0,143.0
+2025-05,22,Utilities,110.0,5.0,120.0
+2025-06,22,Utilities,0.0,1.0,0.0
+2025-11,22,Utilities,223.0,1.0,0.0
+2025-12,22,Utilities,2.0,1.0,0.0
+2026-01,22,Utilities,32.0,3.0,227.0
+2026-03,22,Utilities,0.0,0.0,30.0
+2026-09,22,Utilities,200.0,1.0,0.0
+2026-10,22,Utilities,56.0,1.0,0.0
+2026-11,22,Utilities,251.0,63.0,399.0
+2021-01,23,Construction,170.0,2.0,38.0
+2021-03,23,Construction,70.0,1.0,291.0
+2021-04,23,Construction,56.0,1.0,0.0
+2021-05,23,Construction,267.0,3.0,402.0
+2021-06,23,Construction,0.0,0.0,30.0
+2021-07,23,Construction,0.0,0.0,56.0
+2021-10,23,Construction,470.0,5.0,224.0
+2021-11,23,Construction,49.0,1.0,0.0
+2021-12,23,Construction,0.0,0.0,295.0
+2022-01,23,Construction,243.0,1.0,0.0
+2022-02,23,Construction,218.0,2.0,148.0
+2022-03,23,Construction,60.0,2.0,243.0
+2022-04,23,Construction,0.0,0.0,130.0
+2022-06,23,Construction,58.0,1.0,0.0
+2022-07,23,Construction,83.0,1.0,0.0
+2022-08,23,Construction,277.0,4.0,280.0
+2022-09,23,Construction,553.0,4.0,691.0
+2022-10,23,Construction,3.0,1.0,0.0
+2022-11,23,Construction,415.0,4.0,12.0
+2022-12,23,Construction,0.0,0.0,95.0
+2023-01,23,Construction,742.0,2.0,977.0
+2023-02,23,Construction,212.0,3.0,10.0
+2023-03,23,Construction,76.0,1.0,308.0
+2023-04,23,Construction,232.0,2.0,202.0
+2023-05,23,Construction,58.0,1.0,58.0
+2023-06,23,Construction,14.0,1.0,90.0
+2023-07,23,Construction,253.0,3.0,87.0
+2023-08,23,Construction,153.0,3.0,64.0
+2023-09,23,Construction,136.0,2.0,336.0
+2023-10,23,Construction,105.0,2.0,191.0
+2023-11,23,Construction,0.0,0.0,39.0
+2023-12,23,Construction,435.0,5.0,119.0
+2024-01,23,Construction,80.0,2.0,12.0
+2024-02,23,Construction,0.0,0.0,314.0
+2024-03,23,Construction,130.0,2.0,130.0
+2024-04,23,Construction,45.0,2.0,0.0
+2024-05,23,Construction,6.0,1.0,6.0
+2024-07,23,Construction,139.0,4.0,108.0
+2024-08,23,Construction,1200.0,1.0,1218.0
+2024-09,23,Construction,0.0,0.0,58.0
+2024-10,23,Construction,8.0,2.0,1.0
+2024-11,23,Construction,553.0,10.0,60.0
+2024-12,23,Construction,0.0,0.0,144.0
+2025-01,23,Construction,0.0,0.0,356.0
+2025-02,23,Construction,214.0,1.0,214.0
+2025-03,23,Construction,86.0,1.0,0.0
+2025-04,23,Construction,241.0,10.0,86.0
+2025-05,23,Construction,0.0,0.0,44.0
+2025-06,23,Construction,0.0,0.0,197.0
+2025-07,23,Construction,65.0,1.0,0.0
+2025-08,23,Construction,91.0,1.0,0.0
+2025-09,23,Construction,159.0,2.0,156.0
+2025-10,23,Construction,1699.0,2.0,0.0
+2025-11,23,Construction,202.0,3.0,1922.0
+2025-12,23,Construction,468.0,6.0,276.0
+2026-01,23,Construction,66.0,1.0,0.0
+2026-02,23,Construction,127.0,2.0,330.0
+2026-03,23,Construction,234.0,2.0,300.0
+2026-04,23,Construction,60.0,1.0,187.0
+2026-05,23,Construction,678.0,6.0,363.0
+2026-06,23,Construction,75.0,2.0,86.0
+2026-07,23,Construction,34.0,2.0,295.0
+2026-08,23,Construction,66.0,1.0,128.0
+2026-09,23,Construction,477.0,6.0,34.0
+2026-10,23,Construction,15.0,1.0,73.0
+2026-11,23,Construction,47.0,1.0,398.0
+2021-01,31-33,Manufacturing,4585.0,39.0,2956.0
+2021-02,31-33,Manufacturing,2956.0,29.0,2083.0
+2021-03,31-33,Manufacturing,2927.0,24.0,5049.0
+2021-04,31-33,Manufacturing,3465.0,31.0,4635.0
+2021-05,31-33,Manufacturing,3154.0,19.0,2078.0
+2021-06,31-33,Manufacturing,3403.0,26.0,4351.0
+2021-07,31-33,Manufacturing,2711.0,33.0,5589.0
+2021-08,31-33,Manufacturing,2222.0,25.0,1874.0
+2021-09,31-33,Manufacturing,2545.0,32.0,1938.0
+2021-10,31-33,Manufacturing,3003.0,27.0,2607.0
+2021-11,31-33,Manufacturing,1804.0,18.0,1849.0
+2021-12,31-33,Manufacturing,1947.0,20.0,4356.0
+2022-01,31-33,Manufacturing,2739.0,32.0,3414.0
+2022-02,31-33,Manufacturing,714.0,11.0,1473.0
+2022-03,31-33,Manufacturing,3615.0,43.0,1881.0
+2022-04,31-33,Manufacturing,2448.0,21.0,1355.0
+2022-05,31-33,Manufacturing,2198.0,21.0,3611.0
+2022-06,31-33,Manufacturing,3283.0,39.0,3872.0
+2022-07,31-33,Manufacturing,2417.0,29.0,1459.0
+2022-08,31-33,Manufacturing,4905.0,52.0,2322.0
+2022-09,31-33,Manufacturing,5672.0,42.0,2373.0
+2022-10,31-33,Manufacturing,5191.0,40.0,5820.0
+2022-11,31-33,Manufacturing,10120.0,51.0,5101.0
+2022-12,31-33,Manufacturing,4288.0,42.0,13616.0
+2023-01,31-33,Manufacturing,6484.0,101.0,3538.0
+2023-02,31-33,Manufacturing,5557.0,82.0,3737.0
+2023-03,31-33,Manufacturing,6639.0,70.0,5819.0
+2023-04,31-33,Manufacturing,4142.0,70.0,6552.0
+2023-05,31-33,Manufacturing,6902.0,85.0,5935.0
+2023-06,31-33,Manufacturing,6901.0,86.0,5401.0
+2023-07,31-33,Manufacturing,4709.0,56.0,8006.0
+2023-08,31-33,Manufacturing,9669.0,99.0,7652.0
+2023-09,31-33,Manufacturing,6872.0,60.0,4966.0
+2023-10,31-33,Manufacturing,7727.0,84.0,7886.0
+2023-11,31-33,Manufacturing,7560.0,82.0,4479.0
+2023-12,31-33,Manufacturing,6932.0,39.0,11663.0
+2024-01,31-33,Manufacturing,7541.0,81.0,7057.0
+2024-02,31-33,Manufacturing,6667.0,73.0,4897.0
+2024-03,31-33,Manufacturing,6537.0,79.0,6969.0
+2024-04,31-33,Manufacturing,16363.0,152.0,9439.0
+2024-05,31-33,Manufacturing,7624.0,95.0,6728.0
+2024-06,31-33,Manufacturing,5858.0,84.0,16317.0
+2024-07,31-33,Manufacturing,6494.0,96.0,5378.0
+2024-08,31-33,Manufacturing,6507.0,66.0,6705.0
+2024-09,31-33,Manufacturing,7236.0,86.0,7228.0
+2024-10,31-33,Manufacturing,9502.0,88.0,6274.0
+2024-11,31-33,Manufacturing,12173.0,114.0,9185.0
+2024-12,31-33,Manufacturing,3694.0,41.0,9952.0
+2025-01,31-33,Manufacturing,6388.0,69.0,9228.0
+2025-02,31-33,Manufacturing,8194.0,90.0,4020.0
+2025-03,31-33,Manufacturing,6547.0,90.0,4937.0
+2025-04,31-33,Manufacturing,7301.0,73.0,6290.0
+2025-05,31-33,Manufacturing,6800.0,70.0,7315.0
+2025-06,31-33,Manufacturing,7328.0,69.0,8774.0
+2025-07,31-33,Manufacturing,8678.0,118.0,9044.0
+2025-08,31-33,Manufacturing,5638.0,62.0,8154.0
+2025-09,31-33,Manufacturing,6027.0,53.0,4788.0
+2025-10,31-33,Manufacturing,8171.0,108.0,4952.0
+2025-11,31-33,Manufacturing,6014.0,50.0,5804.0
+2025-12,31-33,Manufacturing,4194.0,53.0,8971.0
+2026-01,31-33,Manufacturing,7675.0,68.0,6331.0
+2026-02,31-33,Manufacturing,10139.0,104.0,6762.0
+2026-03,31-33,Manufacturing,6410.0,55.0,6182.0
+2026-04,31-33,Manufacturing,6064.0,79.0,9060.0
+2026-05,31-33,Manufacturing,6139.0,44.0,6333.0
+2026-06,31-33,Manufacturing,5970.0,55.0,4626.0
+2026-07,31-33,Manufacturing,3855.0,42.0,7183.0
+2026-08,31-33,Manufacturing,5530.0,60.0,5519.0
+2026-09,31-33,Manufacturing,5685.0,74.0,4732.0
+2026-10,31-33,Manufacturing,7194.0,60.0,4203.0
+2026-11,31-33,Manufacturing,4150.0,40.0,7545.0
+2021-01,42,Wholesale Trade,145.0,4.0,1174.0
+2021-02,42,Wholesale Trade,129.0,3.0,414.0
+2021-03,42,Wholesale Trade,367.0,5.0,412.0
+2021-04,42,Wholesale Trade,1172.0,8.0,208.0
+2021-05,42,Wholesale Trade,226.0,3.0,268.0
+2021-06,42,Wholesale Trade,298.0,2.0,1150.0
+2021-07,42,Wholesale Trade,398.0,5.0,352.0
+2021-08,42,Wholesale Trade,302.0,3.0,208.0
+2021-09,42,Wholesale Trade,263.0,4.0,197.0
+2021-10,42,Wholesale Trade,510.0,4.0,483.0
+2021-11,42,Wholesale Trade,25.0,1.0,164.0
+2021-12,42,Wholesale Trade,344.0,2.0,188.0
+2022-01,42,Wholesale Trade,196.0,2.0,193.0
+2022-02,42,Wholesale Trade,0.0,0.0,372.0
+2022-03,42,Wholesale Trade,134.0,1.0,0.0
+2022-04,42,Wholesale Trade,691.0,2.0,151.0
+2022-05,42,Wholesale Trade,154.0,3.0,351.0
+2022-06,42,Wholesale Trade,79.0,3.0,546.0
+2022-07,42,Wholesale Trade,158.0,1.0,71.0
+2022-08,42,Wholesale Trade,397.0,6.0,296.0
+2022-09,42,Wholesale Trade,446.0,8.0,179.0
+2022-10,42,Wholesale Trade,889.0,6.0,343.0
+2022-11,42,Wholesale Trade,21.0,2.0,249.0
+2022-12,42,Wholesale Trade,324.0,5.0,1072.0
+2023-01,42,Wholesale Trade,859.0,12.0,210.0
+2023-02,42,Wholesale Trade,503.0,1.0,82.0
+2023-03,42,Wholesale Trade,1043.0,13.0,1279.0
+2023-04,42,Wholesale Trade,1184.0,13.0,1174.0
+2023-05,42,Wholesale Trade,340.0,5.0,277.0
+2023-06,42,Wholesale Trade,750.0,8.0,1007.0
+2023-07,42,Wholesale Trade,182.0,5.0,487.0
+2023-08,42,Wholesale Trade,445.0,11.0,126.0
+2023-09,42,Wholesale Trade,452.0,14.0,376.0
+2023-10,42,Wholesale Trade,171.0,6.0,650.0
+2023-11,42,Wholesale Trade,127.0,2.0,447.0
+2023-12,42,Wholesale Trade,7.0,2.0,151.0
+2024-01,42,Wholesale Trade,602.0,12.0,258.0
+2024-02,42,Wholesale Trade,290.0,4.0,109.0
+2024-03,42,Wholesale Trade,617.0,6.0,523.0
+2024-04,42,Wholesale Trade,747.0,18.0,881.0
+2024-05,42,Wholesale Trade,382.0,6.0,200.0
+2024-06,42,Wholesale Trade,117.0,5.0,588.0
+2024-07,42,Wholesale Trade,1021.0,14.0,473.0
+2024-08,42,Wholesale Trade,639.0,7.0,543.0
+2024-09,42,Wholesale Trade,430.0,7.0,839.0
+2024-10,42,Wholesale Trade,893.0,18.0,19.0
+2024-11,42,Wholesale Trade,410.0,4.0,170.0
+2024-12,42,Wholesale Trade,1160.0,9.0,1398.0
+2025-01,42,Wholesale Trade,774.0,16.0,665.0
+2025-02,42,Wholesale Trade,1429.0,11.0,1188.0
+2025-03,42,Wholesale Trade,1250.0,18.0,641.0
+2025-04,42,Wholesale Trade,859.0,8.0,1527.0
+2025-05,42,Wholesale Trade,261.0,6.0,714.0
+2025-06,42,Wholesale Trade,411.0,6.0,593.0
+2025-07,42,Wholesale Trade,2142.0,26.0,861.0
+2025-08,42,Wholesale Trade,758.0,12.0,374.0
+2025-09,42,Wholesale Trade,348.0,8.0,2084.0
+2025-10,42,Wholesale Trade,1410.0,11.0,914.0
+2025-11,42,Wholesale Trade,244.0,9.0,416.0
+2025-12,42,Wholesale Trade,1313.0,9.0,843.0
+2026-01,42,Wholesale Trade,1293.0,10.0,847.0
+2026-02,42,Wholesale Trade,516.0,5.0,532.0
+2026-03,42,Wholesale Trade,906.0,26.0,433.0
+2026-04,42,Wholesale Trade,6986.0,30.0,1912.0
+2026-05,42,Wholesale Trade,944.0,15.0,427.0
+2026-06,42,Wholesale Trade,796.0,12.0,7676.0
+2026-07,42,Wholesale Trade,1081.0,13.0,1047.0
+2026-08,42,Wholesale Trade,926.0,13.0,1026.0
+2026-09,42,Wholesale Trade,449.0,7.0,678.0
+2026-10,42,Wholesale Trade,212.0,7.0,1173.0
+2026-11,42,Wholesale Trade,377.0,6.0,93.0
+2021-01,44-45,Retail Trade,1624.0,16.0,1239.0
+2021-02,44-45,Retail Trade,498.0,7.0,531.0
+2021-03,44-45,Retail Trade,1461.0,9.0,1239.0
+2021-04,44-45,Retail Trade,905.0,9.0,1310.0
+2021-05,44-45,Retail Trade,422.0,7.0,506.0
+2021-06,44-45,Retail Trade,809.0,5.0,963.0
+2021-07,44-45,Retail Trade,245.0,5.0,1552.0
+2021-08,44-45,Retail Trade,460.0,4.0,284.0
+2021-09,44-45,Retail Trade,16.0,1.0,74.0
+2021-10,44-45,Retail Trade,399.0,6.0,606.0
+2021-11,44-45,Retail Trade,209.0,3.0,157.0
+2021-12,44-45,Retail Trade,2283.0,6.0,108.0
+2022-01,44-45,Retail Trade,534.0,11.0,248.0
+2022-02,44-45,Retail Trade,371.0,7.0,2429.0
+2022-03,44-45,Retail Trade,1374.0,7.0,349.0
+2022-04,44-45,Retail Trade,739.0,9.0,465.0
+2022-05,44-45,Retail Trade,603.0,6.0,1497.0
+2022-06,44-45,Retail Trade,305.0,6.0,281.0
+2022-07,44-45,Retail Trade,473.0,3.0,1164.0
+2022-08,44-45,Retail Trade,1516.0,13.0,172.0
+2022-09,44-45,Retail Trade,797.0,16.0,640.0
+2022-10,44-45,Retail Trade,812.0,9.0,1403.0
+2022-11,44-45,Retail Trade,394.0,11.0,203.0
+2022-12,44-45,Retail Trade,455.0,6.0,718.0
+2023-01,44-45,Retail Trade,7475.0,44.0,1128.0
+2023-02,44-45,Retail Trade,3122.0,28.0,808.0
+2023-03,44-45,Retail Trade,5204.0,22.0,8071.0
+2023-04,44-45,Retail Trade,24770.0,122.0,23248.0
+2023-05,44-45,Retail Trade,1920.0,24.0,1869.0
+2023-06,44-45,Retail Trade,2248.0,32.0,6359.0
+2023-07,44-45,Retail Trade,1974.0,52.0,3519.0
+2023-08,44-45,Retail Trade,3111.0,26.0,1809.0
+2023-09,44-45,Retail Trade,2092.0,25.0,1991.0
+2023-10,44-45,Retail Trade,2305.0,20.0,2552.0
+2023-11,44-45,Retail Trade,2525.0,22.0,941.0
+2023-12,44-45,Retail Trade,1559.0,18.0,3816.0
+2024-01,44-45,Retail Trade,2838.0,29.0,2582.0
+2024-02,44-45,Retail Trade,314.0,5.0,1182.0
+2024-03,44-45,Retail Trade,2747.0,13.0,2451.0
+2024-04,44-45,Retail Trade,4483.0,37.0,3105.0
+2024-05,44-45,Retail Trade,4405.0,35.0,3619.0
+2024-06,44-45,Retail Trade,1954.0,35.0,2497.0
+2024-07,44-45,Retail Trade,1574.0,13.0,1982.0
+2024-08,44-45,Retail Trade,1210.0,16.0,3066.0
+2024-09,44-45,Retail Trade,1496.0,17.0,1978.0
+2024-10,44-45,Retail Trade,3935.0,23.0,1382.0
+2024-11,44-45,Retail Trade,2389.0,33.0,609.0
+2024-12,44-45,Retail Trade,1906.0,33.0,3997.0
+2025-01,44-45,Retail Trade,3249.0,44.0,3131.0
+2025-02,44-45,Retail Trade,1354.0,14.0,2009.0
+2025-03,44-45,Retail Trade,766.0,13.0,2587.0
+2025-04,44-45,Retail Trade,597.0,7.0,730.0
+2025-05,44-45,Retail Trade,6226.0,195.0,1272.0
+2025-06,44-45,Retail Trade,2581.0,14.0,5479.0
+2025-07,44-45,Retail Trade,1212.0,12.0,782.0
+2025-08,44-45,Retail Trade,1429.0,26.0,2722.0
+2025-09,44-45,Retail Trade,1088.0,12.0,1966.0
+2025-10,44-45,Retail Trade,6658.0,121.0,1926.0
+2025-11,44-45,Retail Trade,3199.0,35.0,1362.0
+2025-12,44-45,Retail Trade,530.0,28.0,1177.0
+2026-01,44-45,Retail Trade,14151.0,163.0,6308.0
+2026-02,44-45,Retail Trade,3252.0,46.0,2876.0
+2026-03,44-45,Retail Trade,2255.0,24.0,2204.0
+2026-04,44-45,Retail Trade,2558.0,33.0,13941.0
+2026-05,44-45,Retail Trade,3373.0,17.0,3119.0
+2026-06,44-45,Retail Trade,502.0,16.0,402.0
+2026-07,44-45,Retail Trade,2693.0,12.0,3991.0
+2026-08,44-45,Retail Trade,643.0,15.0,1246.0
+2026-09,44-45,Retail Trade,302.0,4.0,1682.0
+2026-10,44-45,Retail Trade,2512.0,37.0,2353.0
+2026-11,44-45,Retail Trade,1273.0,34.0,405.0
+2021-01,48-49,Transportation and Warehousing,8972.0,23.0,824.0
+2021-02,48-49,Transportation and Warehousing,5646.0,20.0,1095.0
+2021-03,48-49,Transportation and Warehousing,1833.0,13.0,6067.0
+2021-04,48-49,Transportation and Warehousing,244.0,3.0,16918.0
+2021-05,48-49,Transportation and Warehousing,966.0,10.0,1143.0
+2021-06,48-49,Transportation and Warehousing,850.0,11.0,744.0
+2021-07,48-49,Transportation and Warehousing,2257.0,12.0,844.0
+2021-08,48-49,Transportation and Warehousing,350.0,6.0,908.0
+2021-09,48-49,Transportation and Warehousing,768.0,10.0,1027.0
+2021-10,48-49,Transportation and Warehousing,691.0,7.0,1424.0
+2021-11,48-49,Transportation and Warehousing,546.0,4.0,444.0
+2021-12,48-49,Transportation and Warehousing,1316.0,12.0,2395.0
+2022-01,48-49,Transportation and Warehousing,1033.0,10.0,471.0
+2022-02,48-49,Transportation and Warehousing,326.0,6.0,213.0
+2022-03,48-49,Transportation and Warehousing,662.0,5.0,992.0
+2022-04,48-49,Transportation and Warehousing,1114.0,8.0,384.0
+2022-05,48-49,Transportation and Warehousing,767.0,10.0,284.0
+2022-06,48-49,Transportation and Warehousing,672.0,8.0,1770.0
+2022-07,48-49,Transportation and Warehousing,1049.0,19.0,361.0
+2022-08,48-49,Transportation and Warehousing,586.0,5.0,1010.0
+2022-09,48-49,Transportation and Warehousing,476.0,8.0,605.0
+2022-10,48-49,Transportation and Warehousing,617.0,4.0,344.0
+2022-11,48-49,Transportation and Warehousing,1119.0,5.0,1092.0
+2022-12,48-49,Transportation and Warehousing,1758.0,11.0,620.0
+2023-01,48-49,Transportation and Warehousing,1869.0,23.0,1164.0
+2023-02,48-49,Transportation and Warehousing,1191.0,11.0,1437.0
+2023-03,48-49,Transportation and Warehousing,1626.0,15.0,1741.0
+2023-04,48-49,Transportation and Warehousing,2948.0,19.0,2068.0
+2023-05,48-49,Transportation and Warehousing,1999.0,18.0,1034.0
+2023-06,48-49,Transportation and Warehousing,787.0,10.0,3331.0
+2023-07,48-49,Transportation and Warehousing,22056.0,32.0,30814.0
+2023-08,48-49,Transportation and Warehousing,10521.0,95.0,2016.0
+2023-09,48-49,Transportation and Warehousing,1266.0,11.0,1049.0
+2023-10,48-49,Transportation and Warehousing,2484.0,25.0,3082.0
+2023-11,48-49,Transportation and Warehousing,652.0,7.0,803.0
+2023-12,48-49,Transportation and Warehousing,607.0,9.0,1011.0
+2024-01,48-49,Transportation and Warehousing,2171.0,18.0,702.0
+2024-02,48-49,Transportation and Warehousing,2359.0,18.0,1549.0
+2024-03,48-49,Transportation and Warehousing,2975.0,25.0,2210.0
+2024-04,48-49,Transportation and Warehousing,2465.0,26.0,2287.0
+2024-05,48-49,Transportation and Warehousing,2603.0,27.0,1894.0
+2024-06,48-49,Transportation and Warehousing,2930.0,21.0,3751.0
+2024-07,48-49,Transportation and Warehousing,954.0,10.0,1539.0
+2024-08,48-49,Transportation and Warehousing,687.0,9.0,2143.0
+2024-09,48-49,Transportation and Warehousing,1446.0,26.0,1670.0
+2024-10,48-49,Transportation and Warehousing,1090.0,18.0,638.0
+2024-11,48-49,Transportation and Warehousing,3507.0,25.0,1245.0
+2024-12,48-49,Transportation and Warehousing,2477.0,19.0,2258.0
+2025-01,48-49,Transportation and Warehousing,2856.0,34.0,3528.0
+2025-02,48-49,Transportation and Warehousing,2621.0,18.0,1696.0
+2025-03,48-49,Transportation and Warehousing,1973.0,22.0,2855.0
+2025-04,48-49,Transportation and Warehousing,2677.0,31.0,2578.0
+2025-05,48-49,Transportation and Warehousing,1846.0,20.0,1733.0
+2025-06,48-49,Transportation and Warehousing,716.0,8.0,3177.0
+2025-07,48-49,Transportation and Warehousing,1995.0,23.0,1480.0
+2025-08,48-49,Transportation and Warehousing,1755.0,16.0,1069.0
+2025-09,48-49,Transportation and Warehousing,3255.0,32.0,1801.0
+2025-10,48-49,Transportation and Warehousing,3370.0,23.0,3758.0
+2025-11,48-49,Transportation and Warehousing,802.0,12.0,1341.0
+2025-12,48-49,Transportation and Warehousing,1388.0,36.0,3233.0
+2026-01,48-49,Transportation and Warehousing,2301.0,25.0,1166.0
+2026-02,48-49,Transportation and Warehousing,878.0,8.0,1948.0
+2026-03,48-49,Transportation and Warehousing,1467.0,22.0,886.0
+2026-04,48-49,Transportation and Warehousing,2777.0,27.0,1228.0
+2026-05,48-49,Transportation and Warehousing,9744.0,29.0,10008.0
+2026-06,48-49,Transportation and Warehousing,2562.0,23.0,2276.0
+2026-07,48-49,Transportation and Warehousing,1820.0,32.0,1737.0
+2026-08,48-49,Transportation and Warehousing,255.0,4.0,1920.0
+2026-09,48-49,Transportation and Warehousing,1828.0,18.0,2227.0
+2026-10,48-49,Transportation and Warehousing,590.0,10.0,862.0
+2026-11,48-49,Transportation and Warehousing,574.0,5.0,1653.0
+2021-01,51,Information,1165.0,19.0,419.0
+2021-02,51,Information,841.0,6.0,183.0
+2021-03,51,Information,437.0,8.0,872.0
+2021-04,51,Information,672.0,7.0,853.0
+2021-05,51,Information,821.0,10.0,664.0
+2021-06,51,Information,1466.0,15.0,1085.0
+2021-07,51,Information,651.0,6.0,891.0
+2021-08,51,Information,442.0,2.0,1190.0
+2021-09,51,Information,58.0,2.0,158.0
+2021-10,51,Information,184.0,2.0,381.0
+2021-11,51,Information,570.0,11.0,427.0
+2021-12,51,Information,201.0,2.0,381.0
+2022-01,51,Information,367.0,7.0,616.0
+2022-02,51,Information,428.0,16.0,354.0
+2022-03,51,Information,779.0,7.0,826.0
+2022-04,51,Information,381.0,9.0,443.0
+2022-05,51,Information,793.0,9.0,140.0
+2022-06,51,Information,199.0,5.0,698.0
+2022-07,51,Information,1024.0,8.0,636.0
+2022-08,51,Information,1154.0,10.0,173.0
+2022-09,51,Information,906.0,10.0,1331.0
+2022-10,51,Information,1726.0,16.0,2402.0
+2022-11,51,Information,7244.0,51.0,706.0
+2022-12,51,Information,473.0,7.0,531.0
+2023-01,51,Information,4595.0,63.0,5809.0
+2023-02,51,Information,3462.0,40.0,2467.0
+2023-03,51,Information,3683.0,20.0,4653.0
+2023-04,51,Information,2990.0,48.0,3549.0
+2023-05,51,Information,2845.0,53.0,3192.0
+2023-06,51,Information,1269.0,36.0,2799.0
+2023-07,51,Information,1152.0,11.0,2338.0
+2023-08,51,Information,1582.0,21.0,1084.0
+2023-09,51,Information,1131.0,27.0,918.0
+2023-10,51,Information,1782.0,12.0,2168.0
+2023-11,51,Information,2024.0,44.0,1309.0
+2023-12,51,Information,2717.0,23.0,3181.0
+2024-01,51,Information,2857.0,55.0,1722.0
+2024-02,51,Information,2844.0,29.0,904.0
+2024-03,51,Information,831.0,19.0,3649.0
+2024-04,51,Information,1604.0,44.0,1881.0
+2024-05,51,Information,1354.0,15.0,539.0
+2024-06,51,Information,1701.0,17.0,1214.0
+2024-07,51,Information,1775.0,29.0,1305.0
+2024-08,51,Information,2086.0,20.0,1941.0
+2024-09,51,Information,1446.0,35.0,1809.0
+2024-10,51,Information,1382.0,18.0,2204.0
+2024-11,51,Information,882.0,15.0,1895.0
+2024-12,51,Information,2401.0,24.0,2066.0
+2025-01,51,Information,917.0,15.0,649.0
+2025-02,51,Information,3004.0,23.0,3168.0
+2025-03,51,Information,2923.0,34.0,889.0
+2025-04,51,Information,5677.0,70.0,2626.0
+2025-05,51,Information,6685.0,20.0,5560.0
+2025-06,51,Information,2222.0,57.0,7102.0
+2025-07,51,Information,2140.0,23.0,2997.0
+2025-08,51,Information,846.0,13.0,2034.0
+2025-09,51,Information,767.0,21.0,1689.0
+2025-10,51,Information,3131.0,38.0,1051.0
+2025-11,51,Information,2834.0,66.0,768.0
+2025-12,51,Information,394.0,6.0,1710.0
+2026-01,51,Information,1710.0,30.0,2754.0
+2026-02,51,Information,2100.0,37.0,1673.0
+2026-03,51,Information,1957.0,22.0,1829.0
+2026-04,51,Information,1949.0,30.0,3254.0
+2026-05,51,Information,9051.0,55.0,1428.0
+2026-06,51,Information,2727.0,22.0,1786.0
+2026-07,51,Information,2959.0,36.0,7518.0
+2026-08,51,Information,734.0,27.0,3631.0
+2026-09,51,Information,1139.0,11.0,3956.0
+2026-10,51,Information,1661.0,31.0,773.0
+2026-11,51,Information,227.0,5.0,302.0
+2021-01,52-53,Financial Activities,1366.0,21.0,728.0
+2021-02,52-53,Financial Activities,1074.0,9.0,1883.0
+2021-03,52-53,Financial Activities,1305.0,12.0,665.0
+2021-04,52-53,Financial Activities,313.0,7.0,739.0
+2021-05,52-53,Financial Activities,416.0,4.0,506.0
+2021-06,52-53,Financial Activities,604.0,7.0,326.0
+2021-07,52-53,Financial Activities,510.0,7.0,607.0
+2021-08,52-53,Financial Activities,673.0,6.0,892.0
+2021-09,52-53,Financial Activities,436.0,9.0,472.0
+2021-10,52-53,Financial Activities,621.0,11.0,742.0
+2021-11,52-53,Financial Activities,1495.0,16.0,434.0
+2021-12,52-53,Financial Activities,312.0,3.0,975.0
+2022-01,52-53,Financial Activities,829.0,5.0,1187.0
+2022-02,52-53,Financial Activities,464.0,23.0,37.0
+2022-03,52-53,Financial Activities,239.0,9.0,891.0
+2022-04,52-53,Financial Activities,559.0,11.0,628.0
+2022-05,52-53,Financial Activities,1577.0,25.0,673.0
+2022-06,52-53,Financial Activities,651.0,12.0,815.0
+2022-07,52-53,Financial Activities,404.0,14.0,1204.0
+2022-08,52-53,Financial Activities,1708.0,24.0,921.0
+2022-09,52-53,Financial Activities,1011.0,18.0,477.0
+2022-10,52-53,Financial Activities,1758.0,22.0,1885.0
+2022-11,52-53,Financial Activities,2751.0,52.0,2316.0
+2022-12,52-53,Financial Activities,746.0,10.0,764.0
+2023-01,52-53,Financial Activities,2632.0,19.0,2291.0
+2023-02,52-53,Financial Activities,969.0,15.0,878.0
+2023-03,52-53,Financial Activities,1137.0,15.0,1732.0
+2023-04,52-53,Financial Activities,1459.0,20.0,929.0
+2023-05,52-53,Financial Activities,922.0,30.0,1587.0
+2023-06,52-53,Financial Activities,1219.0,11.0,1583.0
+2023-07,52-53,Financial Activities,897.0,16.0,1015.0
+2023-08,52-53,Financial Activities,3115.0,39.0,944.0
+2023-09,52-53,Financial Activities,1356.0,28.0,1618.0
+2023-10,52-53,Financial Activities,1439.0,33.0,2540.0
+2023-11,52-53,Financial Activities,1293.0,28.0,541.0
+2023-12,52-53,Financial Activities,571.0,13.0,1113.0
+2024-01,52-53,Financial Activities,2078.0,58.0,1709.0
+2024-02,52-53,Financial Activities,692.0,12.0,997.0
+2024-03,52-53,Financial Activities,744.0,10.0,1747.0
+2024-04,52-53,Financial Activities,964.0,21.0,998.0
+2024-05,52-53,Financial Activities,1281.0,12.0,275.0
+2024-06,52-53,Financial Activities,1691.0,21.0,1598.0
+2024-07,52-53,Financial Activities,416.0,13.0,1500.0
+2024-08,52-53,Financial Activities,505.0,9.0,1203.0
+2024-09,52-53,Financial Activities,730.0,11.0,628.0
+2024-10,52-53,Financial Activities,954.0,20.0,314.0
+2024-11,52-53,Financial Activities,1162.0,31.0,564.0
+2024-12,52-53,Financial Activities,1260.0,12.0,1296.0
+2025-01,52-53,Financial Activities,622.0,9.0,1278.0
+2025-02,52-53,Financial Activities,1423.0,15.0,708.0
+2025-03,52-53,Financial Activities,2961.0,36.0,1372.0
+2025-04,52-53,Financial Activities,696.0,20.0,1190.0
+2025-05,52-53,Financial Activities,1845.0,21.0,981.0
+2025-06,52-53,Financial Activities,649.0,18.0,2306.0
+2025-07,52-53,Financial Activities,872.0,25.0,1442.0
+2025-08,52-53,Financial Activities,1562.0,50.0,1635.0
+2025-09,52-53,Financial Activities,1138.0,79.0,865.0
+2025-10,52-53,Financial Activities,1599.0,19.0,1416.0
+2025-11,52-53,Financial Activities,797.0,14.0,488.0
+2025-12,52-53,Financial Activities,970.0,13.0,2284.0
+2026-01,52-53,Financial Activities,2737.0,37.0,1136.0
+2026-02,52-53,Financial Activities,1855.0,60.0,614.0
+2026-03,52-53,Financial Activities,2390.0,66.0,1218.0
+2026-04,52-53,Financial Activities,2768.0,17.0,3521.0
+2026-05,52-53,Financial Activities,1186.0,50.0,1718.0
+2026-06,52-53,Financial Activities,727.0,17.0,1541.0
+2026-07,52-53,Financial Activities,1273.0,19.0,2043.0
+2026-08,52-53,Financial Activities,1476.0,29.0,2300.0
+2026-09,52-53,Financial Activities,1211.0,15.0,1118.0
+2026-10,52-53,Financial Activities,625.0,12.0,1937.0
+2026-11,52-53,Financial Activities,390.0,8.0,735.0
+2021-01,54-56,Professional and Business Services,897.0,13.0,1205.0
+2021-02,54-56,Professional and Business Services,1062.0,12.0,823.0
+2021-03,54-56,Professional and Business Services,1545.0,14.0,1051.0
+2021-04,54-56,Professional and Business Services,1735.0,11.0,1387.0
+2021-05,54-56,Professional and Business Services,1760.0,23.0,1294.0
+2021-06,54-56,Professional and Business Services,1800.0,14.0,2537.0
+2021-07,54-56,Professional and Business Services,1455.0,34.0,1958.0
+2021-08,54-56,Professional and Business Services,1311.0,10.0,1369.0
+2021-09,54-56,Professional and Business Services,728.0,11.0,1222.0
+2021-10,54-56,Professional and Business Services,798.0,12.0,1317.0
+2021-11,54-56,Professional and Business Services,454.0,9.0,436.0
+2021-12,54-56,Professional and Business Services,951.0,19.0,867.0
+2022-01,54-56,Professional and Business Services,1308.0,36.0,888.0
+2022-02,54-56,Professional and Business Services,1230.0,10.0,944.0
+2022-03,54-56,Professional and Business Services,2676.0,17.0,3012.0
+2022-04,54-56,Professional and Business Services,1469.0,11.0,1272.0
+2022-05,54-56,Professional and Business Services,1751.0,12.0,2265.0
+2022-06,54-56,Professional and Business Services,1229.0,17.0,751.0
+2022-07,54-56,Professional and Business Services,2912.0,24.0,1385.0
+2022-08,54-56,Professional and Business Services,2105.0,15.0,2060.0
+2022-09,54-56,Professional and Business Services,1469.0,20.0,3318.0
+2022-10,54-56,Professional and Business Services,5553.0,30.0,1308.0
+2022-11,54-56,Professional and Business Services,1982.0,14.0,3717.0
+2022-12,54-56,Professional and Business Services,2134.0,23.0,3517.0
+2023-01,54-56,Professional and Business Services,5862.0,49.0,4252.0
+2023-02,54-56,Professional and Business Services,3716.0,29.0,1981.0
+2023-03,54-56,Professional and Business Services,3255.0,54.0,4660.0
+2023-04,54-56,Professional and Business Services,2578.0,29.0,2845.0
+2023-05,54-56,Professional and Business Services,3959.0,30.0,2878.0
+2023-06,54-56,Professional and Business Services,2651.0,23.0,4742.0
+2023-07,54-56,Professional and Business Services,2049.0,23.0,2206.0
+2023-08,54-56,Professional and Business Services,2818.0,50.0,2122.0
+2023-09,54-56,Professional and Business Services,1497.0,19.0,1873.0
+2023-10,54-56,Professional and Business Services,2606.0,31.0,2084.0
+2023-11,54-56,Professional and Business Services,2990.0,31.0,2244.0
+2023-12,54-56,Professional and Business Services,737.0,18.0,2459.0
+2024-01,54-56,Professional and Business Services,5274.0,70.0,2702.0
+2024-02,54-56,Professional and Business Services,5044.0,19.0,2197.0
+2024-03,54-56,Professional and Business Services,2852.0,52.0,4883.0
+2024-04,54-56,Professional and Business Services,3505.0,37.0,4853.0
+2024-05,54-56,Professional and Business Services,3689.0,36.0,7217.0
+2024-06,54-56,Professional and Business Services,6214.0,29.0,4517.0
+2024-07,54-56,Professional and Business Services,2250.0,58.0,1551.0
+2024-08,54-56,Professional and Business Services,1113.0,19.0,2295.0
+2024-09,54-56,Professional and Business Services,1475.0,19.0,2085.0
+2024-10,54-56,Professional and Business Services,1482.0,18.0,1820.0
+2024-11,54-56,Professional and Business Services,2008.0,27.0,1780.0
+2024-12,54-56,Professional and Business Services,691.0,17.0,1259.0
+2025-01,54-56,Professional and Business Services,2986.0,39.0,1741.0
+2025-02,54-56,Professional and Business Services,4087.0,42.0,2434.0
+2025-03,54-56,Professional and Business Services,6068.0,62.0,4329.0
+2025-04,54-56,Professional and Business Services,6385.0,55.0,3405.0
+2025-05,54-56,Professional and Business Services,1999.0,27.0,3470.0
+2025-06,54-56,Professional and Business Services,3258.0,62.0,6346.0
+2025-07,54-56,Professional and Business Services,2118.0,39.0,2829.0
+2025-08,54-56,Professional and Business Services,1572.0,21.0,2158.0
+2025-09,54-56,Professional and Business Services,5735.0,39.0,3389.0
+2025-10,54-56,Professional and Business Services,4232.0,65.0,1751.0
+2025-11,54-56,Professional and Business Services,1055.0,17.0,5330.0
+2025-12,54-56,Professional and Business Services,890.0,14.0,3196.0
+2026-01,54-56,Professional and Business Services,2822.0,34.0,1217.0
+2026-02,54-56,Professional and Business Services,2638.0,45.0,974.0
+2026-03,54-56,Professional and Business Services,2614.0,59.0,2938.0
+2026-04,54-56,Professional and Business Services,5126.0,62.0,3257.0
+2026-05,54-56,Professional and Business Services,2624.0,21.0,2386.0
+2026-06,54-56,Professional and Business Services,1835.0,97.0,5200.0
+2026-07,54-56,Professional and Business Services,2248.0,27.0,1416.0
+2026-08,54-56,Professional and Business Services,3824.0,40.0,2241.0
+2026-09,54-56,Professional and Business Services,4110.0,49.0,2253.0
+2026-10,54-56,Professional and Business Services,3152.0,35.0,3785.0
+2026-11,54-56,Professional and Business Services,1551.0,63.0,3353.0
+2021-01,61-62,Education and Health Services,1137.0,5.0,461.0
+2021-02,61-62,Education and Health Services,848.0,8.0,350.0
+2021-03,61-62,Education and Health Services,1024.0,24.0,802.0
+2021-04,61-62,Education and Health Services,1185.0,20.0,643.0
+2021-05,61-62,Education and Health Services,167.0,5.0,1147.0
+2021-06,61-62,Education and Health Services,272.0,9.0,1175.0
+2021-07,61-62,Education and Health Services,248.0,6.0,182.0
+2021-08,61-62,Education and Health Services,684.0,3.0,225.0
+2021-09,61-62,Education and Health Services,242.0,6.0,486.0
+2021-10,61-62,Education and Health Services,495.0,19.0,882.0
+2021-11,61-62,Education and Health Services,2475.0,18.0,541.0
+2021-12,61-62,Education and Health Services,1187.0,8.0,1283.0
+2022-01,61-62,Education and Health Services,1839.0,13.0,1572.0
+2022-02,61-62,Education and Health Services,229.0,3.0,876.0
+2022-03,61-62,Education and Health Services,2189.0,12.0,1053.0
+2022-04,61-62,Education and Health Services,926.0,12.0,1974.0
+2022-05,61-62,Education and Health Services,931.0,8.0,499.0
+2022-06,61-62,Education and Health Services,1797.0,27.0,1132.0
+2022-07,61-62,Education and Health Services,2366.0,12.0,2276.0
+2022-08,61-62,Education and Health Services,1412.0,12.0,2085.0
+2022-09,61-62,Education and Health Services,1006.0,16.0,1540.0
+2022-10,61-62,Education and Health Services,1578.0,7.0,1336.0
+2022-11,61-62,Education and Health Services,1542.0,14.0,620.0
+2022-12,61-62,Education and Health Services,2327.0,14.0,1666.0
+2023-01,61-62,Education and Health Services,2575.0,39.0,4352.0
+2023-02,61-62,Education and Health Services,1235.0,11.0,530.0
+2023-03,61-62,Education and Health Services,2033.0,36.0,2268.0
+2023-04,61-62,Education and Health Services,946.0,20.0,917.0
+2023-05,61-62,Education and Health Services,1678.0,16.0,1284.0
+2023-06,61-62,Education and Health Services,2547.0,44.0,2782.0
+2023-07,61-62,Education and Health Services,1580.0,18.0,1329.0
+2023-08,61-62,Education and Health Services,2045.0,61.0,3403.0
+2023-09,61-62,Education and Health Services,1140.0,13.0,992.0
+2023-10,61-62,Education and Health Services,1820.0,11.0,980.0
+2023-11,61-62,Education and Health Services,1559.0,24.0,1424.0
+2023-12,61-62,Education and Health Services,1000.0,13.0,1858.0
+2024-01,61-62,Education and Health Services,977.0,12.0,1309.0
+2024-02,61-62,Education and Health Services,1361.0,14.0,803.0
+2024-03,61-62,Education and Health Services,886.0,15.0,727.0
+2024-04,61-62,Education and Health Services,1923.0,59.0,1562.0
+2024-05,61-62,Education and Health Services,1858.0,23.0,1886.0
+2024-06,61-62,Education and Health Services,1525.0,13.0,2512.0
+2024-07,61-62,Education and Health Services,1252.0,29.0,859.0
+2024-08,61-62,Education and Health Services,1037.0,12.0,2682.0
+2024-09,61-62,Education and Health Services,2165.0,32.0,1125.0
+2024-10,61-62,Education and Health Services,913.0,15.0,957.0
+2024-11,61-62,Education and Health Services,958.0,12.0,1885.0
+2024-12,61-62,Education and Health Services,564.0,14.0,536.0
+2025-01,61-62,Education and Health Services,1095.0,21.0,1331.0
+2025-02,61-62,Education and Health Services,1946.0,63.0,370.0
+2025-03,61-62,Education and Health Services,1755.0,35.0,2101.0
+2025-04,61-62,Education and Health Services,5014.0,66.0,4307.0
+2025-05,61-62,Education and Health Services,2008.0,43.0,1160.0
+2025-06,61-62,Education and Health Services,2142.0,48.0,3066.0
+2025-07,61-62,Education and Health Services,4033.0,60.0,4389.0
+2025-08,61-62,Education and Health Services,1642.0,35.0,841.0
+2025-09,61-62,Education and Health Services,2701.0,54.0,2577.0
+2025-10,61-62,Education and Health Services,5597.0,74.0,4944.0
+2025-11,61-62,Education and Health Services,1203.0,10.0,1770.0
+2025-12,61-62,Education and Health Services,599.0,7.0,1778.0
+2026-01,61-62,Education and Health Services,1615.0,31.0,1215.0
+2026-02,61-62,Education and Health Services,3399.0,43.0,782.0
+2026-03,61-62,Education and Health Services,1573.0,26.0,2164.0
+2026-04,61-62,Education and Health Services,4789.0,70.0,3054.0
+2026-05,61-62,Education and Health Services,1221.0,46.0,1932.0
+2026-06,61-62,Education and Health Services,1754.0,53.0,5554.0
+2026-07,61-62,Education and Health Services,1639.0,13.0,1641.0
+2026-08,61-62,Education and Health Services,3149.0,40.0,786.0
+2026-09,61-62,Education and Health Services,1031.0,51.0,2733.0
+2026-10,61-62,Education and Health Services,1174.0,13.0,1915.0
+2026-11,61-62,Education and Health Services,625.0,8.0,450.0
+2021-01,71-72,Leisure and Hospitality,2520.0,25.0,1402.0
+2021-02,71-72,Leisure and Hospitality,845.0,10.0,818.0
+2021-03,71-72,Leisure and Hospitality,864.0,7.0,254.0
+2021-04,71-72,Leisure and Hospitality,280.0,3.0,1500.0
+2021-05,71-72,Leisure and Hospitality,327.0,4.0,690.0
+2021-06,71-72,Leisure and Hospitality,696.0,6.0,302.0
+2021-07,71-72,Leisure and Hospitality,1132.0,8.0,348.0
+2021-08,71-72,Leisure and Hospitality,801.0,8.0,905.0
+2021-09,71-72,Leisure and Hospitality,938.0,6.0,895.0
+2021-10,71-72,Leisure and Hospitality,740.0,8.0,821.0
+2021-11,71-72,Leisure and Hospitality,801.0,7.0,1274.0
+2021-12,71-72,Leisure and Hospitality,179.0,7.0,754.0
+2022-01,71-72,Leisure and Hospitality,508.0,4.0,839.0
+2022-02,71-72,Leisure and Hospitality,794.0,12.0,566.0
+2022-03,71-72,Leisure and Hospitality,309.0,5.0,338.0
+2022-04,71-72,Leisure and Hospitality,507.0,6.0,433.0
+2022-05,71-72,Leisure and Hospitality,916.0,7.0,922.0
+2022-06,71-72,Leisure and Hospitality,564.0,7.0,318.0
+2022-07,71-72,Leisure and Hospitality,130.0,3.0,1018.0
+2022-08,71-72,Leisure and Hospitality,287.0,5.0,149.0
+2022-09,71-72,Leisure and Hospitality,683.0,6.0,177.0
+2022-10,71-72,Leisure and Hospitality,2597.0,9.0,772.0
+2022-11,71-72,Leisure and Hospitality,701.0,2.0,828.0
+2022-12,71-72,Leisure and Hospitality,694.0,6.0,970.0
+2023-01,71-72,Leisure and Hospitality,609.0,3.0,1746.0
+2023-02,71-72,Leisure and Hospitality,323.0,3.0,170.0
+2023-03,71-72,Leisure and Hospitality,334.0,3.0,1197.0
+2023-04,71-72,Leisure and Hospitality,340.0,5.0,230.0
+2023-05,71-72,Leisure and Hospitality,148.0,3.0,242.0
+2023-06,71-72,Leisure and Hospitality,526.0,6.0,166.0
+2023-07,71-72,Leisure and Hospitality,110.0,6.0,346.0
+2023-08,71-72,Leisure and Hospitality,1505.0,11.0,453.0
+2023-09,71-72,Leisure and Hospitality,627.0,6.0,1471.0
+2023-10,71-72,Leisure and Hospitality,1270.0,7.0,466.0
+2023-11,71-72,Leisure and Hospitality,554.0,16.0,381.0
+2023-12,71-72,Leisure and Hospitality,1535.0,61.0,317.0
+2024-01,71-72,Leisure and Hospitality,1285.0,17.0,1694.0
+2024-02,71-72,Leisure and Hospitality,923.0,20.0,1307.0
+2024-03,71-72,Leisure and Hospitality,226.0,7.0,518.0
+2024-04,71-72,Leisure and Hospitality,850.0,13.0,1749.0
+2024-05,71-72,Leisure and Hospitality,6016.0,21.0,4189.0
+2024-06,71-72,Leisure and Hospitality,580.0,7.0,1882.0
+2024-07,71-72,Leisure and Hospitality,445.0,10.0,1229.0
+2024-08,71-72,Leisure and Hospitality,665.0,10.0,453.0
+2024-09,71-72,Leisure and Hospitality,129.0,8.0,228.0
+2024-10,71-72,Leisure and Hospitality,1815.0,14.0,302.0
+2024-11,71-72,Leisure and Hospitality,1535.0,9.0,240.0
+2024-12,71-72,Leisure and Hospitality,758.0,13.0,1464.0
+2025-01,71-72,Leisure and Hospitality,526.0,6.0,2896.0
+2025-02,71-72,Leisure and Hospitality,1096.0,5.0,105.0
+2025-03,71-72,Leisure and Hospitality,1844.0,12.0,566.0
+2025-04,71-72,Leisure and Hospitality,688.0,9.0,637.0
+2025-05,71-72,Leisure and Hospitality,3597.0,30.0,3076.0
+2025-06,71-72,Leisure and Hospitality,1426.0,15.0,1476.0
+2025-07,71-72,Leisure and Hospitality,693.0,7.0,2369.0
+2025-08,71-72,Leisure and Hospitality,490.0,8.0,874.0
+2025-09,71-72,Leisure and Hospitality,1006.0,16.0,1684.0
+2025-10,71-72,Leisure and Hospitality,3839.0,36.0,622.0
+2025-11,71-72,Leisure and Hospitality,603.0,10.0,408.0
+2025-12,71-72,Leisure and Hospitality,356.0,4.0,2500.0
+2026-01,71-72,Leisure and Hospitality,898.0,17.0,1444.0
+2026-02,71-72,Leisure and Hospitality,2324.0,24.0,676.0
+2026-03,71-72,Leisure and Hospitality,552.0,9.0,577.0
+2026-04,71-72,Leisure and Hospitality,975.0,18.0,1709.0
+2026-05,71-72,Leisure and Hospitality,1026.0,12.0,1548.0
+2026-06,71-72,Leisure and Hospitality,1012.0,16.0,1410.0
+2026-07,71-72,Leisure and Hospitality,827.0,10.0,1100.0
+2026-08,71-72,Leisure and Hospitality,805.0,10.0,567.0
+2026-09,71-72,Leisure and Hospitality,723.0,4.0,1191.0
+2026-10,71-72,Leisure and Hospitality,721.0,17.0,724.0
+2026-11,71-72,Leisure and Hospitality,216.0,4.0,111.0
+2021-01,81,Other Services (except Public Administration),26.0,2.0,182.0
+2021-02,81,Other Services (except Public Administration),210.0,1.0,0.0
+2021-03,81,Other Services (except Public Administration),67.0,4.0,1218.0
+2021-04,81,Other Services (except Public Administration),1587.0,3.0,260.0
+2021-05,81,Other Services (except Public Administration),94.0,1.0,1.0
+2021-06,81,Other Services (except Public Administration),132.0,5.0,392.0
+2021-07,81,Other Services (except Public Administration),0.0,0.0,94.0
+2021-08,81,Other Services (except Public Administration),131.0,2.0,83.0
+2021-09,81,Other Services (except Public Administration),969.0,9.0,383.0
+2021-10,81,Other Services (except Public Administration),60.0,1.0,157.0
+2021-11,81,Other Services (except Public Administration),65.0,1.0,609.0
+2021-12,81,Other Services (except Public Administration),1187.0,9.0,965.0
+2022-01,81,Other Services (except Public Administration),768.0,3.0,65.0
+2022-02,81,Other Services (except Public Administration),123.0,2.0,282.0
+2022-03,81,Other Services (except Public Administration),666.0,7.0,362.0
+2022-04,81,Other Services (except Public Administration),86.0,1.0,819.0
+2022-05,81,Other Services (except Public Administration),197.0,3.0,299.0
+2022-06,81,Other Services (except Public Administration),0.0,0.0,215.0
+2022-07,81,Other Services (except Public Administration),459.0,3.0,75.0
+2022-08,81,Other Services (except Public Administration),334.0,3.0,0.0
+2022-09,81,Other Services (except Public Administration),112.0,1.0,593.0
+2022-10,81,Other Services (except Public Administration),432.0,10.0,310.0
+2022-11,81,Other Services (except Public Administration),47.0,2.0,112.0
+2022-12,81,Other Services (except Public Administration),444.0,12.0,248.0
+2023-01,81,Other Services (except Public Administration),51.0,1.0,589.0
+2023-02,81,Other Services (except Public Administration),0.0,0.0,109.0
+2023-03,81,Other Services (except Public Administration),210.0,2.0,7.0
+2023-04,81,Other Services (except Public Administration),343.0,18.0,55.0
+2023-05,81,Other Services (except Public Administration),465.0,5.0,404.0
+2023-06,81,Other Services (except Public Administration),426.0,3.0,150.0
+2023-07,81,Other Services (except Public Administration),27.0,6.0,677.0
+2023-08,81,Other Services (except Public Administration),337.0,5.0,378.0
+2023-09,81,Other Services (except Public Administration),414.0,3.0,71.0
+2023-10,81,Other Services (except Public Administration),384.0,4.0,275.0
+2023-11,81,Other Services (except Public Administration),55.0,1.0,69.0
+2023-12,81,Other Services (except Public Administration),107.0,1.0,508.0
+2024-01,81,Other Services (except Public Administration),0.0,0.0,55.0
+2024-02,81,Other Services (except Public Administration),64.0,1.0,107.0
+2024-03,81,Other Services (except Public Administration),206.0,9.0,120.0
+2024-04,81,Other Services (except Public Administration),331.0,13.0,64.0
+2024-05,81,Other Services (except Public Administration),403.0,9.0,129.0
+2024-06,81,Other Services (except Public Administration),269.0,11.0,142.0
+2024-07,81,Other Services (except Public Administration),234.0,4.0,344.0
+2024-08,81,Other Services (except Public Administration),9.0,1.0,327.0
+2024-09,81,Other Services (except Public Administration),388.0,2.0,221.0
+2024-10,81,Other Services (except Public Administration),696.0,11.0,259.0
+2024-11,81,Other Services (except Public Administration),311.0,2.0,617.0
+2024-12,81,Other Services (except Public Administration),41.0,2.0,377.0
+2025-01,81,Other Services (except Public Administration),457.0,4.0,394.0
+2025-02,81,Other Services (except Public Administration),1480.0,7.0,0.0
+2025-03,81,Other Services (except Public Administration),811.0,8.0,719.0
+2025-04,81,Other Services (except Public Administration),610.0,13.0,1445.0
+2025-05,81,Other Services (except Public Administration),686.0,16.0,831.0
+2025-06,81,Other Services (except Public Administration),607.0,8.0,1420.0
+2025-07,81,Other Services (except Public Administration),1023.0,13.0,230.0
+2025-08,81,Other Services (except Public Administration),404.0,8.0,572.0
+2025-09,81,Other Services (except Public Administration),738.0,11.0,632.0
+2025-10,81,Other Services (except Public Administration),1080.0,10.0,367.0
+2025-11,81,Other Services (except Public Administration),361.0,16.0,697.0
+2025-12,81,Other Services (except Public Administration),273.0,2.0,1137.0
+2026-01,81,Other Services (except Public Administration),372.0,10.0,321.0
+2026-02,81,Other Services (except Public Administration),349.0,6.0,331.0
+2026-03,81,Other Services (except Public Administration),279.0,6.0,361.0
+2026-04,81,Other Services (except Public Administration),651.0,20.0,223.0
+2026-05,81,Other Services (except Public Administration),71.0,4.0,235.0
+2026-06,81,Other Services (except Public Administration),101.0,2.0,790.0
+2026-07,81,Other Services (except Public Administration),66.0,4.0,34.0
+2026-08,81,Other Services (except Public Administration),535.0,27.0,56.0
+2026-09,81,Other Services (except Public Administration),638.0,10.0,10.0
+2026-10,81,Other Services (except Public Administration),611.0,34.0,1215.0
+2026-11,81,Other Services (except Public Administration),548.0,4.0,533.0
+2021-01,92,Public Administration,0.0,0.0,1150.0
+2021-02,92,Public Administration,0.0,0.0,147.0
+2021-03,92,Public Administration,112.0,1.0,0.0
+2021-04,92,Public Administration,4.0,1.0,0.0
+2021-06,92,Public Administration,0.0,0.0,112.0
+2021-07,92,Public Administration,0.0,0.0,4.0
+2021-10,92,Public Administration,616.0,1.0,0.0
+2021-11,92,Public Administration,231.0,3.0,0.0
+2021-12,92,Public Administration,0.0,0.0,847.0
+2022-01,92,Public Administration,238.0,6.0,79.0
+2022-03,92,Public Administration,57.0,6.0,0.0
+2022-04,92,Public Administration,176.0,1.0,159.0
+2022-06,92,Public Administration,0.0,0.0,233.0
+2022-07,92,Public Administration,387.0,6.0,0.0
+2022-09,92,Public Administration,59.0,2.0,302.0
+2022-10,92,Public Administration,0.0,0.0,144.0
+2022-11,92,Public Administration,81.0,1.0,0.0
+2023-02,92,Public Administration,64.0,1.0,145.0
+2023-03,92,Public Administration,165.0,2.0,100.0
+2023-05,92,Public Administration,302.0,2.0,65.0
+2023-06,92,Public Administration,1.0,1.0,54.0
+2023-07,92,Public Administration,29.0,1.0,0.0
+2023-08,92,Public Administration,6.0,1.0,278.0
+2023-10,92,Public Administration,27.0,1.0,6.0
+2023-11,92,Public Administration,117.0,2.0,0.0
+2023-12,92,Public Administration,0.0,0.0,27.0
+2024-01,92,Public Administration,98.0,1.0,117.0
+2024-02,92,Public Administration,195.0,11.0,0.0
+2024-03,92,Public Administration,28.0,1.0,321.0
+2024-04,92,Public Administration,419.0,6.0,95.0
+2024-05,92,Public Administration,683.0,4.0,182.0
+2024-06,92,Public Administration,0.0,0.0,654.0
+2024-07,92,Public Administration,0.0,0.0,112.0
+2024-08,92,Public Administration,9.0,1.0,68.0
+2024-09,92,Public Administration,900.0,1.0,0.0
+2024-10,92,Public Administration,91.0,1.0,0.0
+2024-12,92,Public Administration,158.0,1.0,991.0
+2025-01,92,Public Administration,406.0,1.0,0.0
+2025-02,92,Public Administration,335.0,3.0,705.0
+2025-03,92,Public Administration,2755.0,11.0,158.0
+2025-04,92,Public Administration,582.0,7.0,0.0
+2025-05,92,Public Administration,0.0,0.0,2755.0
+2025-06,92,Public Administration,1193.0,5.0,1199.0
+2025-07,92,Public Administration,148.0,3.0,276.0
+2025-08,92,Public Administration,5.0,1.0,423.0
+2025-09,92,Public Administration,424.0,1.0,66.0
+2025-10,92,Public Administration,1114.0,51.0,101.0
+2025-11,92,Public Administration,0.0,0.0,536.0
+2025-12,92,Public Administration,0.0,0.0,201.0
+2026-01,92,Public Administration,0.0,0.0,639.0
+2026-02,92,Public Administration,275.0,5.0,0.0
+2026-03,92,Public Administration,1220.0,9.0,56.0
+2026-04,92,Public Administration,158.0,6.0,75.0
+2026-05,92,Public Administration,725.0,2.0,1288.0
+2026-06,92,Public Administration,279.0,3.0,674.0
+2026-07,92,Public Administration,3.0,1.0,0.0
+2026-08,92,Public Administration,532.0,5.0,679.0
+2026-09,92,Public Administration,57.0,1.0,305.0
+2026-10,92,Public Administration,22.0,1.0,126.0
+2026-11,92,Public Administration,275.0,8.0,382.0
+2021-01,99,Unclassified,6476.0,81.0,7760.0
+2021-02,99,Unclassified,7236.0,56.0,4607.0
+2021-03,99,Unclassified,4583.0,73.0,6632.0
+2021-04,99,Unclassified,8463.0,87.0,4687.0
+2021-05,99,Unclassified,3732.0,39.0,7174.0
+2021-06,99,Unclassified,3617.0,37.0,4751.0
+2021-07,99,Unclassified,3453.0,40.0,3701.0
+2021-08,99,Unclassified,3752.0,41.0,3021.0
+2021-09,99,Unclassified,4282.0,59.0,4630.0
+2021-10,99,Unclassified,4430.0,33.0,4163.0
+2021-11,99,Unclassified,2560.0,30.0,1824.0
+2021-12,99,Unclassified,3207.0,44.0,4335.0
+2022-01,99,Unclassified,2685.0,34.0,4162.0
+2022-02,99,Unclassified,3997.0,41.0,2463.0
+2022-03,99,Unclassified,4459.0,51.0,5062.0
+2022-04,99,Unclassified,6998.0,58.0,3552.0
+2022-05,99,Unclassified,4533.0,55.0,4111.0
+2022-06,99,Unclassified,5177.0,43.0,6052.0
+2022-07,99,Unclassified,4033.0,45.0,5448.0
+2022-08,99,Unclassified,5674.0,51.0,4794.0
+2022-09,99,Unclassified,11100.0,99.0,5394.0
+2022-10,99,Unclassified,4756.0,91.0,4851.0
+2022-11,99,Unclassified,3801.0,84.0,7968.0
+2022-12,99,Unclassified,6214.0,91.0,7078.0
+2023-01,99,Unclassified,6703.0,77.0,5609.0
+2023-02,99,Unclassified,6281.0,95.0,5965.0
+2023-03,99,Unclassified,8382.0,86.0,8752.0
+2023-04,99,Unclassified,8974.0,94.0,5274.0
+2023-05,99,Unclassified,6111.0,76.0,6227.0
+2023-06,99,Unclassified,5342.0,75.0,9897.0
+2023-07,99,Unclassified,3247.0,67.0,5985.0
+2023-08,99,Unclassified,9352.0,109.0,5465.0
+2023-09,99,Unclassified,6921.0,75.0,6074.0
+2023-10,99,Unclassified,8900.0,125.0,7836.0
+2023-11,99,Unclassified,5889.0,89.0,4947.0
+2023-12,99,Unclassified,4699.0,110.0,7650.0
+2024-01,99,Unclassified,10602.0,165.0,7679.0
+2024-02,99,Unclassified,7862.0,106.0,5063.0
+2024-03,99,Unclassified,5698.0,85.0,9702.0
+2024-04,99,Unclassified,5947.0,111.0,5885.0
+2024-05,99,Unclassified,10014.0,273.0,8125.0
+2024-06,99,Unclassified,6112.0,66.0,8149.0
+2024-07,99,Unclassified,5376.0,67.0,6937.0
+2024-08,99,Unclassified,6871.0,101.0,6496.0
+2024-09,99,Unclassified,8656.0,121.0,5508.0
+2024-10,99,Unclassified,4650.0,78.0,5570.0
+2024-11,99,Unclassified,6872.0,221.0,6782.0
+2024-12,99,Unclassified,6972.0,83.0,9547.0
+2025-01,99,Unclassified,8104.0,114.0,6468.0
+2025-02,99,Unclassified,9778.0,123.0,5169.0
+2025-03,99,Unclassified,7941.0,86.0,13166.0
+2025-04,99,Unclassified,7000.0,117.0,6989.0
+2025-05,99,Unclassified,15233.0,97.0,6833.0
+2025-06,99,Unclassified,8212.0,118.0,9112.0
+2025-07,99,Unclassified,5066.0,197.0,14008.0
+2025-08,99,Unclassified,8066.0,111.0,6128.0
+2025-09,99,Unclassified,9034.0,122.0,6215.0
+2025-10,99,Unclassified,11789.0,183.0,8661.0
+2025-11,99,Unclassified,10270.0,72.0,10231.0
+2025-12,99,Unclassified,5911.0,58.0,7741.0
+2026-01,99,Unclassified,6040.0,125.0,8234.0
+2026-02,99,Unclassified,4019.0,83.0,8292.0
+2026-03,99,Unclassified,4070.0,61.0,8445.0
+2026-04,99,Unclassified,5357.0,80.0,3682.0
+2026-05,99,Unclassified,3274.0,58.0,3642.0
+2026-06,99,Unclassified,3088.0,78.0,5311.0
+2026-07,99,Unclassified,6149.0,77.0,3608.0
+2026-08,99,Unclassified,7194.0,81.0,4085.0
+2026-09,99,Unclassified,10989.0,83.0,5760.0
+2026-10,99,Unclassified,7336.0,89.0,5903.0
+2026-11,99,Unclassified,4952.0,62.0,10784.0

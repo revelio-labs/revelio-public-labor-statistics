@@ -1,0 +1,1563 @@
+month,soc2d_code,soc2d_name,employment_nsa,employment_sa
+2021-01,11,Management,19251524,19214695
+2021-01,13,Business and Financial Operations,7939490,7918254
+2021-01,15,Computer and Mathematical,7675746,7667571
+2021-01,17,Architecture and Engineering,3670250,3672634
+2021-01,19,"Life, Physical, and Social Science",2657523,2656846
+2021-01,21,Community and Social Service,3424003,3424110
+2021-01,23,Legal,1669515,1665789
+2021-01,25,Educational Instruction and Library,6937341,6878178
+2021-01,27,"Arts, Design, Entertainment, Sports, and Media",3085326,3088615
+2021-01,29,Healthcare Practitioners and Technical,10618853,10602550
+2021-01,31,Healthcare Support,5657799,5659440
+2021-01,33,Protective Service,3962253,3982636
+2021-01,35,Food Preparation and Serving Related,11409199,11461307
+2021-01,37,Building and Grounds Cleaning and Maintenance,2720988,2739090
+2021-01,39,Personal Care and Service,3970271,3983172
+2021-01,41,Sales and Related,13199495,13194271
+2021-01,43,Office and Administrative Support,15285147,15273294
+2021-01,45,"Farming, Fishing, and Forestry",228635,230713
+2021-01,47,Construction and Extraction,3892469,3903215
+2021-01,49,"Installation, Maintenance, and Repair",4788283,4795039
+2021-01,51,Production,5063312,5069922
+2021-01,53,Transportation and Material Moving,9069768,9069285
+2021-02,11,Management,19232152,19257945
+2021-02,13,Business and Financial Operations,7947374,7951893
+2021-02,15,Computer and Mathematical,7685327,7695887
+2021-02,17,Architecture and Engineering,3672083,3686133
+2021-02,19,"Life, Physical, and Social Science",2661537,2669732
+2021-02,21,Community and Social Service,3424063,3435929
+2021-02,23,Legal,1667564,1673117
+2021-02,25,Educational Instruction and Library,6927407,6892897
+2021-02,27,"Arts, Design, Entertainment, Sports, and Media",3084023,3099610
+2021-02,29,Healthcare Practitioners and Technical,10627259,10636164
+2021-02,31,Healthcare Support,5660897,5679686
+2021-02,33,Protective Service,3954802,3984567
+2021-02,35,Food Preparation and Serving Related,11399231,11500390
+2021-02,37,Building and Grounds Cleaning and Maintenance,2722357,2747512
+2021-02,39,Personal Care and Service,3960662,3989745
+2021-02,41,Sales and Related,13161217,13230548
+2021-02,43,Office and Administrative Support,15272425,15310612
+2021-02,45,"Farming, Fishing, and Forestry",228199,231158
+2021-02,47,Construction and Extraction,3888576,3908338
+2021-02,49,"Installation, Maintenance, and Repair",4786183,4802360
+2021-02,51,Production,5061274,5080425
+2021-02,53,Transportation and Material Moving,9041902,9086500
+2021-03,11,Management,19296236,19320203
+2021-03,13,Business and Financial Operations,7986525,7997230
+2021-03,15,Computer and Mathematical,7720546,7734280
+2021-03,17,Architecture and Engineering,3686065,3703289
+2021-03,19,"Life, Physical, and Social Science",2677075,2683917
+2021-03,21,Community and Social Service,3436881,3449740
+2021-03,23,Legal,1674012,1680606
+2021-03,25,Educational Instruction and Library,6934799,6907146
+2021-03,27,"Arts, Design, Entertainment, Sports, and Media",3098609,3112608
+2021-03,29,Healthcare Practitioners and Technical,10662308,10677545
+2021-03,31,Healthcare Support,5686710,5701005
+2021-03,33,Protective Service,3958368,3985208
+2021-03,35,Food Preparation and Serving Related,11482304,11553142
+2021-03,37,Building and Grounds Cleaning and Maintenance,2735780,2755104
+2021-03,39,Personal Care and Service,3975728,3998284
+2021-03,41,Sales and Related,13210971,13273364
+2021-03,43,Office and Administrative Support,15325614,15357743
+2021-03,45,"Farming, Fishing, and Forestry",229401,231918
+2021-03,47,Construction and Extraction,3899108,3916593
+2021-03,49,"Installation, Maintenance, and Repair",4797511,4810337
+2021-03,51,Production,5076425,5090264
+2021-03,53,Transportation and Material Moving,9062141,9095091
+2021-04,11,Management,19338947,19357964
+2021-04,13,Business and Financial Operations,8009673,8030969
+2021-04,15,Computer and Mathematical,7738314,7759451
+2021-04,17,Architecture and Engineering,3693984,3715965
+2021-04,19,"Life, Physical, and Social Science",2688468,2696395
+2021-04,21,Community and Social Service,3444291,3459383
+2021-04,23,Legal,1678037,1687379
+2021-04,25,Educational Instruction and Library,6934117,6917637
+2021-04,27,"Arts, Design, Entertainment, Sports, and Media",3109397,3122821
+2021-04,29,Healthcare Practitioners and Technical,10673616,10705435
+2021-04,31,Healthcare Support,5700434,5715797
+2021-04,33,Protective Service,3963233,3983698
+2021-04,35,Food Preparation and Serving Related,11562105,11652147
+2021-04,37,Building and Grounds Cleaning and Maintenance,2749359,2761508
+2021-04,39,Personal Care and Service,3990413,4020743
+2021-04,41,Sales and Related,13250424,13310386
+2021-04,43,Office and Administrative Support,15350714,15386002
+2021-04,45,"Farming, Fishing, and Forestry",230765,232688
+2021-04,47,Construction and Extraction,3906250,3921195
+2021-04,49,"Installation, Maintenance, and Repair",4806100,4817321
+2021-04,51,Production,5084174,5099122
+2021-04,53,Transportation and Material Moving,9079336,9112083
+2021-05,11,Management,19397304,19408907
+2021-05,13,Business and Financial Operations,8047824,8068256
+2021-05,15,Computer and Mathematical,7771310,7782745
+2021-05,17,Architecture and Engineering,3722272,3727803
+2021-05,19,"Life, Physical, and Social Science",2712771,2708841
+2021-05,21,Community and Social Service,3468805,3472438
+2021-05,23,Legal,1693326,1692490
+2021-05,25,Educational Instruction and Library,6922692,6936332
+2021-05,27,"Arts, Design, Entertainment, Sports, and Media",3138453,3147238
+2021-05,29,Healthcare Practitioners and Technical,10703304,10735183
+2021-05,31,Healthcare Support,5736836,5727066
+2021-05,33,Protective Service,4006019,3986822
+2021-05,35,Food Preparation and Serving Related,11757156,11707921
+2021-05,37,Building and Grounds Cleaning and Maintenance,2780254,2769029
+2021-05,39,Personal Care and Service,4044074,4032963
+2021-05,41,Sales and Related,13352356,13362030
+2021-05,43,Office and Administrative Support,15418784,15428220
+2021-05,45,"Farming, Fishing, and Forestry",234480,233330
+2021-05,47,Construction and Extraction,3927017,3921634
+2021-05,49,"Installation, Maintenance, and Repair",4829762,4827225
+2021-05,51,Production,5111055,5109539
+2021-05,53,Transportation and Material Moving,9134216,9138599
+2021-06,11,Management,19464721,19477876
+2021-06,13,Business and Financial Operations,8111627,8116123
+2021-06,15,Computer and Mathematical,7828928,7830434
+2021-06,17,Architecture and Engineering,3755817,3743602
+2021-06,19,"Life, Physical, and Social Science",2725654,2725078
+2021-06,21,Community and Social Service,3501248,3487876
+2021-06,23,Legal,1706043,1704778
+2021-06,25,Educational Instruction and Library,6841008,6960374
+2021-06,27,"Arts, Design, Entertainment, Sports, and Media",3176747,3161041
+2021-06,29,Healthcare Practitioners and Technical,10756188,10773545
+2021-06,31,Healthcare Support,5765741,5746079
+2021-06,33,Protective Service,4030999,3990589
+2021-06,35,Food Preparation and Serving Related,11933805,11840699
+2021-06,37,Building and Grounds Cleaning and Maintenance,2805633,2775820
+2021-06,39,Personal Care and Service,4080793,4045278
+2021-06,41,Sales and Related,13462421,13440638
+2021-06,43,Office and Administrative Support,15499966,15482126
+2021-06,45,"Farming, Fishing, and Forestry",237601,234085
+2021-06,47,Construction and Extraction,3949818,3928699
+2021-06,49,"Installation, Maintenance, and Repair",4853278,4837393
+2021-06,51,Production,5141422,5121763
+2021-06,53,Transportation and Material Moving,9194464,9169136
+2021-07,11,Management,19514355,19524507
+2021-07,13,Business and Financial Operations,8151205,8152838
+2021-07,15,Computer and Mathematical,7864553,7858485
+2021-07,17,Architecture and Engineering,3771315,3752883
+2021-07,19,"Life, Physical, and Social Science",2732346,2736590
+2021-07,21,Community and Social Service,3506865,3498212
+2021-07,23,Legal,1710447,1712541
+2021-07,25,Educational Instruction and Library,6768044,6967768
+2021-07,27,"Arts, Design, Entertainment, Sports, and Media",3188817,3173076
+2021-07,29,Healthcare Practitioners and Technical,10796534,10797732
+2021-07,31,Healthcare Support,5773836,5758124
+2021-07,33,Protective Service,4030732,3988580
+2021-07,35,Food Preparation and Serving Related,12004761,11907765
+2021-07,37,Building and Grounds Cleaning and Maintenance,2814090,2782706
+2021-07,39,Personal Care and Service,4091751,4056797
+2021-07,41,Sales and Related,13509239,13471378
+2021-07,43,Office and Administrative Support,15529169,15516205
+2021-07,45,"Farming, Fishing, and Forestry",238576,234755
+2021-07,47,Construction and Extraction,3956836,3933278
+2021-07,49,"Installation, Maintenance, and Repair",4860903,4844854
+2021-07,51,Production,5149006,5129090
+2021-07,53,Transportation and Material Moving,9214588,9195881
+2021-08,11,Management,19608263,19578157
+2021-08,13,Business and Financial Operations,8210456,8197958
+2021-08,15,Computer and Mathematical,7912887,7891746
+2021-08,17,Architecture and Engineering,3791867,3768294
+2021-08,19,"Life, Physical, and Social Science",2764113,2749961
+2021-08,21,Community and Social Service,3533316,3510181
+2021-08,23,Legal,1722207,1721059
+2021-08,25,Educational Instruction and Library,6994320,6980793
+2021-08,27,"Arts, Design, Entertainment, Sports, and Media",3218376,3185666
+2021-08,29,Healthcare Practitioners and Technical,10850711,10828032
+2021-08,31,Healthcare Support,5792801,5772565
+2021-08,33,Protective Service,4024902,3987470
+2021-08,35,Food Preparation and Serving Related,12068366,11918970
+2021-08,37,Building and Grounds Cleaning and Maintenance,2816949,2788484
+2021-08,39,Personal Care and Service,4110133,4066042
+2021-08,41,Sales and Related,13560535,13515901
+2021-08,43,Office and Administrative Support,15595342,15559328
+2021-08,45,"Farming, Fishing, and Forestry",239009,235445
+2021-08,47,Construction and Extraction,3961767,3942644
+2021-08,49,"Installation, Maintenance, and Repair",4871548,4851472
+2021-08,51,Production,5162681,5139827
+2021-08,53,Transportation and Material Moving,9241776,9212558
+2021-09,11,Management,19650872,19629524
+2021-09,13,Business and Financial Operations,8256395,8242211
+2021-09,15,Computer and Mathematical,7942539,7926883
+2021-09,17,Architecture and Engineering,3798169,3784609
+2021-09,19,"Life, Physical, and Social Science",2771905,2763916
+2021-09,21,Community and Social Service,3524700,3523151
+2021-09,23,Legal,1731910,1728573
+2021-09,25,Educational Instruction and Library,7036241,6995891
+2021-09,27,"Arts, Design, Entertainment, Sports, and Media",3202144,3201327
+2021-09,29,Healthcare Practitioners and Technical,10881594,10864592
+2021-09,31,Healthcare Support,5787139,5787387
+2021-09,33,Protective Service,3990215,3988354
+2021-09,35,Food Preparation and Serving Related,11955106,11945408
+2021-09,37,Building and Grounds Cleaning and Maintenance,2798214,2795283
+2021-09,39,Personal Care and Service,4076622,4078707
+2021-09,41,Sales and Related,13530634,13528155
+2021-09,43,Office and Administrative Support,15595608,15601450
+2021-09,45,"Farming, Fishing, and Forestry",236230,235985
+2021-09,47,Construction and Extraction,3948096,3944211
+2021-09,49,"Installation, Maintenance, and Repair",4864527,4861239
+2021-09,51,Production,5148385,5147202
+2021-09,53,Transportation and Material Moving,9211700,9218767
+2021-10,11,Management,19708686,19680009
+2021-10,13,Business and Financial Operations,8302843,8283355
+2021-10,15,Computer and Mathematical,7977239,7959420
+2021-10,17,Architecture and Engineering,3808145,3799158
+2021-10,19,"Life, Physical, and Social Science",2781791,2775591
+2021-10,21,Community and Social Service,3536491,3533825
+2021-10,23,Legal,1744265,1736486
+2021-10,25,Educational Instruction and Library,7060027,7009619
+2021-10,27,"Arts, Design, Entertainment, Sports, and Media",3211421,3211599
+2021-10,29,Healthcare Practitioners and Technical,10915518,10885815
+2021-10,31,Healthcare Support,5801102,5801498
+2021-10,33,Protective Service,3975639,3985928
+2021-10,35,Food Preparation and Serving Related,11983559,11984607
+2021-10,37,Building and Grounds Cleaning and Maintenance,2795857,2800251
+2021-10,39,Personal Care and Service,4080496,4085162
+2021-10,41,Sales and Related,13588981,13557731
+2021-10,43,Office and Administrative Support,15654705,15639442
+2021-10,45,"Farming, Fishing, and Forestry",236634,236905
+2021-10,47,Construction and Extraction,3951865,3948500
+2021-10,49,"Installation, Maintenance, and Repair",4870710,4869253
+2021-10,51,Production,5158819,5158428
+2021-10,53,Transportation and Material Moving,9243242,9235552
+2021-11,11,Management,19760254,19743427
+2021-11,13,Business and Financial Operations,8343052,8330236
+2021-11,15,Computer and Mathematical,8008479,8000188
+2021-11,17,Architecture and Engineering,3817481,3817302
+2021-11,19,"Life, Physical, and Social Science",2790911,2790125
+2021-11,21,Community and Social Service,3547597,3547384
+2021-11,23,Legal,1751334,1744421
+2021-11,25,Educational Instruction and Library,7073480,7026787
+2021-11,27,"Arts, Design, Entertainment, Sports, and Media",3221876,3223898
+2021-11,29,Healthcare Practitioners and Technical,10934992,10915554
+2021-11,31,Healthcare Support,5813109,5817308
+2021-11,33,Protective Service,3970447,3986755
+2021-11,35,Food Preparation and Serving Related,12007802,12029360
+2021-11,37,Building and Grounds Cleaning and Maintenance,2796914,2807126
+2021-11,39,Personal Care and Service,4084978,4094911
+2021-11,41,Sales and Related,13642613,13598097
+2021-11,43,Office and Administrative Support,15717143,15693748
+2021-11,45,"Farming, Fishing, and Forestry",236502,237441
+2021-11,47,Construction and Extraction,3953508,3957123
+2021-11,49,"Installation, Maintenance, and Repair",4879054,4881138
+2021-11,51,Production,5168798,5170864
+2021-11,53,Transportation and Material Moving,9279626,9257674
+2021-12,11,Management,19769358,19797058
+2021-12,13,Business and Financial Operations,8355014,8372993
+2021-12,15,Computer and Mathematical,8013327,8031544
+2021-12,17,Architecture and Engineering,3818073,3832495
+2021-12,19,"Life, Physical, and Social Science",2794706,2802807
+2021-12,21,Community and Social Service,3551722,3558402
+2021-12,23,Legal,1751727,1752182
+2021-12,25,Educational Instruction and Library,7077938,7039950
+2021-12,27,"Arts, Design, Entertainment, Sports, and Media",3227484,3236608
+2021-12,29,Healthcare Practitioners and Technical,10941933,10942123
+2021-12,31,Healthcare Support,5823707,5832653
+2021-12,33,Protective Service,3968754,3986892
+2021-12,35,Food Preparation and Serving Related,12022760,12074268
+2021-12,37,Building and Grounds Cleaning and Maintenance,2797820,2814188
+2021-12,39,Personal Care and Service,4089249,4103694
+2021-12,41,Sales and Related,13645000,13636748
+2021-12,43,Office and Administrative Support,15728279,15731162
+2021-12,45,"Farming, Fishing, and Forestry",236526,238165
+2021-12,47,Construction and Extraction,3948611,3960380
+2021-12,49,"Installation, Maintenance, and Repair",4877782,4889120
+2021-12,51,Production,5167764,5179169
+2021-12,53,Transportation and Material Moving,9289695,9279140
+2022-01,11,Management,19883080,19851300
+2022-01,13,Business and Financial Operations,8438643,8416812
+2022-01,15,Computer and Mathematical,8075381,8067749
+2022-01,17,Architecture and Engineering,3845729,3848446
+2022-01,19,"Life, Physical, and Social Science",2818339,2817171
+2022-01,21,Community and Social Service,3571291,3571038
+2022-01,23,Legal,1763675,1760056
+2022-01,25,Educational Instruction and Library,7110872,7054805
+2022-01,27,"Arts, Design, Entertainment, Sports, and Media",3245162,3248830
+2022-01,29,Healthcare Practitioners and Technical,10986714,10972084
+2022-01,31,Healthcare Support,5842877,5847343
+2022-01,33,Protective Service,3966076,3985785
+2022-01,35,Food Preparation and Serving Related,12047815,12111891
+2022-01,37,Building and Grounds Cleaning and Maintenance,2802923,2818966
+2022-01,39,Personal Care and Service,4097665,4113017
+2022-01,41,Sales and Related,13672697,13671946
+2022-01,43,Office and Administrative Support,15783641,15773091
+2022-01,45,"Farming, Fishing, and Forestry",236484,238723
+2022-01,47,Construction and Extraction,3953694,3963769
+2022-01,49,"Installation, Maintenance, and Repair",4890111,4896914
+2022-01,51,Production,5180931,5187843
+2022-01,53,Transportation and Material Moving,9300761,9301359
+2022-02,11,Management,19886883,19909663
+2022-02,13,Business and Financial Operations,8459680,8462565
+2022-02,15,Computer and Mathematical,8095425,8105400
+2022-02,17,Architecture and Engineering,3853440,3867705
+2022-02,19,"Life, Physical, and Social Science",2824419,2831335
+2022-02,21,Community and Social Service,3572982,3583829
+2022-02,23,Legal,1763627,1769144
+2022-02,25,Educational Instruction and Library,7106262,7072141
+2022-02,27,"Arts, Design, Entertainment, Sports, and Media",3247066,3261623
+2022-02,29,Healthcare Practitioners and Technical,10996948,11005297
+2022-02,31,Healthcare Support,5845581,5863425
+2022-02,33,Protective Service,3958992,3987107
+2022-02,35,Food Preparation and Serving Related,12048512,12155786
+2022-02,37,Building and Grounds Cleaning and Maintenance,2802064,2824558
+2022-02,39,Personal Care and Service,4093626,4123198
+2022-02,41,Sales and Related,13652142,13719381
+2022-02,43,Office and Administrative Support,15782824,15816249
+2022-02,45,"Farming, Fishing, and Forestry",236324,239308
+2022-02,47,Construction and Extraction,3950951,3969130
+2022-02,49,"Installation, Maintenance, and Repair",4892583,4907748
+2022-02,51,Production,5181697,5198691
+2022-02,53,Transportation and Material Moving,9285775,9324623
+2022-03,11,Management,19945270,19966925
+2022-03,13,Business and Financial Operations,8499316,8508875
+2022-03,15,Computer and Mathematical,8129639,8142202
+2022-03,17,Architecture and Engineering,3866015,3883784
+2022-03,19,"Life, Physical, and Social Science",2837427,2843114
+2022-03,21,Community and Social Service,3582444,3594397
+2022-03,23,Legal,1769056,1775751
+2022-03,25,Educational Instruction and Library,7114046,7085037
+2022-03,27,"Arts, Design, Entertainment, Sports, and Media",3260547,3273204
+2022-03,29,Healthcare Practitioners and Technical,11014075,11025108
+2022-03,31,Healthcare Support,5863362,5878051
+2022-03,33,Protective Service,3962143,3986967
+2022-03,35,Food Preparation and Serving Related,12115980,12195250
+2022-03,37,Building and Grounds Cleaning and Maintenance,2808741,2826930
+2022-03,39,Personal Care and Service,4109320,4131703
+2022-03,41,Sales and Related,13693114,13753445
+2022-03,43,Office and Administrative Support,15814378,15839668
+2022-03,45,"Farming, Fishing, and Forestry",237981,240443
+2022-03,47,Construction and Extraction,3957897,3973139
+2022-03,49,"Installation, Maintenance, and Repair",4903583,4915633
+2022-03,51,Production,5194781,5206970
+2022-03,53,Transportation and Material Moving,9298167,9327959
+2022-04,11,Management,19990025,20009682
+2022-04,13,Business and Financial Operations,8524353,8547573
+2022-04,15,Computer and Mathematical,8151446,8174544
+2022-04,17,Architecture and Engineering,3873807,3897511
+2022-04,19,"Life, Physical, and Social Science",2845644,2853483
+2022-04,21,Community and Social Service,3588056,3600809
+2022-04,23,Legal,1771317,1781355
+2022-04,25,Educational Instruction and Library,7112829,7093785
+2022-04,27,"Arts, Design, Entertainment, Sports, and Media",3271052,3283872
+2022-04,29,Healthcare Practitioners and Technical,11016319,11049014
+2022-04,31,Healthcare Support,5875774,5891186
+2022-04,33,Protective Service,3965952,3984248
+2022-04,35,Food Preparation and Serving Related,12167133,12236578
+2022-04,37,Building and Grounds Cleaning and Maintenance,2818811,2831254
+2022-04,39,Personal Care and Service,4124545,4148533
+2022-04,41,Sales and Related,13723677,13782084
+2022-04,43,Office and Administrative Support,15830190,15863824
+2022-04,45,"Farming, Fishing, and Forestry",238070,239978
+2022-04,47,Construction and Extraction,3962128,3976175
+2022-04,49,"Installation, Maintenance, and Repair",4908466,4919486
+2022-04,51,Production,5201953,5214257
+2022-04,53,Transportation and Material Moving,9305736,9336286
+2022-05,11,Management,20055600,20067843
+2022-05,13,Business and Financial Operations,8573305,8595157
+2022-05,15,Computer and Mathematical,8200242,8211884
+2022-05,17,Architecture and Engineering,3913388,3920234
+2022-05,19,"Life, Physical, and Social Science",2871821,2868235
+2022-05,21,Community and Social Service,3615719,3620075
+2022-05,23,Legal,1789626,1788873
+2022-05,25,Educational Instruction and Library,7099193,7108560
+2022-05,27,"Arts, Design, Entertainment, Sports, and Media",3300725,3306775
+2022-05,29,Healthcare Practitioners and Technical,11043952,11075518
+2022-05,31,Healthcare Support,5919712,5909069
+2022-05,33,Protective Service,4007057,3988952
+2022-05,35,Food Preparation and Serving Related,12329238,12276904
+2022-05,37,Building and Grounds Cleaning and Maintenance,2849204,2838557
+2022-05,39,Personal Care and Service,4176861,4162294
+2022-05,41,Sales and Related,13818190,13823926
+2022-05,43,Office and Administrative Support,15894237,15900985
+2022-05,45,"Farming, Fishing, and Forestry",242156,240807
+2022-05,47,Construction and Extraction,3987584,3982725
+2022-05,49,"Installation, Maintenance, and Repair",4932410,4928657
+2022-05,51,Production,5228051,5224676
+2022-05,53,Transportation and Material Moving,9347178,9349359
+2022-06,11,Management,20106704,20120155
+2022-06,13,Business and Financial Operations,8635012,8638853
+2022-06,15,Computer and Mathematical,8261572,8264006
+2022-06,17,Architecture and Engineering,3952898,3940574
+2022-06,19,"Life, Physical, and Social Science",2881221,2881493
+2022-06,21,Community and Social Service,3645679,3634542
+2022-06,23,Legal,1798471,1797205
+2022-06,25,Educational Instruction and Library,6997747,7110368
+2022-06,27,"Arts, Design, Entertainment, Sports, and Media",3333173,3319348
+2022-06,29,Healthcare Practitioners and Technical,11089421,11105418
+2022-06,31,Healthcare Support,5947953,5927980
+2022-06,33,Protective Service,4034117,3996130
+2022-06,35,Food Preparation and Serving Related,12451718,12356946
+2022-06,37,Building and Grounds Cleaning and Maintenance,2875364,2846965
+2022-06,39,Personal Care and Service,4205889,4172169
+2022-06,41,Sales and Related,13904573,13878751
+2022-06,43,Office and Administrative Support,15950864,15933549
+2022-06,45,"Farming, Fishing, and Forestry",245015,241458
+2022-06,47,Construction and Extraction,4008352,3988621
+2022-06,49,"Installation, Maintenance, and Repair",4953627,4937456
+2022-06,51,Production,5251039,5232796
+2022-06,53,Transportation and Material Moving,9386325,9361841
+2022-07,11,Management,20147693,20160098
+2022-07,13,Business and Financial Operations,8671751,8673955
+2022-07,15,Computer and Mathematical,8299506,8293515
+2022-07,17,Architecture and Engineering,3972026,3952992
+2022-07,19,"Life, Physical, and Social Science",2886825,2892684
+2022-07,21,Community and Social Service,3653436,3648061
+2022-07,23,Legal,1800279,1802729
+2022-07,25,Educational Instruction and Library,6914822,7100901
+2022-07,27,"Arts, Design, Entertainment, Sports, and Media",3341138,3325307
+2022-07,29,Healthcare Practitioners and Technical,11125130,11127416
+2022-07,31,Healthcare Support,5955169,5939332
+2022-07,33,Protective Service,4038217,3998904
+2022-07,35,Food Preparation and Serving Related,12488381,12388953
+2022-07,37,Building and Grounds Cleaning and Maintenance,2880126,2850386
+2022-07,39,Personal Care and Service,4210268,4176891
+2022-07,41,Sales and Related,13935389,13892415
+2022-07,43,Office and Administrative Support,15962935,15951974
+2022-07,45,"Farming, Fishing, and Forestry",245315,241574
+2022-07,47,Construction and Extraction,4014386,3992241
+2022-07,49,"Installation, Maintenance, and Repair",4959044,4943430
+2022-07,51,Production,5257437,5239599
+2022-07,53,Transportation and Material Moving,9396225,9374153
+2022-08,11,Management,20237805,20210121
+2022-08,13,Business and Financial Operations,8726123,8713832
+2022-08,15,Computer and Mathematical,8351059,8329735
+2022-08,17,Architecture and Engineering,3994022,3969190
+2022-08,19,"Life, Physical, and Social Science",2920311,2907258
+2022-08,21,Community and Social Service,3684598,3661903
+2022-08,23,Legal,1812436,1811632
+2022-08,25,Educational Instruction and Library,7140141,7131387
+2022-08,27,"Arts, Design, Entertainment, Sports, and Media",3367723,3337008
+2022-08,29,Healthcare Practitioners and Technical,11176024,11155604
+2022-08,31,Healthcare Support,5973606,5954705
+2022-08,33,Protective Service,4037577,4002577
+2022-08,35,Food Preparation and Serving Related,12537392,12387930
+2022-08,37,Building and Grounds Cleaning and Maintenance,2885278,2858581
+2022-08,39,Personal Care and Service,4222564,4181188
+2022-08,41,Sales and Related,13976590,13928855
+2022-08,43,Office and Administrative Support,16013129,15982956
+2022-08,45,"Farming, Fishing, and Forestry",245601,241864
+2022-08,47,Construction and Extraction,4018428,3999086
+2022-08,49,"Installation, Maintenance, and Repair",4968922,4950898
+2022-08,51,Production,5266708,5247178
+2022-08,53,Transportation and Material Moving,9410903,9383610
+2022-09,11,Management,20263892,20242616
+2022-09,13,Business and Financial Operations,8752262,8737984
+2022-09,15,Computer and Mathematical,8371916,8355697
+2022-09,17,Architecture and Engineering,3998288,3982902
+2022-09,19,"Life, Physical, and Social Science",2923953,2916059
+2022-09,21,Community and Social Service,3675702,3673470
+2022-09,23,Legal,1820589,1817484
+2022-09,25,Educational Instruction and Library,7177306,7142870
+2022-09,27,"Arts, Design, Entertainment, Sports, and Media",3344537,3345589
+2022-09,29,Healthcare Practitioners and Technical,11200166,11180333
+2022-09,31,Healthcare Support,5962158,5963482
+2022-09,33,Protective Service,4005929,4004604
+2022-09,35,Food Preparation and Serving Related,12420649,12422065
+2022-09,37,Building and Grounds Cleaning and Maintenance,2867621,2865757
+2022-09,39,Personal Care and Service,4181900,4185978
+2022-09,41,Sales and Related,13927909,13926704
+2022-09,43,Office and Administrative Support,15987480,15995346
+2022-09,45,"Farming, Fishing, and Forestry",242569,242368
+2022-09,47,Construction and Extraction,4003915,4001216
+2022-09,49,"Installation, Maintenance, and Repair",4957657,4955268
+2022-09,51,Production,5247388,5247632
+2022-09,53,Transportation and Material Moving,9373388,9382302
+2022-10,11,Management,20308359,20279054
+2022-10,13,Business and Financial Operations,8785733,8765241
+2022-10,15,Computer and Mathematical,8403317,8385267
+2022-10,17,Architecture and Engineering,4008564,3998507
+2022-10,19,"Life, Physical, and Social Science",2932845,2926155
+2022-10,21,Community and Social Service,3690890,3687718
+2022-10,23,Legal,1831112,1822750
+2022-10,25,Educational Instruction and Library,7199169,7155007
+2022-10,27,"Arts, Design, Entertainment, Sports, and Media",3350529,3351615
+2022-10,29,Healthcare Practitioners and Technical,11236159,11205383
+2022-10,31,Healthcare Support,5976277,5976891
+2022-10,33,Protective Service,3997911,4008518
+2022-10,35,Food Preparation and Serving Related,12438804,12450727
+2022-10,37,Building and Grounds Cleaning and Maintenance,2866131,2870760
+2022-10,39,Personal Care and Service,4186292,4192872
+2022-10,41,Sales and Related,13972214,13946590
+2022-10,43,Office and Administrative Support,16025967,16013281
+2022-10,45,"Farming, Fishing, and Forestry",241798,242161
+2022-10,47,Construction and Extraction,4006214,4004351
+2022-10,49,"Installation, Maintenance, and Repair",4962178,4961224
+2022-10,51,Production,5252630,5252537
+2022-10,53,Transportation and Material Moving,9392285,9388510
+2022-11,11,Management,20332851,20314069
+2022-11,13,Business and Financial Operations,8802025,8788924
+2022-11,15,Computer and Mathematical,8418780,8409475
+2022-11,17,Architecture and Engineering,4013468,4012788
+2022-11,19,"Life, Physical, and Social Science",2937168,2936185
+2022-11,21,Community and Social Service,3699869,3699811
+2022-11,23,Legal,1834879,1827652
+2022-11,25,Educational Instruction and Library,7209081,7167524
+2022-11,27,"Arts, Design, Entertainment, Sports, and Media",3355082,3357388
+2022-11,29,Healthcare Practitioners and Technical,11252151,11232754
+2022-11,31,Healthcare Support,5984276,5988434
+2022-11,33,Protective Service,3995148,4010739
+2022-11,35,Food Preparation and Serving Related,12460028,12485947
+2022-11,37,Building and Grounds Cleaning and Maintenance,2866219,2876380
+2022-11,39,Personal Care and Service,4191009,4201468
+2022-11,41,Sales and Related,14005430,13968694
+2022-11,43,Office and Administrative Support,16048405,16027722
+2022-11,45,"Farming, Fishing, and Forestry",241430,242421
+2022-11,47,Construction and Extraction,4004844,4008646
+2022-11,49,"Installation, Maintenance, and Repair",4965090,4967397
+2022-11,51,Production,5253520,5255461
+2022-11,53,Transportation and Material Moving,9413213,9396351
+2022-12,11,Management,20322110,20344716
+2022-12,13,Business and Financial Operations,8792667,8809537
+2022-12,15,Computer and Mathematical,8412170,8429434
+2022-12,17,Architecture and Engineering,4011508,4026209
+2022-12,19,"Life, Physical, and Social Science",2937640,2945314
+2022-12,21,Community and Social Service,3706154,3712360
+2022-12,23,Legal,1833207,1833705
+2022-12,25,Educational Instruction and Library,7213945,7177774
+2022-12,27,"Arts, Design, Entertainment, Sports, and Media",3355025,3362159
+2022-12,29,Healthcare Practitioners and Technical,11257436,11258181
+2022-12,31,Healthcare Support,5996263,6003026
+2022-12,33,Protective Service,3995376,4012575
+2022-12,35,Food Preparation and Serving Related,12471394,12516225
+2022-12,37,Building and Grounds Cleaning and Maintenance,2866728,2881366
+2022-12,39,Personal Care and Service,4194549,4207942
+2022-12,41,Sales and Related,13998780,13992324
+2022-12,43,Office and Administrative Support,16037825,16040271
+2022-12,45,"Farming, Fishing, and Forestry",240732,242474
+2022-12,47,Construction and Extraction,4003530,4014401
+2022-12,49,"Installation, Maintenance, and Repair",4962644,4973183
+2022-12,51,Production,5246903,5257119
+2022-12,53,Transportation and Material Moving,9411667,9402084
+2023-01,11,Management,20398366,20370097
+2023-01,13,Business and Financial Operations,8845181,8825802
+2023-01,15,Computer and Mathematical,8455268,8448732
+2023-01,17,Architecture and Engineering,4037368,4040966
+2023-01,19,"Life, Physical, and Social Science",2956969,2955274
+2023-01,21,Community and Social Service,3726885,3726153
+2023-01,23,Legal,1842530,1839131
+2023-01,25,Educational Instruction and Library,7243329,7191803
+2023-01,27,"Arts, Design, Entertainment, Sports, and Media",3361591,3365446
+2023-01,29,Healthcare Practitioners and Technical,11289987,11279990
+2023-01,31,Healthcare Support,6011592,6015662
+2023-01,33,Protective Service,3996767,4014807
+2023-01,35,Food Preparation and Serving Related,12478909,12544211
+2023-01,37,Building and Grounds Cleaning and Maintenance,2871997,2886942
+2023-01,39,Personal Care and Service,4197350,4213287
+2023-01,41,Sales and Related,14002459,14009850
+2023-01,43,Office and Administrative Support,16058593,16050762
+2023-01,45,"Farming, Fishing, and Forestry",240162,242479
+2023-01,47,Construction and Extraction,4008442,4018360
+2023-01,49,"Installation, Maintenance, and Repair",4970891,4977990
+2023-01,51,Production,5251579,5258930
+2023-01,53,Transportation and Material Moving,9404716,9408324
+2023-02,11,Management,20367329,20392758
+2023-02,13,Business and Financial Operations,8838753,8842595
+2023-02,15,Computer and Mathematical,8456469,8466474
+2023-02,17,Architecture and Engineering,4041081,4055643
+2023-02,19,"Life, Physical, and Social Science",2960475,2965479
+2023-02,21,Community and Social Service,3730519,3739478
+2023-02,23,Legal,1840564,1845598
+2023-02,25,Educational Instruction and Library,7239306,7205936
+2023-02,27,"Arts, Design, Entertainment, Sports, and Media",3355765,3369048
+2023-02,29,Healthcare Practitioners and Technical,11297629,11306737
+2023-02,31,Healthcare Support,6011223,6028120
+2023-02,33,Protective Service,3991640,4016622
+2023-02,35,Food Preparation and Serving Related,12473440,12575061
+2023-02,37,Building and Grounds Cleaning and Maintenance,2870268,2891221
+2023-02,39,Personal Care and Service,4190091,4217697
+2023-02,41,Sales and Related,13967407,14031645
+2023-02,43,Office and Administrative Support,16038657,16066239
+2023-02,45,"Farming, Fishing, and Forestry",239712,242656
+2023-02,47,Construction and Extraction,4005452,4021930
+2023-02,49,"Installation, Maintenance, and Repair",4970225,4983900
+2023-02,51,Production,5245584,5260609
+2023-02,53,Transportation and Material Moving,9382613,9413734
+2023-03,11,Management,20397276,20416838
+2023-03,13,Business and Financial Operations,8850634,8858959
+2023-03,15,Computer and Mathematical,8472105,8484275
+2023-03,17,Architecture and Engineering,4047854,4066406
+2023-03,19,"Life, Physical, and Social Science",2969549,2974746
+2023-03,21,Community and Social Service,3740808,3751324
+2023-03,23,Legal,1844319,1850755
+2023-03,25,Educational Instruction and Library,7245365,7215520
+2023-03,27,"Arts, Design, Entertainment, Sports, and Media",3361587,3372320
+2023-03,29,Healthcare Practitioners and Technical,11318105,11331193
+2023-03,31,Healthcare Support,6024792,6038454
+2023-03,33,Protective Service,3998406,4019914
+2023-03,35,Food Preparation and Serving Related,12520925,12593261
+2023-03,37,Building and Grounds Cleaning and Maintenance,2878772,2896336
+2023-03,39,Personal Care and Service,4201450,4222146
+2023-03,41,Sales and Related,13991462,14048824
+2023-03,43,Office and Administrative Support,16052619,16073104
+2023-03,45,"Farming, Fishing, and Forestry",240535,242873
+2023-03,47,Construction and Extraction,4011866,4026079
+2023-03,49,"Installation, Maintenance, and Repair",4977453,4988893
+2023-03,51,Production,5248331,5259236
+2023-03,53,Transportation and Material Moving,9388830,9416226
+2023-04,11,Management,20407454,20426010
+2023-04,13,Business and Financial Operations,8845876,8869365
+2023-04,15,Computer and Mathematical,8475629,8498113
+2023-04,17,Architecture and Engineering,4051189,4076857
+2023-04,19,"Life, Physical, and Social Science",2976341,2983497
+2023-04,21,Community and Social Service,3747847,3758795
+2023-04,23,Legal,1845155,1855517
+2023-04,25,Educational Instruction and Library,7244186,7222720
+2023-04,27,"Arts, Design, Entertainment, Sports, and Media",3364274,3375140
+2023-04,29,Healthcare Practitioners and Technical,11320799,11352194
+2023-04,31,Healthcare Support,6031784,6046767
+2023-04,33,Protective Service,4005499,4021371
+2023-04,35,Food Preparation and Serving Related,12557343,12615645
+2023-04,37,Building and Grounds Cleaning and Maintenance,2885474,2897930
+2023-04,39,Personal Care and Service,4210534,4228612
+2023-04,41,Sales and Related,14001801,14055610
+2023-04,43,Office and Administrative Support,16045439,16073250
+2023-04,45,"Farming, Fishing, and Forestry",241268,243010
+2023-04,47,Construction and Extraction,4015841,4028516
+2023-04,49,"Installation, Maintenance, and Repair",4981734,4992208
+2023-04,51,Production,5247583,5257621
+2023-04,53,Transportation and Material Moving,9388737,9416561
+2023-05,11,Management,20446346,20456148
+2023-05,13,Business and Financial Operations,8870078,8891364
+2023-05,15,Computer and Mathematical,8508849,8522128
+2023-05,17,Architecture and Engineering,4086679,4094997
+2023-05,19,"Life, Physical, and Social Science",2999350,2995417
+2023-05,21,Community and Social Service,3776006,3779365
+2023-05,23,Legal,1863080,1862259
+2023-05,25,Educational Instruction and Library,7227016,7231850
+2023-05,27,"Arts, Design, Entertainment, Sports, and Media",3382495,3385069
+2023-05,29,Healthcare Practitioners and Technical,11352564,11382576
+2023-05,31,Healthcare Support,6072394,6061158
+2023-05,33,Protective Service,4045647,4029020
+2023-05,35,Food Preparation and Serving Related,12674574,12623252
+2023-05,37,Building and Grounds Cleaning and Maintenance,2911771,2900988
+2023-05,39,Personal Care and Service,4254281,4236420
+2023-05,41,Sales and Related,14067899,14072734
+2023-05,43,Office and Administrative Support,16091695,16094308
+2023-05,45,"Farming, Fishing, and Forestry",244908,243439
+2023-05,47,Construction and Extraction,4038885,4033893
+2023-05,49,"Installation, Maintenance, and Repair",5004434,5000028
+2023-05,51,Production,5263398,5258755
+2023-05,53,Transportation and Material Moving,9421015,9422085
+2023-06,11,Management,20462483,20477519
+2023-06,13,Business and Financial Operations,8901589,8906478
+2023-06,15,Computer and Mathematical,8542720,8546154
+2023-06,17,Architecture and Engineering,4121993,4109365
+2023-06,19,"Life, Physical, and Social Science",3003454,3005648
+2023-06,21,Community and Social Service,3802969,3795248
+2023-06,23,Legal,1868441,1866733
+2023-06,25,Educational Instruction and Library,7130136,7234680
+2023-06,27,"Arts, Design, Entertainment, Sports, and Media",3396876,3385588
+2023-06,29,Healthcare Practitioners and Technical,11395703,11409680
+2023-06,31,Healthcare Support,6091852,6073891
+2023-06,33,Protective Service,4067793,4034028
+2023-06,35,Food Preparation and Serving Related,12745351,12645986
+2023-06,37,Building and Grounds Cleaning and Maintenance,2933238,2905593
+2023-06,39,Personal Care and Service,4268525,4237967
+2023-06,41,Sales and Related,14124942,14090571
+2023-06,43,Office and Administrative Support,16113754,16100452
+2023-06,45,"Farming, Fishing, and Forestry",247128,243648
+2023-06,47,Construction and Extraction,4054270,4035467
+2023-06,49,"Installation, Maintenance, and Repair",5022930,5007103
+2023-06,51,Production,5275511,5259264
+2023-06,53,Transportation and Material Moving,9448146,9425662
+2023-07,11,Management,20479143,20492615
+2023-07,13,Business and Financial Operations,8920528,8919995
+2023-07,15,Computer and Mathematical,8562862,8556874
+2023-07,17,Architecture and Engineering,4140930,4121396
+2023-07,19,"Life, Physical, and Social Science",3007677,3015353
+2023-07,21,Community and Social Service,3812191,3810552
+2023-07,23,Legal,1869378,1872066
+2023-07,25,Educational Instruction and Library,7065643,7237442
+2023-07,27,"Arts, Design, Entertainment, Sports, and Media",3399282,3389970
+2023-07,29,Healthcare Practitioners and Technical,11435947,11436176
+2023-07,31,Healthcare Support,6101583,6086644
+2023-07,33,Protective Service,4074261,4038938
+2023-07,35,Food Preparation and Serving Related,12765728,12659992
+2023-07,37,Building and Grounds Cleaning and Maintenance,2939598,2910555
+2023-07,39,Personal Care and Service,4267414,4238346
+2023-07,41,Sales and Related,14145239,14103616
+2023-07,43,Office and Administrative Support,16114730,16104488
+2023-07,45,"Farming, Fishing, and Forestry",247334,243708
+2023-07,47,Construction and Extraction,4059223,4039083
+2023-07,49,"Installation, Maintenance, and Repair",5027949,5013458
+2023-07,51,Production,5274057,5258191
+2023-07,53,Transportation and Material Moving,9447875,9422803
+2023-08,11,Management,20527462,20500939
+2023-08,13,Business and Financial Operations,8943152,8929595
+2023-08,15,Computer and Mathematical,8590085,8567645
+2023-08,17,Architecture and Engineering,4158374,4131836
+2023-08,19,"Life, Physical, and Social Science",3036431,3024865
+2023-08,21,Community and Social Service,3841011,3819812
+2023-08,23,Legal,1877161,1876892
+2023-08,25,Educational Instruction and Library,7263518,7258607
+2023-08,27,"Arts, Design, Entertainment, Sports, and Media",3416622,3388516
+2023-08,29,Healthcare Practitioners and Technical,11475535,11455306
+2023-08,31,Healthcare Support,6115009,6098007
+2023-08,33,Protective Service,4071565,4038935
+2023-08,35,Food Preparation and Serving Related,12791204,12664399
+2023-08,37,Building and Grounds Cleaning and Maintenance,2939222,2913203
+2023-08,39,Personal Care and Service,4276423,4239585
+2023-08,41,Sales and Related,14165764,14113724
+2023-08,43,Office and Administrative Support,16126766,16100535
+2023-08,45,"Farming, Fishing, and Forestry",247905,244172
+2023-08,47,Construction and Extraction,4058572,4039287
+2023-08,49,"Installation, Maintenance, and Repair",5030067,5012846
+2023-08,51,Production,5272261,5255415
+2023-08,53,Transportation and Material Moving,9445301,9418978
+2023-09,11,Management,20528486,20507264
+2023-09,13,Business and Financial Operations,8949645,8935902
+2023-09,15,Computer and Mathematical,8593457,8578194
+2023-09,17,Architecture and Engineering,4157707,4140741
+2023-09,19,"Life, Physical, and Social Science",3039055,3031841
+2023-09,21,Community and Social Service,3832074,3829915
+2023-09,23,Legal,1884246,1881405
+2023-09,25,Educational Instruction and Library,7296030,7268105
+2023-09,27,"Arts, Design, Entertainment, Sports, and Media",3389024,3389693
+2023-09,29,Healthcare Practitioners and Technical,11494078,11472051
+2023-09,31,Healthcare Support,6104454,6107234
+2023-09,33,Protective Service,4039575,4039399
+2023-09,35,Food Preparation and Serving Related,12663332,12676820
+2023-09,37,Building and Grounds Cleaning and Maintenance,2917442,2917113
+2023-09,39,Personal Care and Service,4236427,4242583
+2023-09,41,Sales and Related,14119344,14120497
+2023-09,43,Office and Administrative Support,16089539,16098333
+2023-09,45,"Farming, Fishing, and Forestry",244173,244010
+2023-09,47,Construction and Extraction,4040819,4039417
+2023-09,49,"Installation, Maintenance, and Repair",5016254,5014519
+2023-09,51,Production,5251570,5252103
+2023-09,53,Transportation and Material Moving,9405384,9415860
+2023-10,11,Management,20555314,20526975
+2023-10,13,Business and Financial Operations,8971881,8950929
+2023-10,15,Computer and Mathematical,8609697,8590937
+2023-10,17,Architecture and Engineering,4164375,4153362
+2023-10,19,"Life, Physical, and Social Science",3048601,3042097
+2023-10,21,Community and Social Service,3845287,3841970
+2023-10,23,Legal,1895326,1886511
+2023-10,25,Educational Instruction and Library,7317207,7279968
+2023-10,27,"Arts, Design, Entertainment, Sports, and Media",3390446,3392113
+2023-10,29,Healthcare Practitioners and Technical,11525287,11495083
+2023-10,31,Healthcare Support,6118227,6119263
+2023-10,33,Protective Service,4029711,4040854
+2023-10,35,Food Preparation and Serving Related,12666127,12687575
+2023-10,37,Building and Grounds Cleaning and Maintenance,2917000,2922647
+2023-10,39,Personal Care and Service,4235629,4243945
+2023-10,41,Sales and Related,14154070,14134202
+2023-10,43,Office and Administrative Support,16115669,16105374
+2023-10,45,"Farming, Fishing, and Forestry",243574,244032
+2023-10,47,Construction and Extraction,4041987,4041438
+2023-10,49,"Installation, Maintenance, and Repair",5019274,5018842
+2023-10,51,Production,5250088,5250288
+2023-10,53,Transportation and Material Moving,9416527,9415665
+2023-11,11,Management,20560477,20541550
+2023-11,13,Business and Financial Operations,8977075,8965101
+2023-11,15,Computer and Mathematical,8613325,8604081
+2023-11,17,Architecture and Engineering,4166656,4165367
+2023-11,19,"Life, Physical, and Social Science",3052323,3051005
+2023-11,21,Community and Social Service,3852244,3852318
+2023-11,23,Legal,1898974,1891358
+2023-11,25,Educational Instruction and Library,7326193,7290330
+2023-11,27,"Arts, Design, Entertainment, Sports, and Media",3391231,3393084
+2023-11,29,Healthcare Practitioners and Technical,11534824,11516897
+2023-11,31,Healthcare Support,6125982,6129791
+2023-11,33,Protective Service,4027963,4042847
+2023-11,35,Food Preparation and Serving Related,12673053,12700782
+2023-11,37,Building and Grounds Cleaning and Maintenance,2915787,2926086
+2023-11,39,Personal Care and Service,4235725,4246116
+2023-11,41,Sales and Related,14179163,14148467
+2023-11,43,Office and Administrative Support,16125646,16109362
+2023-11,45,"Farming, Fishing, and Forestry",243268,244250
+2023-11,47,Construction and Extraction,4040004,4044101
+2023-11,49,"Installation, Maintenance, and Repair",5018886,5021749
+2023-11,51,Production,5246431,5248522
+2023-11,53,Transportation and Material Moving,9427310,9413890
+2023-12,11,Management,20537162,20554929
+2023-12,13,Business and Financial Operations,8966263,8982138
+2023-12,15,Computer and Mathematical,8600624,8614778
+2023-12,17,Architecture and Engineering,4163039,4177827
+2023-12,19,"Life, Physical, and Social Science",3053619,3059597
+2023-12,21,Community and Social Service,3857555,3862091
+2023-12,23,Legal,1896244,1898123
+2023-12,25,Educational Instruction and Library,7332632,7298408
+2023-12,27,"Arts, Design, Entertainment, Sports, and Media",3391827,3396922
+2023-12,29,Healthcare Practitioners and Technical,11533875,11534872
+2023-12,31,Healthcare Support,6132784,6137367
+2023-12,33,Protective Service,4026998,4042477
+2023-12,35,Food Preparation and Serving Related,12670627,12709685
+2023-12,37,Building and Grounds Cleaning and Maintenance,2917218,2931030
+2023-12,39,Personal Care and Service,4237757,4249130
+2023-12,41,Sales and Related,14166122,14160812
+2023-12,43,Office and Administrative Support,16111903,16114018
+2023-12,45,"Farming, Fishing, and Forestry",242750,244640
+2023-12,47,Construction and Extraction,4034179,4043884
+2023-12,49,"Installation, Maintenance, and Repair",5014343,5023713
+2023-12,51,Production,5238882,5247315
+2023-12,53,Transportation and Material Moving,9419768,9411439
+2024-01,11,Management,20590946,20569239
+2024-01,13,Business and Financial Operations,9009976,8994320
+2024-01,15,Computer and Mathematical,8633206,8629492
+2024-01,17,Architecture and Engineering,4185630,4190514
+2024-01,19,"Life, Physical, and Social Science",3070825,3068519
+2024-01,21,Community and Social Service,3872823,3872016
+2024-01,23,Legal,1904550,1901214
+2024-01,25,Educational Instruction and Library,7353497,7307463
+2024-01,27,"Arts, Design, Entertainment, Sports, and Media",3394298,3398165
+2024-01,29,Healthcare Practitioners and Technical,11559680,11554274
+2024-01,31,Healthcare Support,6141441,6146102
+2024-01,33,Protective Service,4027372,4043150
+2024-01,35,Food Preparation and Serving Related,12646089,12707444
+2024-01,37,Building and Grounds Cleaning and Maintenance,2919776,2934729
+2024-01,39,Personal Care and Service,4234386,4249611
+2024-01,41,Sales and Related,14160215,14174257
+2024-01,43,Office and Administrative Support,16119652,16116691
+2024-01,45,"Farming, Fishing, and Forestry",242397,244795
+2024-01,47,Construction and Extraction,4035875,4045556
+2024-01,49,"Installation, Maintenance, and Repair",5019461,5027026
+2024-01,51,Production,5236889,5244461
+2024-01,53,Transportation and Material Moving,9406234,9411006
+2024-02,11,Management,20556823,20583025
+2024-02,13,Business and Financial Operations,9006189,9010516
+2024-02,15,Computer and Mathematical,8633430,8643776
+2024-02,17,Architecture and Engineering,4188355,4203221
+2024-02,19,"Life, Physical, and Social Science",3074133,3076610
+2024-02,21,Community and Social Service,3874604,3881601
+2024-02,23,Legal,1902273,1906636
+2024-02,25,Educational Instruction and Library,7350072,7317871
+2024-02,27,"Arts, Design, Entertainment, Sports, and Media",3387610,3399183
+2024-02,29,Healthcare Practitioners and Technical,11565450,11575358
+2024-02,31,Healthcare Support,6137666,6153088
+2024-02,33,Protective Service,4023322,4044511
+2024-02,35,Food Preparation and Serving Related,12625879,12714611
+2024-02,37,Building and Grounds Cleaning and Maintenance,2917814,2937307
+2024-02,39,Personal Care and Service,4228877,4252996
+2024-02,41,Sales and Related,14129329,14189657
+2024-02,43,Office and Administrative Support,16096971,16120933
+2024-02,45,"Farming, Fishing, and Forestry",241986,244854
+2024-02,47,Construction and Extraction,4033376,4047884
+2024-02,49,"Installation, Maintenance, and Repair",5016419,5029012
+2024-02,51,Production,5229866,5243142
+2024-02,53,Transportation and Material Moving,9383988,9411626
+2024-03,11,Management,20570818,20589423
+2024-03,13,Business and Financial Operations,9015306,9023536
+2024-03,15,Computer and Mathematical,8641360,8652915
+2024-03,17,Architecture and Engineering,4193282,4212990
+2024-03,19,"Life, Physical, and Social Science",3082256,3087147
+2024-03,21,Community and Social Service,3882161,3890156
+2024-03,23,Legal,1905156,1911236
+2024-03,25,Educational Instruction and Library,7353372,7323621
+2024-03,27,"Arts, Design, Entertainment, Sports, and Media",3392033,3400729
+2024-03,29,Healthcare Practitioners and Technical,11577392,11591611
+2024-03,31,Healthcare Support,6148197,6161025
+2024-03,33,Protective Service,4026609,4044056
+2024-03,35,Food Preparation and Serving Related,12652134,12713725
+2024-03,37,Building and Grounds Cleaning and Maintenance,2922925,2938979
+2024-03,39,Personal Care and Service,4236192,4254147
+2024-03,41,Sales and Related,14147563,14200044
+2024-03,43,Office and Administrative Support,16097112,16115079
+2024-03,45,"Farming, Fishing, and Forestry",242686,244844
+2024-03,47,Construction and Extraction,4034560,4047168
+2024-03,49,"Installation, Maintenance, and Repair",5018264,5028974
+2024-03,51,Production,5229473,5239377
+2024-03,53,Transportation and Material Moving,9386303,9411688
+2024-04,11,Management,20590938,20607981
+2024-04,13,Business and Financial Operations,9018527,9042655
+2024-04,15,Computer and Mathematical,8646673,8667876
+2024-04,17,Architecture and Engineering,4199287,4227139
+2024-04,19,"Life, Physical, and Social Science",3090723,3096670
+2024-04,21,Community and Social Service,3890400,3899253
+2024-04,23,Legal,1906574,1917054
+2024-04,25,Educational Instruction and Library,7352320,7328884
+2024-04,27,"Arts, Design, Entertainment, Sports, and Media",3395090,3403344
+2024-04,29,Healthcare Practitioners and Technical,11584119,11614758
+2024-04,31,Healthcare Support,6157487,6171072
+2024-04,33,Protective Service,4031668,4044331
+2024-04,35,Food Preparation and Serving Related,12674734,12719704
+2024-04,37,Building and Grounds Cleaning and Maintenance,2931070,2942209
+2024-04,39,Personal Care and Service,4245970,4258998
+2024-04,41,Sales and Related,14172657,14221106
+2024-04,43,Office and Administrative Support,16097534,16120100
+2024-04,45,"Farming, Fishing, and Forestry",243865,245333
+2024-04,47,Construction and Extraction,4038798,4049554
+2024-04,49,"Installation, Maintenance, and Repair",5022642,5032139
+2024-04,51,Production,5229824,5238483
+2024-04,53,Transportation and Material Moving,9385887,9411158
+2024-05,11,Management,20606524,20614878
+2024-05,13,Business and Financial Operations,9030821,9053422
+2024-05,15,Computer and Mathematical,8664970,8679086
+2024-05,17,Architecture and Engineering,4229212,4238868
+2024-05,19,"Life, Physical, and Social Science",3107773,3103873
+2024-05,21,Community and Social Service,3908315,3909947
+2024-05,23,Legal,1923593,1923027
+2024-05,25,Educational Instruction and Library,7332846,7332646
+2024-05,27,"Arts, Design, Entertainment, Sports, and Media",3407889,3407552
+2024-05,29,Healthcare Practitioners and Technical,11603010,11631550
+2024-05,31,Healthcare Support,6188042,6176315
+2024-05,33,Protective Service,4058117,4043502
+2024-05,35,Food Preparation and Serving Related,12761624,12707624
+2024-05,37,Building and Grounds Cleaning and Maintenance,2958918,2947355
+2024-05,39,Personal Care and Service,4281155,4260945
+2024-05,41,Sales and Related,14231609,14233864
+2024-05,43,Office and Administrative Support,16113095,16111702
+2024-05,45,"Farming, Fishing, and Forestry",246242,244607
+2024-05,47,Construction and Extraction,4056381,4051467
+2024-05,49,"Installation, Maintenance, and Repair",5038058,5033171
+2024-05,51,Production,5238993,5234081
+2024-05,53,Transportation and Material Moving,9410461,9408997
+2024-06,11,Management,20614169,20626319
+2024-06,13,Business and Financial Operations,9058653,9063770
+2024-06,15,Computer and Mathematical,8690214,8693019
+2024-06,17,Architecture and Engineering,4262336,4248760
+2024-06,19,"Life, Physical, and Social Science",3108046,3111505
+2024-06,21,Community and Social Service,3924076,3919607
+2024-06,23,Legal,1929655,1926608
+2024-06,25,Educational Instruction and Library,7239178,7333666
+2024-06,27,"Arts, Design, Entertainment, Sports, and Media",3417932,3409924
+2024-06,29,Healthcare Practitioners and Technical,11638908,11648261
+2024-06,31,Healthcare Support,6198621,6181065
+2024-06,33,Protective Service,4073478,4045160
+2024-06,35,Food Preparation and Serving Related,12796612,12707377
+2024-06,37,Building and Grounds Cleaning and Maintenance,2976655,2949943
+2024-06,39,Personal Care and Service,4289044,4262305
+2024-06,41,Sales and Related,14282166,14247188
+2024-06,43,Office and Administrative Support,16120621,16105745
+2024-06,45,"Farming, Fishing, and Forestry",248302,244850
+2024-06,47,Construction and Extraction,4071395,4053063
+2024-06,49,"Installation, Maintenance, and Repair",5051045,5035289
+2024-06,51,Production,5243595,5228695
+2024-06,53,Transportation and Material Moving,9430784,9409304
+2024-07,11,Management,20630596,20641582
+2024-07,13,Business and Financial Operations,9082676,9080153
+2024-07,15,Computer and Mathematical,8710944,8704763
+2024-07,17,Architecture and Engineering,4283789,4262748
+2024-07,19,"Life, Physical, and Social Science",3111620,3120953
+2024-07,21,Community and Social Service,3929230,3930694
+2024-07,23,Legal,1931136,1933664
+2024-07,25,Educational Instruction and Library,7182125,7336219
+2024-07,27,"Arts, Design, Entertainment, Sports, and Media",3421852,3415450
+2024-07,29,Healthcare Practitioners and Technical,11671653,11668640
+2024-07,31,Healthcare Support,6203746,6188814
+2024-07,33,Protective Service,4073219,4041544
+2024-07,35,Food Preparation and Serving Related,12799406,12705708
+2024-07,37,Building and Grounds Cleaning and Maintenance,2980786,2952423
+2024-07,39,Personal Care and Service,4289286,4264821
+2024-07,41,Sales and Related,14307105,14265147
+2024-07,43,Office and Administrative Support,16123162,16110670
+2024-07,45,"Farming, Fishing, and Forestry",249403,245911
+2024-07,47,Construction and Extraction,4073408,4055123
+2024-07,49,"Installation, Maintenance, and Repair",5053925,5039681
+2024-07,51,Production,5239355,5224807
+2024-07,53,Transportation and Material Moving,9431891,9407820
+2024-08,11,Management,20662440,20636975
+2024-08,13,Business and Financial Operations,9105230,9090452
+2024-08,15,Computer and Mathematical,8735019,8713904
+2024-08,17,Architecture and Engineering,4300488,4272145
+2024-08,19,"Life, Physical, and Social Science",3136750,3127160
+2024-08,21,Community and Social Service,3951247,3932663
+2024-08,23,Legal,1938473,1938957
+2024-08,25,Educational Instruction and Library,7343785,7342477
+2024-08,27,"Arts, Design, Entertainment, Sports, and Media",3439184,3414877
+2024-08,29,Healthcare Practitioners and Technical,11698665,11678466
+2024-08,31,Healthcare Support,6206677,6192277
+2024-08,33,Protective Service,4068080,4039340
+2024-08,35,Food Preparation and Serving Related,12814641,12704820
+2024-08,37,Building and Grounds Cleaning and Maintenance,2977248,2952271
+2024-08,39,Personal Care and Service,4294792,4262747
+2024-08,41,Sales and Related,14324130,14273207
+2024-08,43,Office and Administrative Support,16127026,16104107
+2024-08,45,"Farming, Fishing, and Forestry",248775,245265
+2024-08,47,Construction and Extraction,4071327,4054639
+2024-08,49,"Installation, Maintenance, and Repair",5051940,5036196
+2024-08,51,Production,5234444,5219660
+2024-08,53,Transportation and Material Moving,9430915,9404926
+2024-09,11,Management,20657712,20638885
+2024-09,13,Business and Financial Operations,9116253,9102151
+2024-09,15,Computer and Mathematical,8741820,8728754
+2024-09,17,Architecture and Engineering,4301549,4283276
+2024-09,19,"Life, Physical, and Social Science",3139480,3133887
+2024-09,21,Community and Social Service,3940277,3939181
+2024-09,23,Legal,1948410,1945847
+2024-09,25,Educational Instruction and Library,7364394,7343799
+2024-09,27,"Arts, Design, Entertainment, Sports, and Media",3413087,3414523
+2024-09,29,Healthcare Practitioners and Technical,11716364,11694712
+2024-09,31,Healthcare Support,6193561,6198050
+2024-09,33,Protective Service,4034881,4036386
+2024-09,35,Food Preparation and Serving Related,12678695,12698399
+2024-09,37,Building and Grounds Cleaning and Maintenance,2951033,2952785
+2024-09,39,Personal Care and Service,4254001,4261567
+2024-09,41,Sales and Related,14270212,14273134
+2024-09,43,Office and Administrative Support,16086192,16095129
+2024-09,45,"Farming, Fishing, and Forestry",245237,245260
+2024-09,47,Construction and Extraction,4054496,4054270
+2024-09,49,"Installation, Maintenance, and Repair",5036653,5035995
+2024-09,51,Production,5214264,5215376
+2024-09,53,Transportation and Material Moving,9388991,9399956
+2024-10,11,Management,20661956,20637463
+2024-10,13,Business and Financial Operations,9136825,9113191
+2024-10,15,Computer and Mathematical,8749339,8731080
+2024-10,17,Architecture and Engineering,4305932,4294288
+2024-10,19,"Life, Physical, and Social Science",3145028,3140050
+2024-10,21,Community and Social Service,3947694,3945392
+2024-10,23,Legal,1958489,1949637
+2024-10,25,Educational Instruction and Library,7377742,7348582
+2024-10,27,"Arts, Design, Entertainment, Sports, and Media",3412925,3414739
+2024-10,29,Healthcare Practitioners and Technical,11734646,11706271
+2024-10,31,Healthcare Support,6200285,6202481
+2024-10,33,Protective Service,4022780,4033792
+2024-10,35,Food Preparation and Serving Related,12675783,12701457
+2024-10,37,Building and Grounds Cleaning and Maintenance,2945873,2952715
+2024-10,39,Personal Care and Service,4252189,4261823
+2024-10,41,Sales and Related,14298291,14282632
+2024-10,43,Office and Administrative Support,16099699,16094094
+2024-10,45,"Farming, Fishing, and Forestry",244661,245184
+2024-10,47,Construction and Extraction,4050994,4051606
+2024-10,49,"Installation, Maintenance, and Repair",5034603,5034940
+2024-10,51,Production,5209408,5209866
+2024-10,53,Transportation and Material Moving,9395070,9396206
+2024-11,11,Management,20650904,20633500
+2024-11,13,Business and Financial Operations,9136828,9120479
+2024-11,15,Computer and Mathematical,8746212,8736576
+2024-11,17,Architecture and Engineering,4305317,4303813
+2024-11,19,"Life, Physical, and Social Science",3145704,3144671
+2024-11,21,Community and Social Service,3951564,3952048
+2024-11,23,Legal,1960320,1952602
+2024-11,25,Educational Instruction and Library,7382518,7353725
+2024-11,27,"Arts, Design, Entertainment, Sports, and Media",3410856,3412576
+2024-11,29,Healthcare Practitioners and Technical,11736886,11721369
+2024-11,31,Healthcare Support,6205996,6210312
+2024-11,33,Protective Service,4019440,4033500
+2024-11,35,Food Preparation and Serving Related,12680612,12710158
+2024-11,37,Building and Grounds Cleaning and Maintenance,2943969,2954522
+2024-11,39,Personal Care and Service,4252328,4263609
+2024-11,41,Sales and Related,14318410,14291686
+2024-11,43,Office and Administrative Support,16099157,16089342
+2024-11,45,"Farming, Fishing, and Forestry",244199,245060
+2024-11,47,Construction and Extraction,4046679,4050892
+2024-11,49,"Installation, Maintenance, and Repair",5031224,5034932
+2024-11,51,Production,5203203,5205683
+2024-11,53,Transportation and Material Moving,9404036,9393553
+2024-12,11,Management,20620556,20633438
+2024-12,13,Business and Financial Operations,9125068,9141205
+2024-12,15,Computer and Mathematical,8730213,8740358
+2024-12,17,Architecture and Engineering,4300643,4315658
+2024-12,19,"Life, Physical, and Social Science",3145846,3149443
+2024-12,21,Community and Social Service,3955449,3958011
+2024-12,23,Legal,1956966,1960227
+2024-12,25,Educational Instruction and Library,7385384,7353871
+2024-12,27,"Arts, Design, Entertainment, Sports, and Media",3408415,3411978
+2024-12,29,Healthcare Practitioners and Technical,11737131,11738749
+2024-12,31,Healthcare Support,6212281,6214902
+2024-12,33,Protective Service,4018139,4031681
+2024-12,35,Food Preparation and Serving Related,12676689,12707359
+2024-12,37,Building and Grounds Cleaning and Maintenance,2941871,2954818
+2024-12,39,Personal Care and Service,4251774,4261089
+2024-12,41,Sales and Related,14302450,14296826
+2024-12,43,Office and Administrative Support,16080976,16083478
+2024-12,45,"Farming, Fishing, and Forestry",242948,244965
+2024-12,47,Construction and Extraction,4040089,4048456
+2024-12,49,"Installation, Maintenance, and Repair",5026632,5034721
+2024-12,51,Production,5194077,5200784
+2024-12,53,Transportation and Material Moving,9398235,9391071
+2025-01,11,Management,20639463,20624486
+2025-01,13,Business and Financial Operations,9165955,9155427
+2025-01,15,Computer and Mathematical,8748821,8747651
+2025-01,17,Architecture and Engineering,4319096,4325426
+2025-01,19,"Life, Physical, and Social Science",3156365,3152978
+2025-01,21,Community and Social Service,3963632,3962659
+2025-01,23,Legal,1964609,1961314
+2025-01,25,Educational Instruction and Library,7396131,7356364
+2025-01,27,"Arts, Design, Entertainment, Sports, and Media",3404748,3408850
+2025-01,29,Healthcare Practitioners and Technical,11753460,11752342
+2025-01,31,Healthcare Support,6212994,6218218
+2025-01,33,Protective Service,4014842,4028083
+2025-01,35,Food Preparation and Serving Related,12651614,12707308
+2025-01,37,Building and Grounds Cleaning and Maintenance,2938772,2953535
+2025-01,39,Personal Care and Service,4244826,4258914
+2025-01,41,Sales and Related,14288841,14309139
+2025-01,43,Office and Administrative Support,16071279,16073253
+2025-01,45,"Farming, Fishing, and Forestry",242486,244928
+2025-01,47,Construction and Extraction,4037027,4046220
+2025-01,49,"Installation, Maintenance, and Repair",5026285,5034123
+2025-01,51,Production,5188841,5196548
+2025-01,53,Transportation and Material Moving,9380012,9386015
+2025-02,11,Management,20586622,20612693
+2025-02,13,Business and Financial Operations,9157652,9163423
+2025-02,15,Computer and Mathematical,8738791,8748870
+2025-02,17,Architecture and Engineering,4320417,4335505
+2025-02,19,"Life, Physical, and Social Science",3155371,3154700
+2025-02,21,Community and Social Service,3961903,3966507
+2025-02,23,Legal,1960790,1964387
+2025-02,25,Educational Instruction and Library,7390444,7359780
+2025-02,27,"Arts, Design, Entertainment, Sports, and Media",3397277,3406912
+2025-02,29,Healthcare Practitioners and Technical,11757009,11767040
+2025-02,31,Healthcare Support,6209021,6222559
+2025-02,33,Protective Service,4008763,4025802
+2025-02,35,Food Preparation and Serving Related,12630643,12706608
+2025-02,37,Building and Grounds Cleaning and Maintenance,2936440,2954158
+2025-02,39,Personal Care and Service,4237532,4257684
+2025-02,41,Sales and Related,14255178,14310733
+2025-02,43,Office and Administrative Support,16042793,16063787
+2025-02,45,"Farming, Fishing, and Forestry",241977,244716
+2025-02,47,Construction and Extraction,4030485,4042686
+2025-02,49,"Installation, Maintenance, and Repair",5022823,5034215
+2025-02,51,Production,5180213,5191624
+2025-02,53,Transportation and Material Moving,9351654,9375362
+2025-03,11,Management,20584508,20601663
+2025-03,13,Business and Financial Operations,9164805,9173863
+2025-03,15,Computer and Mathematical,8739868,8750270
+2025-03,17,Architecture and Engineering,4325449,4346308
+2025-03,19,"Life, Physical, and Social Science",3158667,3162851
+2025-03,21,Community and Social Service,3966378,3971330
+2025-03,23,Legal,1961642,1967307
+2025-03,25,Educational Instruction and Library,7391789,7362485
+2025-03,27,"Arts, Design, Entertainment, Sports, and Media",3398279,3404839
+2025-03,29,Healthcare Practitioners and Technical,11769794,11784587
+2025-03,31,Healthcare Support,6215882,6227738
+2025-03,33,Protective Service,4008785,4021926
+2025-03,35,Food Preparation and Serving Related,12655056,12706226
+2025-03,37,Building and Grounds Cleaning and Maintenance,2940790,2955058
+2025-03,39,Personal Care and Service,4240854,4255570
+2025-03,41,Sales and Related,14274997,14322958
+2025-03,43,Office and Administrative Support,16041318,16056610
+2025-03,45,"Farming, Fishing, and Forestry",242856,244811
+2025-03,47,Construction and Extraction,4029343,4040285
+2025-03,49,"Installation, Maintenance, and Repair",5023932,5033844
+2025-03,51,Production,5179812,5188638
+2025-03,53,Transportation and Material Moving,9344312,9367538
+2025-04,11,Management,20571523,20586321
+2025-04,13,Business and Financial Operations,9159787,9185070
+2025-04,15,Computer and Mathematical,8730006,8749249
+2025-04,17,Architecture and Engineering,4325653,4355584
+2025-04,19,"Life, Physical, and Social Science",3158889,3163153
+2025-04,21,Community and Social Service,3967729,3974081
+2025-04,23,Legal,1959153,1969644
+2025-04,25,Educational Instruction and Library,7389692,7364420
+2025-04,27,"Arts, Design, Entertainment, Sports, and Media",3397301,3402895
+2025-04,29,Healthcare Practitioners and Technical,11770401,11800182
+2025-04,31,Healthcare Support,6218632,6230450
+2025-04,33,Protective Service,4007193,4016262
+2025-04,35,Food Preparation and Serving Related,12674190,12705429
+2025-04,37,Building and Grounds Cleaning and Maintenance,2945686,2955189
+2025-04,39,Personal Care and Service,4245725,4253878
+2025-04,41,Sales and Related,14285380,14328334
+2025-04,43,Office and Administrative Support,16029891,16046711
+2025-04,45,"Farming, Fishing, and Forestry",243443,244621
+2025-04,47,Construction and Extraction,4027915,4036680
+2025-04,49,"Installation, Maintenance, and Repair",5022528,5030834
+2025-04,51,Production,5177496,5184673
+2025-04,53,Transportation and Material Moving,9339094,9361814
+2025-05,11,Management,20557932,20564823
+2025-05,13,Business and Financial Operations,9166471,9191055
+2025-05,15,Computer and Mathematical,8729445,8744010
+2025-05,17,Architecture and Engineering,4349731,4360667
+2025-05,19,"Life, Physical, and Social Science",3163282,3159382
+2025-05,21,Community and Social Service,3976454,3976040
+2025-05,23,Legal,1974510,1974209
+2025-05,25,Educational Instruction and Library,7368695,7363200
+2025-05,27,"Arts, Design, Entertainment, Sports, and Media",3400731,3397743
+2025-05,29,Healthcare Practitioners and Technical,11784367,11811215
+2025-05,31,Healthcare Support,6243630,6231258
+2025-05,33,Protective Service,4023189,4010855
+2025-05,35,Food Preparation and Serving Related,12756654,12700566
+2025-05,37,Building and Grounds Cleaning and Maintenance,2966476,2954113
+2025-05,39,Personal Care and Service,4275530,4253580
+2025-05,41,Sales and Related,14332310,14332235
+2025-05,43,Office and Administrative Support,16032148,16026539
+2025-05,45,"Farming, Fishing, and Forestry",246496,244730
+2025-05,47,Construction and Extraction,4038411,4033667
+2025-05,49,"Installation, Maintenance, and Repair",5034114,5028815
+2025-05,51,Production,5185165,5180153
+2025-05,53,Transportation and Material Moving,9356247,9352110
+2025-06,11,Management,20531512,20540152
+2025-06,13,Business and Financial Operations,9192743,9197729
+2025-06,15,Computer and Mathematical,8738012,8740278
+2025-06,17,Architecture and Engineering,4382349,4367831
+2025-06,19,"Life, Physical, and Social Science",3150553,3155433
+2025-06,21,Community and Social Service,3982034,3980919
+2025-06,23,Legal,1977540,1973123
+2025-06,25,Educational Instruction and Library,7281127,7364280
+2025-06,27,"Arts, Design, Entertainment, Sports, and Media",3397389,3392937
+2025-06,29,Healthcare Practitioners and Technical,11817513,11822001
+2025-06,31,Healthcare Support,6251095,6233807
+2025-06,33,Protective Service,4029336,4006720
+2025-06,35,Food Preparation and Serving Related,12775617,12697108
+2025-06,37,Building and Grounds Cleaning and Maintenance,2980777,2955475
+2025-06,39,Personal Care and Service,4271732,4249452
+2025-06,41,Sales and Related,14370435,14335298
+2025-06,43,Office and Administrative Support,16027221,16010269
+2025-06,45,"Farming, Fishing, and Forestry",247934,244542
+2025-06,47,Construction and Extraction,4045157,4027461
+2025-06,49,"Installation, Maintenance, and Repair",5040697,5025114
+2025-06,51,Production,5189143,5175771
+2025-06,53,Transportation and Material Moving,9366281,9346314
+2025-07,11,Management,20515695,20523135
+2025-07,13,Business and Financial Operations,9210548,9207137
+2025-07,15,Computer and Mathematical,8740427,8735442
+2025-07,17,Architecture and Engineering,4397786,4375215
+2025-07,19,"Life, Physical, and Social Science",3143089,3154017
+2025-07,21,Community and Social Service,3980700,3985226
+2025-07,23,Legal,1973583,1975889
+2025-07,25,Educational Instruction and Library,7230474,7364731
+2025-07,27,"Arts, Design, Entertainment, Sports, and Media",3394072,3390502
+2025-07,29,Healthcare Practitioners and Technical,11841342,11834752
+2025-07,31,Healthcare Support,6251435,6236485
+2025-07,33,Protective Service,4027746,3999941
+2025-07,35,Food Preparation and Serving Related,12775738,12694604
+2025-07,37,Building and Grounds Cleaning and Maintenance,2981389,2954224
+2025-07,39,Personal Care and Service,4267626,4248064
+2025-07,41,Sales and Related,14384089,14341544
+2025-07,43,Office and Administrative Support,16013306,15998262
+2025-07,45,"Farming, Fishing, and Forestry",248009,244701
+2025-07,47,Construction and Extraction,4041715,4025166
+2025-07,49,"Installation, Maintenance, and Repair",5038579,5024351
+2025-07,51,Production,5183499,5170488
+2025-07,53,Transportation and Material Moving,9360049,9337736
+2025-08,11,Management,20526470,20502388
+2025-08,13,Business and Financial Operations,9226949,9210562
+2025-08,15,Computer and Mathematical,8747860,8729385
+2025-08,17,Architecture and Engineering,4412828,4382785
+2025-08,19,"Life, Physical, and Social Science",3157952,3150867
+2025-08,21,Community and Social Service,4002834,3987189
+2025-08,23,Legal,1976549,1977858
+2025-08,25,Educational Instruction and Library,7363101,7365267
+2025-08,27,"Arts, Design, Entertainment, Sports, and Media",3407396,3387224
+2025-08,29,Healthcare Practitioners and Technical,11865635,11845568
+2025-08,31,Healthcare Support,6252029,6240562
+2025-08,33,Protective Service,4022450,3998210
+2025-08,35,Food Preparation and Serving Related,12782756,12690054
+2025-08,37,Building and Grounds Cleaning and Maintenance,2978102,2954627
+2025-08,39,Personal Care and Service,4274023,4246890
+2025-08,41,Sales and Related,14398711,14349901
+2025-08,43,Office and Administrative Support,16007033,15987381
+2025-08,45,"Farming, Fishing, and Forestry",247544,244293
+2025-08,47,Construction and Extraction,4035042,4021279
+2025-08,49,"Installation, Maintenance, and Repair",5034081,5019961
+2025-08,51,Production,5178038,5165245
+2025-08,53,Transportation and Material Moving,9355568,9330967
+2025-09,11,Management,20508085,20493001
+2025-09,13,Business and Financial Operations,9236980,9222285
+2025-09,15,Computer and Mathematical,8745730,8734604
+2025-09,17,Architecture and Engineering,4413955,4394531
+2025-09,19,"Life, Physical, and Social Science",3154994,3151510
+2025-09,21,Community and Social Service,3992813,3993069
+2025-09,23,Legal,1983281,1981105
+2025-09,25,Educational Instruction and Library,7378508,7365572
+2025-09,27,"Arts, Design, Entertainment, Sports, and Media",3382101,3383952
+2025-09,29,Healthcare Practitioners and Technical,11881154,11860583
+2025-09,31,Healthcare Support,6236405,6242673
+2025-09,33,Protective Service,3988808,3992130
+2025-09,35,Food Preparation and Serving Related,12658572,12683439
+2025-09,37,Building and Grounds Cleaning and Maintenance,2945392,2949129
+2025-09,39,Personal Care and Service,4236939,4245600
+2025-09,41,Sales and Related,14350733,14355427
+2025-09,43,Office and Administrative Support,15973303,15982717
+2025-09,45,"Farming, Fishing, and Forestry",243874,244087
+2025-09,47,Construction and Extraction,4015815,4016938
+2025-09,49,"Installation, Maintenance, and Repair",5018349,5018929
+2025-09,51,Production,5158423,5160095
+2025-09,53,Transportation and Material Moving,9309341,9320571
+2025-10,11,Management,20476953,20456750
+2025-10,13,Business and Financial Operations,9232656,9205688
+2025-10,15,Computer and Mathematical,8730456,8713217
+2025-10,17,Architecture and Engineering,4411195,4399040
+2025-10,19,"Life, Physical, and Social Science",3147301,3143765
+2025-10,21,Community and Social Service,3998030,3997103
+2025-10,23,Legal,1987347,1978595
+2025-10,25,Educational Instruction and Library,7387289,7366633
+2025-10,27,"Arts, Design, Entertainment, Sports, and Media",3378478,3380488
+2025-10,29,Healthcare Practitioners and Technical,11895316,11868948
+2025-10,31,Healthcare Support,6242427,6245937
+2025-10,33,Protective Service,3971665,3982421
+2025-10,35,Food Preparation and Serving Related,12652335,12682121
+2025-10,37,Building and Grounds Cleaning and Maintenance,2939889,2947803
+2025-10,39,Personal Care and Service,4234363,4245032
+2025-10,41,Sales and Related,14372721,14361673
+2025-10,43,Office and Administrative Support,15959103,15958037
+2025-10,45,"Farming, Fishing, and Forestry",243748,244319
+2025-10,47,Construction and Extraction,4009377,4011117
+2025-10,49,"Installation, Maintenance, and Repair",5013999,5015177
+2025-10,51,Production,5153417,5153959
+2025-10,53,Transportation and Material Moving,9307585,9310473
+2025-11,11,Management,20449690,20433572
+2025-11,13,Business and Financial Operations,9227741,9207965
+2025-11,15,Computer and Mathematical,8713687,8703349
+2025-11,17,Architecture and Engineering,4409302,4407617
+2025-11,19,"Life, Physical, and Social Science",3143801,3143106
+2025-11,21,Community and Social Service,3999805,4000780
+2025-11,23,Legal,1987719,1980048
+2025-11,25,Educational Instruction and Library,7389833,7368579
+2025-11,27,"Arts, Design, Entertainment, Sports, and Media",3375734,3377241
+2025-11,29,Healthcare Practitioners and Technical,11897092,11884048
+2025-11,31,Healthcare Support,6244882,6249775
+2025-11,33,Protective Service,3967486,3980511
+2025-11,35,Food Preparation and Serving Related,12651714,12683607
+2025-11,37,Building and Grounds Cleaning and Maintenance,2936423,2946993
+2025-11,39,Personal Care and Service,4235198,4247266
+2025-11,41,Sales and Related,14390528,14367903
+2025-11,43,Office and Administrative Support,15956365,15952543
+2025-11,45,"Farming, Fishing, and Forestry",243110,243852
+2025-11,47,Construction and Extraction,4004009,4008316
+2025-11,49,"Installation, Maintenance, and Repair",5009707,5014301
+2025-11,51,Production,5149938,5152657
+2025-11,53,Transportation and Material Moving,9313653,9305812
+2025-12,11,Management,20414457,20422597
+2025-12,13,Business and Financial Operations,9217460,9233564
+2025-12,15,Computer and Mathematical,8692336,8697824
+2025-12,17,Architecture and Engineering,4405205,4420304
+2025-12,19,"Life, Physical, and Social Science",3141708,3142614
+2025-12,21,Community and Social Service,4003677,4004105
+2025-12,23,Legal,1984554,1989258
+2025-12,25,Educational Instruction and Library,7393017,7364465
+2025-12,27,"Arts, Design, Entertainment, Sports, and Media",3374971,3376998
+2025-12,29,Healthcare Practitioners and Technical,11896372,11898720
+2025-12,31,Healthcare Support,6250593,6251265
+2025-12,33,Protective Service,3964636,3976050
+2025-12,35,Food Preparation and Serving Related,12654199,12676843
+2025-12,37,Building and Grounds Cleaning and Maintenance,2934245,2946266
+2025-12,39,Personal Care and Service,4238618,4245760
+2025-12,41,Sales and Related,14380399,14374444
+2025-12,43,Office and Administrative Support,15945861,15948928
+2025-12,45,"Farming, Fishing, and Forestry",242415,244561
+2025-12,47,Construction and Extraction,3997443,4004395
+2025-12,49,"Installation, Maintenance, and Repair",5004330,5011110
+2025-12,51,Production,5143890,5148885
+2025-12,53,Transportation and Material Moving,9307902,9301653
+2026-01,11,Management,20416074,20408151
+2026-01,13,Business and Financial Operations,9247249,9241761
+2026-01,15,Computer and Mathematical,8686951,8688177
+2026-01,17,Architecture and Engineering,4422148,4429942
+2026-01,19,"Life, Physical, and Social Science",3144525,3140093
+2026-01,21,Community and Social Service,4008868,4007755
+2026-01,23,Legal,1988629,1985342
+2026-01,25,Educational Instruction and Library,7398917,7365754
+2026-01,27,"Arts, Design, Entertainment, Sports, and Media",3371743,3375998
+2026-01,29,Healthcare Practitioners and Technical,11913762,11916885
+2026-01,31,Healthcare Support,6250363,6256190
+2026-01,33,Protective Service,3960850,3971367
+2026-01,35,Food Preparation and Serving Related,12626232,12676271
+2026-01,37,Building and Grounds Cleaning and Maintenance,2932079,2946638
+2026-01,39,Personal Care and Service,4234038,4246747
+2026-01,41,Sales and Related,14366602,14392930
+2026-01,43,Office and Administrative Support,15939115,15946116
+2026-01,45,"Farming, Fishing, and Forestry",242162,244645
+2026-01,47,Construction and Extraction,3991769,4000369
+2026-01,49,"Installation, Maintenance, and Repair",5000860,5008933
+2026-01,51,Production,5137776,5145591
+2026-01,53,Transportation and Material Moving,9289332,9296358
+2026-02,11,Management,20366475,20392029
+2026-02,13,Business and Financial Operations,9242035,9249097
+2026-02,15,Computer and Mathematical,8669408,8678911
+2026-02,17,Architecture and Engineering,4423959,4439153
+2026-02,19,"Life, Physical, and Social Science",3143267,3139266
+2026-02,21,Community and Social Service,4009246,4011331
+2026-02,23,Legal,1985750,1988469
+2026-02,25,Educational Instruction and Library,7396157,7367270
+2026-02,27,"Arts, Design, Entertainment, Sports, and Media",3366117,3373633
+2026-02,29,Healthcare Practitioners and Technical,11919982,11929965
+2026-02,31,Healthcare Support,6248122,6259637
+2026-02,33,Protective Service,3952903,3965587
+2026-02,35,Food Preparation and Serving Related,12606324,12669866
+2026-02,37,Building and Grounds Cleaning and Maintenance,2929962,2945795
+2026-02,39,Personal Care and Service,4229062,4245021
+2026-02,41,Sales and Related,14334051,14384552
+2026-02,43,Office and Administrative Support,15920427,15939018
+2026-02,45,"Farming, Fishing, and Forestry",242203,244813
+2026-02,47,Construction and Extraction,3986126,3995909
+2026-02,49,"Installation, Maintenance, and Repair",4995352,5005491
+2026-02,51,Production,5131419,5141108
+2026-02,53,Transportation and Material Moving,9271902,9291520
+2026-03,11,Management,20367339,20382923
+2026-03,13,Business and Financial Operations,9251173,9261016
+2026-03,15,Computer and Mathematical,8664483,8673416
+2026-03,17,Architecture and Engineering,4429997,4451960
+2026-03,19,"Life, Physical, and Social Science",3147649,3151100
+2026-03,21,Community and Social Service,4014269,4015922
+2026-03,23,Legal,1986933,1992051
+2026-03,25,Educational Instruction and Library,7396151,7367622
+2026-03,27,"Arts, Design, Entertainment, Sports, and Media",3367947,3372265
+2026-03,29,Healthcare Practitioners and Technical,11930995,11946262
+2026-03,31,Healthcare Support,6252521,6263385
+2026-03,33,Protective Service,3953350,3962094
+2026-03,35,Food Preparation and Serving Related,12627660,12668841
+2026-03,37,Building and Grounds Cleaning and Maintenance,2933414,2945781
+2026-03,39,Personal Care and Service,4234490,4245802
+2026-03,41,Sales and Related,14344974,14388206
+2026-03,43,Office and Administrative Support,15926707,15939478
+2026-03,45,"Farming, Fishing, and Forestry",243088,244839
+2026-03,47,Construction and Extraction,3983324,3992501
+2026-03,49,"Installation, Maintenance, and Repair",4995418,5004417
+2026-03,51,Production,5130321,5138171
+2026-03,53,Transportation and Material Moving,9268452,9289568
+2026-04,11,Management,20354222,20366534
+2026-04,13,Business and Financial Operations,9241877,9268085
+2026-04,15,Computer and Mathematical,8647694,8664378
+2026-04,17,Architecture and Engineering,4430660,4462541
+2026-04,19,"Life, Physical, and Social Science",3150304,3152784
+2026-04,21,Community and Social Service,4016169,4019871
+2026-04,23,Legal,1985198,1995524
+2026-04,25,Educational Instruction and Library,7394247,7367251
+2026-04,27,"Arts, Design, Entertainment, Sports, and Media",3368136,3370929
+2026-04,29,Healthcare Practitioners and Technical,11929291,11958086
+2026-04,31,Healthcare Support,6257066,6266980
+2026-04,33,Protective Service,3953380,3958752
+2026-04,35,Food Preparation and Serving Related,12646973,12665084
+2026-04,37,Building and Grounds Cleaning and Maintenance,2937256,2944946
+2026-04,39,Personal Care and Service,4240574,4244138
+2026-04,41,Sales and Related,14353084,14390389
+2026-04,43,Office and Administrative Support,15922877,15933959
+2026-04,45,"Farming, Fishing, and Forestry",244078,244969
+2026-04,47,Construction and Extraction,3981495,3988200
+2026-04,49,"Installation, Maintenance, and Repair",4995214,5002201
+2026-04,51,Production,5128289,5134052
+2026-04,53,Transportation and Material Moving,9263442,9283631
+2026-05,11,Management,20337772,20343255
+2026-05,13,Business and Financial Operations,9248585,9275156
+2026-05,15,Computer and Mathematical,8638311,8652966
+2026-05,17,Architecture and Engineering,4456451,4468695
+2026-05,19,"Life, Physical, and Social Science",3157317,3153542
+2026-05,21,Community and Social Service,4024745,4022193
+2026-05,23,Legal,2007541,2007564
+2026-05,25,Educational Instruction and Library,7376155,7365320
+2026-05,27,"Arts, Design, Entertainment, Sports, and Media",3373020,3367670
+2026-05,29,Healthcare Practitioners and Technical,11941707,11966802
+2026-05,31,Healthcare Support,6281362,6268352
+2026-05,33,Protective Service,3963279,3953373
+2026-05,35,Food Preparation and Serving Related,12719023,12660759
+2026-05,37,Building and Grounds Cleaning and Maintenance,2955564,2942447
+2026-05,39,Personal Care and Service,4263171,4240051
+2026-05,41,Sales and Related,14388166,14385854
+2026-05,43,Office and Administrative Support,15938616,15928956
+2026-05,45,"Farming, Fishing, and Forestry",246807,244898
+2026-05,47,Construction and Extraction,3985777,3981269
+2026-05,49,"Installation, Maintenance, and Repair",5002306,4996645
+2026-05,51,Production,5132194,5127184
+2026-05,53,Transportation and Material Moving,9281843,9275071
+2026-06,11,Management,20322099,20327141
+2026-06,13,Business and Financial Operations,9281493,9286260
+2026-06,15,Computer and Mathematical,8640369,8642228
+2026-06,17,Architecture and Engineering,4497299,4481847
+2026-06,19,"Life, Physical, and Social Science",3148279,3154511
+2026-06,21,Community and Social Service,4021263,4023605
+2026-06,23,Legal,2017686,2011830
+2026-06,25,Educational Instruction and Library,7301387,7372685
+2026-06,27,"Arts, Design, Entertainment, Sports, and Media",3367291,3366548
+2026-06,29,Healthcare Practitioners and Technical,11981240,11980671
+2026-06,31,Healthcare Support,6288318,6271141
+2026-06,33,Protective Service,3965187,3948383
+2026-06,35,Food Preparation and Serving Related,12723502,12655651
+2026-06,37,Building and Grounds Cleaning and Maintenance,2963618,2939896
+2026-06,39,Personal Care and Service,4257705,4240111
+2026-06,41,Sales and Related,14420108,14384997
+2026-06,43,Office and Administrative Support,15945986,15926557
+2026-06,45,"Farming, Fishing, and Forestry",248350,244996
+2026-06,47,Construction and Extraction,3988065,3971198
+2026-06,49,"Installation, Maintenance, and Repair",5008691,4993426
+2026-06,51,Production,5135389,5123484
+2026-06,53,Transportation and Material Moving,9283694,9265381
+2026-07,11,Management,20305871,20309328
+2026-07,13,Business and Financial Operations,9297446,9293550
+2026-07,15,Computer and Mathematical,8636501,8632998
+2026-07,17,Architecture and Engineering,4516465,4492230
+2026-07,19,"Life, Physical, and Social Science",3144289,3156550
+2026-07,21,Community and Social Service,4019321,4026694
+2026-07,23,Legal,2013336,2015528
+2026-07,25,Educational Instruction and Library,7253468,7367309
+2026-07,27,"Arts, Design, Entertainment, Sports, and Media",3366090,3365136
+2026-07,29,Healthcare Practitioners and Technical,12003400,11993372
+2026-07,31,Healthcare Support,6288727,6273569
+2026-07,33,Protective Service,3963795,3939833
+2026-07,35,Food Preparation and Serving Related,12723083,12653690
+2026-07,37,Building and Grounds Cleaning and Maintenance,2964772,2938916
+2026-07,39,Personal Care and Service,4254470,4239562
+2026-07,41,Sales and Related,14430148,14386904
+2026-07,43,Office and Administrative Support,15937253,15919712
+2026-07,45,"Farming, Fishing, and Forestry",248013,244873
+2026-07,47,Construction and Extraction,3987027,3972145
+2026-07,49,"Installation, Maintenance, and Repair",5004721,4990371
+2026-07,51,Production,5132013,5120370
+2026-07,53,Transportation and Material Moving,9281256,9260800
+2026-08,11,Management,20323955,20301654
+2026-08,13,Business and Financial Operations,9326255,9308767
+2026-08,15,Computer and Mathematical,8641843,8626522
+2026-08,17,Architecture and Engineering,4538047,4506283
+2026-08,19,"Life, Physical, and Social Science",3165640,3160947
+2026-08,21,Community and Social Service,4044204,4031565
+2026-08,23,Legal,2018213,2020570
+2026-08,25,Educational Instruction and Library,7360829,7367199
+2026-08,27,"Arts, Design, Entertainment, Sports, and Media",3380842,3364680
+2026-08,29,Healthcare Practitioners and Technical,12034031,12014651
+2026-08,31,Healthcare Support,6286685,6278164
+2026-08,33,Protective Service,3961485,3941486
+2026-08,35,Food Preparation and Serving Related,12733685,12656732
+2026-08,37,Building and Grounds Cleaning and Maintenance,2962603,2940663
+2026-08,39,Personal Care and Service,4263219,4240499
+2026-08,41,Sales and Related,14436295,14390414
+2026-08,43,Office and Administrative Support,15937948,15921937
+2026-08,45,"Farming, Fishing, and Forestry",248113,245138
+2026-08,47,Construction and Extraction,3980082,3969131
+2026-08,49,"Installation, Maintenance, and Repair",5002348,4989899
+2026-08,51,Production,5130166,5119168
+2026-08,53,Transportation and Material Moving,9280871,9257933
+2026-09,11,Management,20300911,20289833
+2026-09,13,Business and Financial Operations,9334863,9319978
+2026-09,15,Computer and Mathematical,8633303,8623945
+2026-09,17,Architecture and Engineering,4538185,4517603
+2026-09,19,"Life, Physical, and Social Science",3165011,3163099
+2026-09,21,Community and Social Service,4034221,4035536
+2026-09,23,Legal,2027286,2025554
+2026-09,25,Educational Instruction and Library,7372885,7368640
+2026-09,27,"Arts, Design, Entertainment, Sports, and Media",3363389,3365323
+2026-09,29,Healthcare Practitioners and Technical,12051792,12032906
+2026-09,31,Healthcare Support,6276749,6284573
+2026-09,33,Protective Service,3938179,3942551
+2026-09,35,Food Preparation and Serving Related,12637604,12665090
+2026-09,37,Building and Grounds Cleaning and Maintenance,2938908,2944380
+2026-09,39,Personal Care and Service,4233294,4242299
+2026-09,41,Sales and Related,14392212,14398766
+2026-09,43,Office and Administrative Support,15914073,15924056
+2026-09,45,"Farming, Fishing, and Forestry",244980,245403
+2026-09,47,Construction and Extraction,3964882,3966962
+2026-09,49,"Installation, Maintenance, and Repair",4987049,4988727
+2026-09,51,Production,5116344,5118345
+2026-09,53,Transportation and Material Moving,9248597,9259916
+2026-10,11,Management,20299718,20283808
+2026-10,13,Business and Financial Operations,9362950,9332702
+2026-10,15,Computer and Mathematical,8631214,8614750
+2026-10,17,Architecture and Engineering,4543318,4530633
+2026-10,19,"Life, Physical, and Social Science",3169467,3166749
+2026-10,21,Community and Social Service,4038837,4038658
+2026-10,23,Legal,2038596,2029849
+2026-10,25,Educational Instruction and Library,7374498,7363483
+2026-10,27,"Arts, Design, Entertainment, Sports, and Media",3362658,3364337
+2026-10,29,Healthcare Practitioners and Technical,12075446,12051417
+2026-10,31,Healthcare Support,6282953,6287399
+2026-10,33,Protective Service,3931575,3940935
+2026-10,35,Food Preparation and Serving Related,12629590,12660171
+2026-10,37,Building and Grounds Cleaning and Maintenance,2935794,2944374
+2026-10,39,Personal Care and Service,4230688,4241308
+2026-10,41,Sales and Related,14406002,14399170
+2026-10,43,Office and Administrative Support,15922315,15925867
+2026-10,45,"Farming, Fishing, and Forestry",244891,245494
+2026-10,47,Construction and Extraction,3960864,3963213
+2026-10,49,"Installation, Maintenance, and Repair",4985293,4987018
+2026-10,51,Production,5115308,5115513
+2026-10,53,Transportation and Material Moving,9251013,9255256
+2026-11,11,Management,20291043,20275854
+2026-11,13,Business and Financial Operations,9370351,9347227
+2026-11,15,Computer and Mathematical,8622877,8611144
+2026-11,17,Architecture and Engineering,4546081,4544386
+2026-11,19,"Life, Physical, and Social Science",3170295,3169118
+2026-11,21,Community and Social Service,4042775,4043318
+2026-11,23,Legal,2042371,2034613
+2026-11,25,Educational Instruction and Library,7373790,7361223
+2026-11,27,"Arts, Design, Entertainment, Sports, and Media",3362523,3363059
+2026-11,29,Healthcare Practitioners and Technical,12080287,12069971
+2026-11,31,Healthcare Support,6286304,6291366
+2026-11,33,Protective Service,3927753,3938404
+2026-11,35,Food Preparation and Serving Related,12625493,12656110
+2026-11,37,Building and Grounds Cleaning and Maintenance,2934670,2944731
+2026-11,39,Personal Care and Service,4228299,4239823
+2026-11,41,Sales and Related,14424991,14405583
+2026-11,43,Office and Administrative Support,15926189,15927854
+2026-11,45,"Farming, Fishing, and Forestry",245015,245598
+2026-11,47,Construction and Extraction,3955952,3959716
+2026-11,49,"Installation, Maintenance, and Repair",4980121,4985168
+2026-11,51,Production,5110573,5113006
+2026-11,53,Transportation and Material Moving,9258278,9252441

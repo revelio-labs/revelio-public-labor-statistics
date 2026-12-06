@@ -1,0 +1,1208 @@
+month,naics2d_code,naics2d_name,employment_nsa,employment_sa
+2021-01,11,"Agriculture, Forestry, Fishing and Hunting",193887,195280
+2021-01,21,"Mining, Quarrying, and Oil and Gas Extraction",597486,598181
+2021-01,22,Utilities,534334,534678
+2021-01,23,Construction,7342493,7360726
+2021-01,31-33,Manufacturing,11898040,11902492
+2021-01,42,Wholesale Trade,5640610,5645915
+2021-01,44-45,Retail Trade,15185902,15176055
+2021-01,48-49,Transportation and Warehousing,6384423,6367263
+2021-01,51,Information,2704087,2698087
+2021-01,52-53,Financial Activities,8504408,8500971
+2021-01,54-56,Professional and Business Services,20141393,20115714
+2021-01,61,Educational Services,3581072,3533034
+2021-01,62,Health Care and Social Assistance,20689873,20677667
+2021-01,71-72,Leisure and Hospitality,14938181,15034570
+2021-01,81,Other Services (except Public Administration),5374564,5375928
+2021-01,92,Public Administration,22129002,22096119
+2021-01,99,Unclassified,337436,337944
+2021-02,11,"Agriculture, Forestry, Fishing and Hunting",194107,196084
+2021-02,21,"Mining, Quarrying, and Oil and Gas Extraction",594916,596879
+2021-02,22,Utilities,534542,535908
+2021-02,23,Construction,7346821,7384987
+2021-02,31-33,Manufacturing,11890513,11934759
+2021-02,42,Wholesale Trade,5639308,5660029
+2021-02,44-45,Retail Trade,15110790,15197533
+2021-02,48-49,Transportation and Warehousing,6355518,6375674
+2021-02,51,Information,2706845,2711902
+2021-02,52-53,Financial Activities,8506386,8530508
+2021-02,54-56,Professional and Business Services,20165761,20202996
+2021-02,61,Educational Services,3578136,3543454
+2021-02,62,Health Care and Social Assistance,20700554,20743809
+2021-02,71-72,Leisure and Hospitality,14930282,15082556
+2021-02,81,Other Services (except Public Administration),5370224,5388242
+2021-02,92,Public Administration,22105117,22127733
+2021-02,99,Unclassified,336690,338093
+2021-03,11,"Agriculture, Forestry, Fishing and Hunting",195820,197270
+2021-03,21,"Mining, Quarrying, and Oil and Gas Extraction",594332,596382
+2021-03,22,Utilities,536760,537872
+2021-03,23,Construction,7381748,7414039
+2021-03,31-33,Manufacturing,11935954,11973960
+2021-03,42,Wholesale Trade,5656890,5675806
+2021-03,44-45,Retail Trade,15139870,15222967
+2021-03,48-49,Transportation and Warehousing,6367060,6387662
+2021-03,51,Information,2723127,2727844
+2021-03,52-53,Financial Activities,8539164,8561221
+2021-03,54-56,Professional and Business Services,20260331,20296081
+2021-03,61,Educational Services,3585661,3555410
+2021-03,62,Health Care and Social Assistance,20783265,20824391
+2021-03,71-72,Leisure and Hospitality,15042378,15146934
+2021-03,81,Other Services (except Public Administration),5392258,5406817
+2021-03,92,Public Administration,22141160,22171454
+2021-03,99,Unclassified,337341,338505
+2021-04,11,"Agriculture, Forestry, Fishing and Hunting",197489,198457
+2021-04,21,"Mining, Quarrying, and Oil and Gas Extraction",593804,596203
+2021-04,22,Utilities,538080,539230
+2021-04,23,Construction,7408593,7437975
+2021-04,31-33,Manufacturing,11961556,12005561
+2021-04,42,Wholesale Trade,5669230,5688706
+2021-04,44-45,Retail Trade,15168072,15256985
+2021-04,48-49,Transportation and Warehousing,6374779,6398924
+2021-04,51,Information,2734592,2741903
+2021-04,52-53,Financial Activities,8555422,8584562
+2021-04,54-56,Professional and Business Services,20312340,20372187
+2021-04,61,Educational Services,3585058,3565884
+2021-04,62,Health Care and Social Assistance,20822500,20886990
+2021-04,71-72,Leisure and Hospitality,15154640,15229945
+2021-04,81,Other Services (except Public Administration),5407415,5423248
+2021-04,92,Public Administration,22161198,22201070
+2021-04,99,Unclassified,337385,338259
+2021-05,11,"Agriculture, Forestry, Fishing and Hunting",200723,199786
+2021-05,21,"Mining, Quarrying, and Oil and Gas Extraction",594588,595537
+2021-05,22,Utilities,540278,540370
+2021-05,23,Construction,7466621,7454993
+2021-05,31-33,Manufacturing,12032132,12035417
+2021-05,42,Wholesale Trade,5700002,5701486
+2021-05,44-45,Retail Trade,15277323,15311982
+2021-05,48-49,Transportation and Warehousing,6401533,6415790
+2021-05,51,Information,2751356,2755197
+2021-05,52-53,Financial Activities,8592545,8602644
+2021-05,54-56,Professional and Business Services,20431216,20438540
+2021-05,61,Educational Services,3558345,3583806
+2021-05,62,Health Care and Social Assistance,20916505,20930116
+2021-05,71-72,Leisure and Hospitality,15444089,15357131
+2021-05,81,Other Services (except Public Administration),5442034,5439163
+2021-05,92,Public Administration,22221810,22224203
+2021-05,99,Unclassified,338971,338450
+2021-06,11,"Agriculture, Forestry, Fishing and Hunting",203882,201510
+2021-06,21,"Mining, Quarrying, and Oil and Gas Extraction",596287,595403
+2021-06,22,Utilities,543298,542135
+2021-06,23,Construction,7521523,7477768
+2021-06,31-33,Manufacturing,12119932,12085796
+2021-06,42,Wholesale Trade,5736493,5722311
+2021-06,44-45,Retail Trade,15392396,15368193
+2021-06,48-49,Transportation and Warehousing,6438545,6437011
+2021-06,51,Information,2775318,2775625
+2021-06,52-53,Financial Activities,8648841,8630712
+2021-06,54-56,Professional and Business Services,20573095,20541153
+2021-06,61,Educational Services,3488029,3607360
+2021-06,62,Health Care and Social Assistance,21036646,21002037
+2021-06,71-72,Leisure and Hospitality,15705830,15543235
+2021-06,81,Other Services (except Public Administration),5476768,5463203
+2021-06,92,Public Administration,22226562,22260308
+2021-06,99,Unclassified,340475,339273
+2021-07,11,"Agriculture, Forestry, Fishing and Hunting",204953,202619
+2021-07,21,"Mining, Quarrying, and Oil and Gas Extraction",596394,594838
+2021-07,22,Utilities,544255,543137
+2021-07,23,Construction,7544077,7499090
+2021-07,31-33,Manufacturing,12156904,12114289
+2021-07,42,Wholesale Trade,5752421,5736801
+2021-07,44-45,Retail Trade,15429343,15397138
+2021-07,48-49,Transportation and Warehousing,6456517,6452988
+2021-07,51,Information,2792566,2791491
+2021-07,52-53,Financial Activities,8676103,8649434
+2021-07,54-56,Professional and Business Services,20646389,20615889
+2021-07,61,Educational Services,3475821,3621176
+2021-07,62,Health Care and Social Assistance,21090695,21048073
+2021-07,71-72,Leisure and Hospitality,15805901,15636059
+2021-07,81,Other Services (except Public Administration),5490940,5479989
+2021-07,92,Public Administration,22174226,22271292
+2021-07,99,Unclassified,340466,339744
+2021-08,11,"Agriculture, Forestry, Fishing and Hunting",205738,203514
+2021-08,21,"Mining, Quarrying, and Oil and Gas Extraction",596572,593858
+2021-08,22,Utilities,545793,544503
+2021-08,23,Construction,7569691,7523940
+2021-08,31-33,Manufacturing,12203363,12153645
+2021-08,42,Wholesale Trade,5777844,5754135
+2021-08,44-45,Retail Trade,15453625,15395369
+2021-08,48-49,Transportation and Warehousing,6484216,6472713
+2021-08,51,Information,2816645,2809236
+2021-08,52-53,Financial Activities,8707843,8677040
+2021-08,54-56,Professional and Business Services,20752236,20708341
+2021-08,61,Educational Services,3639446,3634436
+2021-08,62,Health Care and Social Assistance,21169593,21104337
+2021-08,71-72,Leisure and Hospitality,15880633,15686708
+2021-08,81,Other Services (except Public Administration),5524846,5497045
+2021-08,92,Public Administration,22382449,22303787
+2021-08,99,Unclassified,341790,339944
+2021-09,11,"Agriculture, Forestry, Fishing and Hunting",204740,204424
+2021-09,21,"Mining, Quarrying, and Oil and Gas Extraction",595837,594697
+2021-09,22,Utilities,546276,545709
+2021-09,23,Construction,7560420,7545756
+2021-09,31-33,Manufacturing,12199218,12186504
+2021-09,42,Wholesale Trade,5778734,5769110
+2021-09,44-45,Retail Trade,15376370,15394210
+2021-09,48-49,Transportation and Warehousing,6485394,6489661
+2021-09,51,Information,2831375,2827551
+2021-09,52-53,Financial Activities,8718545,8709147
+2021-09,54-56,Professional and Business Services,20823001,20806538
+2021-09,61,Educational Services,3685031,3647774
+2021-09,62,Health Care and Social Assistance,21176323,21164642
+2021-09,71-72,Leisure and Hospitality,15714669,15714582
+2021-09,81,Other Services (except Public Administration),5518125,5514586
+2021-09,92,Public Administration,22383718,22337309
+2021-09,99,Unclassified,341168,340624
+2021-10,11,"Agriculture, Forestry, Fishing and Hunting",204820,204839
+2021-10,21,"Mining, Quarrying, and Oil and Gas Extraction",596566,595579
+2021-10,22,Utilities,547580,546886
+2021-10,23,Construction,7574953,7571411
+2021-10,31-33,Manufacturing,12234164,12222819
+2021-10,42,Wholesale Trade,5794556,5784611
+2021-10,44-45,Retail Trade,15453886,15415323
+2021-10,48-49,Transportation and Warehousing,6517432,6509369
+2021-10,51,Information,2848762,2843206
+2021-10,52-53,Financial Activities,8745328,8734521
+2021-10,54-56,Professional and Business Services,20920085,20889051
+2021-10,61,Educational Services,3704436,3661203
+2021-10,62,Health Care and Social Assistance,21229325,21205224
+2021-10,71-72,Leisure and Hospitality,15735879,15766204
+2021-10,81,Other Services (except Public Administration),5535148,5530072
+2021-10,92,Public Administration,22404145,22357056
+2021-10,99,Unclassified,340973,340760
+2021-11,11,"Agriculture, Forestry, Fishing and Hunting",205393,206111
+2021-11,21,"Mining, Quarrying, and Oil and Gas Extraction",596479,596224
+2021-11,22,Utilities,548868,548749
+2021-11,23,Construction,7590029,7600972
+2021-11,31-33,Manufacturing,12273600,12265963
+2021-11,42,Wholesale Trade,5806848,5801977
+2021-11,44-45,Retail Trade,15525488,15442870
+2021-11,48-49,Transportation and Warehousing,6556303,6532150
+2021-11,51,Information,2866133,2862793
+2021-11,52-53,Financial Activities,8770919,8766659
+2021-11,54-56,Professional and Business Services,20998435,20989167
+2021-11,61,Educational Services,3714890,3674705
+2021-11,62,Health Care and Social Assistance,21275986,21274194
+2021-11,71-72,Leisure and Hospitality,15761857,15820407
+2021-11,81,Other Services (except Public Administration),5549785,5550660
+2021-11,92,Public Administration,22418345,22396286
+2021-11,99,Unclassified,340591,340981
+2021-12,11,"Agriculture, Forestry, Fishing and Hunting",205171,206764
+2021-12,21,"Mining, Quarrying, and Oil and Gas Extraction",596694,596758
+2021-12,22,Utilities,548994,549956
+2021-12,23,Construction,7590408,7626061
+2021-12,31-33,Manufacturing,12277042,12300971
+2021-12,42,Wholesale Trade,5805959,5818681
+2021-12,44-45,Retail Trade,15528522,15477140
+2021-12,48-49,Transportation and Warehousing,6567989,6551399
+2021-12,51,Information,2871699,2877007
+2021-12,52-53,Financial Activities,8774736,8790598
+2021-12,54-56,Professional and Business Services,21021446,21069045
+2021-12,61,Educational Services,3715734,3688161
+2021-12,62,Health Care and Social Assistance,21299126,21330217
+2021-12,71-72,Leisure and Hospitality,15782860,15878001
+2021-12,81,Other Services (except Public Administration),5553038,5567397
+2021-12,92,Public Administration,22417351,22422301
+2021-12,99,Unclassified,340461,341288
+2022-01,11,"Agriculture, Forestry, Fishing and Hunting",205960,207397
+2022-01,21,"Mining, Quarrying, and Oil and Gas Extraction",598843,599597
+2022-01,22,Utilities,551369,551704
+2022-01,23,Construction,7629197,7648190
+2022-01,31-33,Manufacturing,12328490,12335090
+2022-01,42,Wholesale Trade,5827127,5832992
+2022-01,44-45,Retail Trade,15520482,15514358
+2022-01,48-49,Transportation and Warehousing,6583532,6569176
+2022-01,51,Information,2900933,2895558
+2022-01,52-53,Financial Activities,8818616,8817973
+2022-01,54-56,Professional and Business Services,21185409,21163819
+2022-01,61,Educational Services,3750562,3701719
+2022-01,62,Health Care and Social Assistance,21388252,21381274
+2022-01,71-72,Leisure and Hospitality,15832835,15932557
+2022-01,81,Other Services (except Public Administration),5582584,5584665
+2022-01,92,Public Administration,22469630,22441587
+2022-01,99,Unclassified,340741,341281
+2022-02,11,"Agriculture, Forestry, Fishing and Hunting",206110,208068
+2022-02,21,"Mining, Quarrying, and Oil and Gas Extraction",599700,601479
+2022-02,22,Utilities,551975,553292
+2022-02,23,Construction,7638066,7674636
+2022-02,31-33,Manufacturing,12333641,12376351
+2022-02,42,Wholesale Trade,5832655,5852357
+2022-02,44-45,Retail Trade,15470032,15550623
+2022-02,48-49,Transportation and Warehousing,6572191,6591405
+2022-02,51,Information,2909897,2915166
+2022-02,52-53,Financial Activities,8821626,8845855
+2022-02,54-56,Professional and Business Services,21224634,21260263
+2022-02,61,Educational Services,3752591,3715620
+2022-02,62,Health Care and Social Assistance,21403902,21444681
+2022-02,71-72,Leisure and Hospitality,15843100,15992944
+2022-02,81,Other Services (except Public Administration),5588705,5605283
+2022-02,92,Public Administration,22448593,22468217
+2022-02,99,Unclassified,340387,341664
+2022-03,11,"Agriculture, Forestry, Fishing and Hunting",207326,208738
+2022-03,21,"Mining, Quarrying, and Oil and Gas Extraction",601313,603075
+2022-03,22,Utilities,553543,554619
+2022-03,23,Construction,7667741,7698704
+2022-03,31-33,Manufacturing,12372472,12409072
+2022-03,42,Wholesale Trade,5849857,5867681
+2022-03,44-45,Retail Trade,15483341,15559897
+2022-03,48-49,Transportation and Warehousing,6583906,6603487
+2022-03,51,Information,2926548,2931160
+2022-03,52-53,Financial Activities,8845399,8867244
+2022-03,54-56,Professional and Business Services,21308155,21342135
+2022-03,61,Educational Services,3761415,3728733
+2022-03,62,Health Care and Social Assistance,21458507,21496225
+2022-03,71-72,Leisure and Hospitality,15939787,16041709
+2022-03,81,Other Services (except Public Administration),5610785,5623371
+2022-03,92,Public Administration,22466318,22496792
+2022-03,99,Unclassified,340868,341914
+2022-04,11,"Agriculture, Forestry, Fishing and Hunting",208269,209206
+2022-04,21,"Mining, Quarrying, and Oil and Gas Extraction",602717,604740
+2022-04,22,Utilities,555268,556418
+2022-04,23,Construction,7691400,7719706
+2022-04,31-33,Manufacturing,12398561,12440691
+2022-04,42,Wholesale Trade,5863262,5881590
+2022-04,44-45,Retail Trade,15477738,15557964
+2022-04,48-49,Transportation and Warehousing,6592316,6615043
+2022-04,51,Information,2939225,2946624
+2022-04,52-53,Financial Activities,8859013,8888155
+2022-04,54-56,Professional and Business Services,21360651,21418501
+2022-04,61,Educational Services,3762498,3739867
+2022-04,62,Health Care and Social Assistance,21488181,21547454
+2022-04,71-72,Leisure and Hospitality,16022846,16093542
+2022-04,81,Other Services (except Public Administration),5626209,5639353
+2022-04,92,Public Administration,22477462,22514231
+2022-04,99,Unclassified,341667,342432
+2022-05,11,"Agriculture, Forestry, Fishing and Hunting",210849,209902
+2022-05,21,"Mining, Quarrying, and Oil and Gas Extraction",605687,606408
+2022-05,22,Utilities,558742,558825
+2022-05,23,Construction,7757532,7746354
+2022-05,31-33,Manufacturing,12477526,12480737
+2022-05,42,Wholesale Trade,5898042,5899237
+2022-05,44-45,Retail Trade,15549985,15578298
+2022-05,48-49,Transportation and Warehousing,6620688,6633283
+2022-05,51,Information,2960083,2963911
+2022-05,52-53,Financial Activities,8899492,8910533
+2022-05,54-56,Professional and Business Services,21500038,21506504
+2022-05,61,Educational Services,3727953,3752324
+2022-05,62,Health Care and Social Assistance,21601367,21612617
+2022-05,71-72,Leisure and Hospitality,16272458,16180918
+2022-05,81,Other Services (except Public Administration),5664224,5660713
+2022-05,92,Public Administration,22547192,22546470
+2022-05,99,Unclassified,343595,343034
+2022-06,11,"Agriculture, Forestry, Fishing and Hunting",213029,210718
+2022-06,21,"Mining, Quarrying, and Oil and Gas Extraction",609473,608504
+2022-06,22,Utilities,561868,560678
+2022-06,23,Construction,7812740,7770324
+2022-06,31-33,Manufacturing,12555826,12522877
+2022-06,42,Wholesale Trade,5929373,5915640
+2022-06,44-45,Retail Trade,15625784,15600325
+2022-06,48-49,Transportation and Warehousing,6643763,6641967
+2022-06,51,Information,2979173,2979410
+2022-06,52-53,Financial Activities,8948696,8930634
+2022-06,54-56,Professional and Business Services,21637813,21606107
+2022-06,61,Educational Services,3648352,3768561
+2022-06,62,Health Care and Social Assistance,21717591,21683012
+2022-06,71-72,Leisure and Hospitality,16462145,16300122
+2022-06,81,Other Services (except Public Administration),5693356,5681770
+2022-06,92,Public Administration,22532913,22562242
+2022-06,99,Unclassified,344838,343733
+2022-07,11,"Agriculture, Forestry, Fishing and Hunting",213259,210976
+2022-07,21,"Mining, Quarrying, and Oil and Gas Extraction",611458,609955
+2022-07,22,Utilities,563321,562167
+2022-07,23,Construction,7834103,7790256
+2022-07,31-33,Manufacturing,12587544,12545748
+2022-07,42,Wholesale Trade,5943378,5928508
+2022-07,44-45,Retail Trade,15638374,15604478
+2022-07,48-49,Transportation and Warehousing,6654241,6650390
+2022-07,51,Information,2990223,2988860
+2022-07,52-53,Financial Activities,8971325,8943734
+2022-07,54-56,Professional and Business Services,21702856,21672702
+2022-07,61,Educational Services,3632625,3779392
+2022-07,62,Health Care and Social Assistance,21772501,21731134
+2022-07,71-72,Leisure and Hospitality,16510584,16341301
+2022-07,81,Other Services (except Public Administration),5706119,5697271
+2022-07,92,Public Administration,22478894,22566596
+2022-07,99,Unclassified,344694,344043
+2022-08,11,"Agriculture, Forestry, Fishing and Hunting",213555,211406
+2022-08,21,"Mining, Quarrying, and Oil and Gas Extraction",613830,611374
+2022-08,22,Utilities,565810,564528
+2022-08,23,Construction,7858919,7814454
+2022-08,31-33,Manufacturing,12628183,12580478
+2022-08,42,Wholesale Trade,5967976,5945619
+2022-08,44-45,Retail Trade,15648779,15593161
+2022-08,48-49,Transportation and Warehousing,6671945,6660440
+2022-08,51,Information,3006428,2999105
+2022-08,52-53,Financial Activities,8996047,8965419
+2022-08,54-56,Professional and Business Services,21798040,21757014
+2022-08,61,Educational Services,3799711,3796454
+2022-08,62,Health Care and Social Assistance,21853678,21793776
+2022-08,71-72,Leisure and Hospitality,16558472,16369494
+2022-08,81,Other Services (except Public Administration),5742613,5716904
+2022-08,92,Public Administration,22696600,22622852
+2022-08,99,Unclassified,346352,344617
+2022-09,11,"Agriculture, Forestry, Fishing and Hunting",212031,211774
+2022-09,21,"Mining, Quarrying, and Oil and Gas Extraction",614360,613387
+2022-09,22,Utilities,566714,566172
+2022-09,23,Construction,7848506,7835057
+2022-09,31-33,Manufacturing,12607810,12596334
+2022-09,42,Wholesale Trade,5964629,5956156
+2022-09,44-45,Retail Trade,15550279,15569200
+2022-09,48-49,Transportation and Warehousing,6662811,6667165
+2022-09,51,Information,3006017,3002181
+2022-09,52-53,Financial Activities,8992131,8981912
+2022-09,54-56,Professional and Business Services,21833457,21818226
+2022-09,61,Educational Services,3841243,3807556
+2022-09,62,Health Care and Social Assistance,21854623,21845194
+2022-09,71-72,Leisure and Hospitality,16380759,16388698
+2022-09,81,Other Services (except Public Administration),5734141,5731797
+2022-09,92,Public Administration,22692422,22652149
+2022-09,99,Unclassified,345244,344770
+2022-10,11,"Agriculture, Forestry, Fishing and Hunting",211775,211856
+2022-10,21,"Mining, Quarrying, and Oil and Gas Extraction",615860,615035
+2022-10,22,Utilities,568956,568315
+2022-10,23,Construction,7860500,7857291
+2022-10,31-33,Manufacturing,12636151,12625466
+2022-10,42,Wholesale Trade,5978088,5969095
+2022-10,44-45,Retail Trade,15591661,15561460
+2022-10,48-49,Transportation and Warehousing,6682326,6675164
+2022-10,51,Information,3011140,3005857
+2022-10,52-53,Financial Activities,9008224,8997024
+2022-10,54-56,Professional and Business Services,21906391,21876779
+2022-10,61,Educational Services,3860905,3819935
+2022-10,62,Health Care and Social Assistance,21922597,21901541
+2022-10,71-72,Leisure and Hospitality,16390950,16427580
+2022-10,81,Other Services (except Public Administration),5750130,5746054
+2022-10,92,Public Administration,22723893,22681022
+2022-10,99,Unclassified,345830,345645
+2022-11,11,"Agriculture, Forestry, Fishing and Hunting",211702,212410
+2022-11,21,"Mining, Quarrying, and Oil and Gas Extraction",616649,616468
+2022-11,22,Utilities,570343,570280
+2022-11,23,Construction,7865433,7876196
+2022-11,31-33,Manufacturing,12650476,12643161
+2022-11,42,Wholesale Trade,5982756,5978265
+2022-11,44-45,Retail Trade,15632593,15561980
+2022-11,48-49,Transportation and Warehousing,6703239,6680883
+2022-11,51,Information,3009993,3006958
+2022-11,52-53,Financial Activities,9012182,9007687
+2022-11,54-56,Professional and Business Services,21938152,21929700
+2022-11,61,Educational Services,3871347,3831953
+2022-11,62,Health Care and Social Assistance,21960099,21958735
+2022-11,71-72,Leisure and Hospitality,16411026,16471535
+2022-11,81,Other Services (except Public Administration),5759318,5760068
+2022-11,92,Public Administration,22742833,22723717
+2022-11,99,Unclassified,345825,346231
+2022-12,11,"Agriculture, Forestry, Fishing and Hunting",211230,212695
+2022-12,21,"Mining, Quarrying, and Oil and Gas Extraction",616852,617179
+2022-12,22,Utilities,570877,571833
+2022-12,23,Construction,7862597,7895672
+2022-12,31-33,Manufacturing,12638848,12659680
+2022-12,42,Wholesale Trade,5978986,5990193
+2022-12,44-45,Retail Trade,15618952,15572871
+2022-12,48-49,Transportation and Warehousing,6702555,6686811
+2022-12,51,Information,2998912,3003531
+2022-12,52-53,Financial Activities,8999076,9013587
+2022-12,54-56,Professional and Business Services,21933509,21977373
+2022-12,61,Educational Services,3872939,3844261
+2022-12,62,Health Care and Social Assistance,21981276,22008390
+2022-12,71-72,Leisure and Hospitality,16424936,16514317
+2022-12,81,Other Services (except Public Administration),5759164,5771651
+2022-12,92,Public Administration,22751767,22755761
+2022-12,99,Unclassified,345777,346573
+2023-01,11,"Agriculture, Forestry, Fishing and Hunting",211262,212674
+2023-01,21,"Mining, Quarrying, and Oil and Gas Extraction",619289,620096
+2023-01,22,Utilities,573730,574056
+2023-01,23,Construction,7891079,7910770
+2023-01,31-33,Manufacturing,12667150,12675647
+2023-01,42,Wholesale Trade,5991862,5998077
+2023-01,44-45,Retail Trade,15577537,15575438
+2023-01,48-49,Transportation and Warehousing,6701798,6690297
+2023-01,51,Information,2998320,2993762
+2023-01,52-53,Financial Activities,9021713,9023821
+2023-01,54-56,Professional and Business Services,22036369,22019059
+2023-01,61,Educational Services,3905119,3857023
+2023-01,62,Health Care and Social Assistance,22056731,22055028
+2023-01,71-72,Leisure and Hospitality,16450995,16551353
+2023-01,81,Other Services (except Public Administration),5783316,5785968
+2023-01,92,Public Administration,22818061,22794759
+2023-01,99,Unclassified,346600,347170
+2023-02,11,"Agriculture, Forestry, Fishing and Hunting",211153,212996
+2023-02,21,"Mining, Quarrying, and Oil and Gas Extraction",619679,621302
+2023-02,22,Utilities,574463,575745
+2023-02,23,Construction,7892168,7926751
+2023-02,31-33,Manufacturing,12650809,12691256
+2023-02,42,Wholesale Trade,5988457,6006753
+2023-02,44-45,Retail Trade,15509053,15581895
+2023-02,48-49,Transportation and Warehousing,6684492,6702328
+2023-02,51,Information,2981045,2986169
+2023-02,52-53,Financial Activities,9009270,9033084
+2023-02,54-56,Professional and Business Services,22026442,22059460
+2023-02,61,Educational Services,3907138,3868446
+2023-02,62,Health Care and Social Assistance,22069381,22107208
+2023-02,71-72,Leisure and Hospitality,16446135,16588899
+2023-02,81,Other Services (except Public Administration),5784567,5799364
+2023-02,92,Public Administration,22813687,22830099
+2023-02,99,Unclassified,346265,347425
+2023-03,11,"Agriculture, Forestry, Fishing and Hunting",211745,213045
+2023-03,21,"Mining, Quarrying, and Oil and Gas Extraction",620845,622356
+2023-03,22,Utilities,576582,577634
+2023-03,23,Construction,7913594,7942888
+2023-03,31-33,Manufacturing,12661714,12696366
+2023-03,42,Wholesale Trade,5997628,6014020
+2023-03,44-45,Retail Trade,15514950,15583569
+2023-03,48-49,Transportation and Warehousing,6685741,6704029
+2023-03,51,Information,2974956,2979105
+2023-03,52-53,Financial Activities,9018544,9039798
+2023-03,54-56,Professional and Business Services,22060845,22092088
+2023-03,61,Educational Services,3915721,3879565
+2023-03,62,Health Care and Social Assistance,22121351,22155434
+2023-03,71-72,Leisure and Hospitality,16514949,16611459
+2023-03,81,Other Services (except Public Administration),5801615,5811945
+2023-03,92,Public Administration,22845566,22876753
+2023-03,99,Unclassified,346698,347629
+2023-04,11,"Agriculture, Forestry, Fishing and Hunting",212266,213125
+2023-04,21,"Mining, Quarrying, and Oil and Gas Extraction",621032,622728
+2023-04,22,Utilities,577996,579165
+2023-04,23,Construction,7928846,7955838
+2023-04,31-33,Manufacturing,12661959,12701548
+2023-04,42,Wholesale Trade,6002556,6019389
+2023-04,44-45,Retail Trade,15503024,15573116
+2023-04,48-49,Transportation and Warehousing,6681659,6702432
+2023-04,51,Information,2964906,2971811
+2023-04,52-53,Financial Activities,9019008,9047654
+2023-04,54-56,Professional and Business Services,22059568,22114048
+2023-04,61,Educational Services,3916877,3889462
+2023-04,62,Health Care and Social Assistance,22141589,22195342
+2023-04,71-72,Leisure and Hospitality,16572511,16636594
+2023-04,81,Other Services (except Public Administration),5811912,5822067
+2023-04,92,Public Administration,22868576,22902833
+2023-04,99,Unclassified,347502,348156
+2023-05,11,"Agriculture, Forestry, Fishing and Hunting",214369,213439
+2023-05,21,"Mining, Quarrying, and Oil and Gas Extraction",623439,623950
+2023-05,22,Utilities,581771,581842
+2023-05,23,Construction,7987750,7977203
+2023-05,31-33,Manufacturing,12715844,12718796
+2023-05,42,Wholesale Trade,6027892,6028710
+2023-05,44-45,Retail Trade,15553099,15574490
+2023-05,48-49,Transportation and Warehousing,6693911,6704654
+2023-05,51,Information,2964607,2968111
+2023-05,52-53,Financial Activities,9050142,9061975
+2023-05,54-56,Professional and Business Services,22155020,22160205
+2023-05,61,Educational Services,3877602,3900066
+2023-05,62,Health Care and Social Assistance,22250330,22259193
+2023-05,71-72,Leisure and Hospitality,16763985,16669501
+2023-05,81,Other Services (except Public Administration),5840883,5836717
+2023-05,92,Public Administration,22953059,22949351
+2023-05,99,Unclassified,349665,349051
+2023-06,11,"Agriculture, Forestry, Fishing and Hunting",215507,213338
+2023-06,21,"Mining, Quarrying, and Oil and Gas Extraction",625409,624364
+2023-06,22,Utilities,584927,583689
+2023-06,23,Construction,8031069,7990626
+2023-06,31-33,Manufacturing,12758564,12727378
+2023-06,42,Wholesale Trade,6047607,6034484
+2023-06,44-45,Retail Trade,15601612,15575201
+2023-06,48-49,Transportation and Warehousing,6703789,6701643
+2023-06,51,Information,2961748,2961853
+2023-06,52-53,Financial Activities,9087003,9069363
+2023-06,54-56,Professional and Business Services,22220743,22189795
+2023-06,61,Educational Services,3789583,3909713
+2023-06,62,Health Care and Social Assistance,22345125,22310655
+2023-06,71-72,Leisure and Hospitality,16883203,16726086
+2023-06,81,Other Services (except Public Administration),5858878,5849461
+2023-06,92,Public Administration,22953961,22979014
+2023-06,99,Unclassified,351076,350061
+2023-07,11,"Agriculture, Forestry, Fishing and Hunting",215448,213292
+2023-07,21,"Mining, Quarrying, and Oil and Gas Extraction",625743,624287
+2023-07,22,Utilities,586777,585587
+2023-07,23,Construction,8048270,8006303
+2023-07,31-33,Manufacturing,12772983,12732914
+2023-07,42,Wholesale Trade,6056495,6042597
+2023-07,44-45,Retail Trade,15604987,15569722
+2023-07,48-49,Transportation and Warehousing,6701558,6697256
+2023-07,51,Information,2955742,2954198
+2023-07,52-53,Financial Activities,9103787,9075830
+2023-07,54-56,Professional and Business Services,22240247,22211099
+2023-07,61,Educational Services,3773556,3919551
+2023-07,62,Health Care and Social Assistance,22402831,22363185
+2023-07,71-72,Leisure and Hospitality,16905560,16740169
+2023-07,81,Other Services (except Public Administration),5867036,5860558
+2023-07,92,Public Administration,22945761,23024508
+2023-07,99,Unclassified,351790,351204
+2023-08,11,"Agriculture, Forestry, Fishing and Hunting",215248,213249
+2023-08,21,"Mining, Quarrying, and Oil and Gas Extraction",626415,624256
+2023-08,22,Utilities,588048,586771
+2023-08,23,Construction,8064820,8022356
+2023-08,31-33,Manufacturing,12782032,12737585
+2023-08,42,Wholesale Trade,6067106,6046664
+2023-08,44-45,Retail Trade,15604437,15552497
+2023-08,48-49,Transportation and Warehousing,6689695,6678601
+2023-08,51,Information,2954577,2947986
+2023-08,52-53,Financial Activities,9110442,9080672
+2023-08,54-56,Professional and Business Services,22266674,22229919
+2023-08,61,Educational Services,3930860,3930582
+2023-08,62,Health Care and Social Assistance,22459326,22405545
+2023-08,71-72,Leisure and Hospitality,16920893,16741410
+2023-08,81,Other Services (except Public Administration),5894087,5871071
+2023-08,92,Public Administration,23140836,23071653
+2023-08,99,Unclassified,353914,352282
+2023-09,11,"Agriculture, Forestry, Fishing and Hunting",213543,213357
+2023-09,21,"Mining, Quarrying, and Oil and Gas Extraction",625205,624413
+2023-09,22,Utilities,588006,587497
+2023-09,23,Construction,8050747,8038715
+2023-09,31-33,Manufacturing,12747069,12737246
+2023-09,42,Wholesale Trade,6060370,6053289
+2023-09,44-45,Retail Trade,15522159,15541884
+2023-09,48-49,Transportation and Warehousing,6672377,6676664
+2023-09,51,Information,2945594,2942096
+2023-09,52-53,Financial Activities,9092883,9082118
+2023-09,54-56,Professional and Business Services,22254874,22241553
+2023-09,61,Educational Services,3968227,3939074
+2023-09,62,Health Care and Social Assistance,22448259,22441403
+2023-09,71-72,Leisure and Hospitality,16731342,16747531
+2023-09,81,Other Services (except Public Administration),5880899,5879935
+2023-09,92,Public Administration,23137399,23103460
+2023-09,99,Unclassified,353162,352765
+2023-10,11,"Agriculture, Forestry, Fishing and Hunting",213479,213632
+2023-10,21,"Mining, Quarrying, and Oil and Gas Extraction",625424,624767
+2023-10,22,Utilities,588943,588360
+2023-10,23,Construction,8062045,8059039
+2023-10,31-33,Manufacturing,12756302,12746538
+2023-10,42,Wholesale Trade,6069804,6062064
+2023-10,44-45,Retail Trade,15556630,15535020
+2023-10,48-49,Transportation and Warehousing,6683872,6677826
+2023-10,51,Information,2943170,2938630
+2023-10,52-53,Financial Activities,9098853,9087457
+2023-10,54-56,Professional and Business Services,22292626,22265602
+2023-10,61,Educational Services,3986418,3948553
+2023-10,62,Health Care and Social Assistance,22507967,22490120
+2023-10,71-72,Leisure and Hospitality,16720808,16763187
+2023-10,81,Other Services (except Public Administration),5893861,5890986
+2023-10,92,Public Administration,23177446,23138785
+2023-10,99,Unclassified,353654,353503
+2023-11,11,"Agriculture, Forestry, Fishing and Hunting",212962,213643
+2023-11,21,"Mining, Quarrying, and Oil and Gas Extraction",624920,624810
+2023-11,22,Utilities,589286,589275
+2023-11,23,Construction,8064273,8074687
+2023-11,31-33,Manufacturing,12757066,12750522
+2023-11,42,Wholesale Trade,6070635,6066744
+2023-11,44-45,Retail Trade,15589522,15531453
+2023-11,48-49,Transportation and Warehousing,6694796,6674657
+2023-11,51,Information,2936405,2933973
+2023-11,52-53,Financial Activities,9093972,9089309
+2023-11,54-56,Professional and Business Services,22294255,22287164
+2023-11,61,Educational Services,3994867,3956681
+2023-11,62,Health Care and Social Assistance,22531630,22530398
+2023-11,71-72,Leisure and Hospitality,16719804,16780999
+2023-11,81,Other Services (except Public Administration),5902928,5903534
+2023-11,92,Public Administration,23200911,23184467
+2023-11,99,Unclassified,354308,354740
+2023-12,11,"Agriculture, Forestry, Fishing and Hunting",212333,213631
+2023-12,21,"Mining, Quarrying, and Oil and Gas Extraction",624256,624848
+2023-12,22,Utilities,588696,589629
+2023-12,23,Construction,8056962,8086968
+2023-12,31-33,Manufacturing,12738303,12755351
+2023-12,42,Wholesale Trade,6061848,6071239
+2023-12,44-45,Retail Trade,15573866,15533843
+2023-12,48-49,Transportation and Warehousing,6688061,6673814
+2023-12,51,Information,2924602,2928176
+2023-12,52-53,Financial Activities,9077981,9090831
+2023-12,54-56,Professional and Business Services,22271334,22310080
+2023-12,61,Educational Services,3994693,3965463
+2023-12,62,Health Care and Social Assistance,22540240,22562868
+2023-12,71-72,Leisure and Hospitality,16715118,16796620
+2023-12,81,Other Services (except Public Administration),5902812,5913120
+2023-12,92,Public Administration,23220214,23223082
+2023-12,99,Unclassified,354854,355634
+2024-01,11,"Agriculture, Forestry, Fishing and Hunting",212199,213553
+2024-01,21,"Mining, Quarrying, and Oil and Gas Extraction",625045,625864
+2024-01,22,Utilities,589883,590185
+2024-01,23,Construction,8084132,8104298
+2024-01,31-33,Manufacturing,12748716,12758886
+2024-01,42,Wholesale Trade,6070174,6076599
+2024-01,44-45,Retail Trade,15524208,15526294
+2024-01,48-49,Transportation and Warehousing,6681227,6673090
+2024-01,51,Information,2924522,2921021
+2024-01,52-53,Financial Activities,9089388,9094247
+2024-01,54-56,Professional and Business Services,22342559,22330134
+2024-01,61,Educational Services,4019487,3974927
+2024-01,62,Health Care and Social Assistance,22591694,22595432
+2024-01,71-72,Leisure and Hospitality,16700529,16799262
+2024-01,81,Other Services (except Public Administration),5919599,5922764
+2024-01,92,Public Administration,23285022,23266050
+2024-01,99,Unclassified,356834,357439
+2024-02,11,"Agriculture, Forestry, Fishing and Hunting",211814,213494
+2024-02,21,"Mining, Quarrying, and Oil and Gas Extraction",624054,625464
+2024-02,22,Utilities,589708,590930
+2024-02,23,Construction,8086924,8119057
+2024-02,31-33,Manufacturing,12724495,12761832
+2024-02,42,Wholesale Trade,6064888,6081451
+2024-02,44-45,Retail Trade,15465369,15530071
+2024-02,48-49,Transportation and Warehousing,6661804,6677800
+2024-02,51,Information,2912376,2917120
+2024-02,52-53,Financial Activities,9076535,9099616
+2024-02,54-56,Professional and Business Services,22323530,22353095
+2024-02,61,Educational Services,4021700,3983750
+2024-02,62,Health Care and Social Assistance,22595682,22630070
+2024-02,71-72,Leisure and Hospitality,16681223,16812823
+2024-02,81,Other Services (except Public Administration),5919340,5932007
+2024-02,92,Public Administration,23287321,23300120
+2024-02,99,Unclassified,357668,358720
+2024-03,11,"Agriculture, Forestry, Fishing and Hunting",212204,213359
+2024-03,21,"Mining, Quarrying, and Oil and Gas Extraction",623671,624891
+2024-03,22,Utilities,590016,591030
+2024-03,23,Construction,8102655,8129976
+2024-03,31-33,Manufacturing,12725914,12757991
+2024-03,42,Wholesale Trade,6068581,6083253
+2024-03,44-45,Retail Trade,15464063,15524434
+2024-03,48-49,Transportation and Warehousing,6656606,6673200
+2024-03,51,Information,2909016,2912538
+2024-03,52-53,Financial Activities,9081768,9102234
+2024-03,54-56,Professional and Business Services,22339743,22367534
+2024-03,61,Educational Services,4027952,3989737
+2024-03,62,Health Care and Social Assistance,22628173,22658228
+2024-03,71-72,Leisure and Hospitality,16723096,16811667
+2024-03,81,Other Services (except Public Administration),5931355,5939120
+2024-03,92,Public Administration,23311596,23343704
+2024-03,99,Unclassified,358747,359569
+2024-04,11,"Agriculture, Forestry, Fishing and Hunting",212631,213393
+2024-04,21,"Mining, Quarrying, and Oil and Gas Extraction",623584,624927
+2024-04,22,Utilities,590267,591448
+2024-04,23,Construction,8123932,8149396
+2024-04,31-33,Manufacturing,12730085,12766408
+2024-04,42,Wholesale Trade,6073788,6088799
+2024-04,44-45,Retail Trade,15465704,15525554
+2024-04,48-49,Transportation and Warehousing,6655762,6674152
+2024-04,51,Information,2907491,2913691
+2024-04,52-53,Financial Activities,9090246,9118128
+2024-04,54-56,Professional and Business Services,22352439,22402297
+2024-04,61,Educational Services,4029972,3998129
+2024-04,62,Health Care and Social Assistance,22653958,22701460
+2024-04,71-72,Leisure and Hospitality,16761323,16817014
+2024-04,81,Other Services (except Public Administration),5942223,5949044
+2024-04,92,Public Administration,23333251,23365295
+2024-04,99,Unclassified,360132,360667
+2024-05,11,"Agriculture, Forestry, Fishing and Hunting",214204,213314
+2024-05,21,"Mining, Quarrying, and Oil and Gas Extraction",624150,624448
+2024-05,22,Utilities,592198,592270
+2024-05,23,Construction,8173141,8163369
+2024-05,31-33,Manufacturing,12755243,12757864
+2024-05,42,Wholesale Trade,6092865,6093233
+2024-05,44-45,Retail Trade,15510832,15525243
+2024-05,48-49,Transportation and Warehousing,6665171,6673814
+2024-05,51,Information,2908697,2911770
+2024-05,52-53,Financial Activities,9115815,9128340
+2024-05,54-56,Professional and Business Services,22419337,22422986
+2024-05,61,Educational Services,3983397,4000289
+2024-05,62,Health Care and Social Assistance,22721749,22728046
+2024-05,71-72,Leisure and Hospitality,16908463,16813341
+2024-05,81,Other Services (except Public Administration),5959703,5954863
+2024-05,92,Public Administration,23390020,23383323
+2024-05,99,Unclassified,362665,361968
+2024-06,11,"Agriculture, Forestry, Fishing and Hunting",215611,213614
+2024-06,21,"Mining, Quarrying, and Oil and Gas Extraction",625269,624187
+2024-06,22,Utilities,593900,592664
+2024-06,23,Construction,8215126,8177009
+2024-06,31-33,Manufacturing,12779560,12750663
+2024-06,42,Wholesale Trade,6108451,6096090
+2024-06,44-45,Retail Trade,15547869,15520518
+2024-06,48-49,Transportation and Warehousing,6677009,6674467
+2024-06,51,Information,2908760,2908715
+2024-06,52-53,Financial Activities,9158182,9141105
+2024-06,54-56,Professional and Business Services,22474156,22444369
+2024-06,61,Educational Services,3888098,4004889
+2024-06,62,Health Care and Social Assistance,22778843,22745040
+2024-06,71-72,Leisure and Hospitality,16980633,16831277
+2024-06,81,Other Services (except Public Administration),5967004,5960024
+2024-06,92,Public Administration,23383071,23403792
+2024-06,99,Unclassified,363944,363002
+2024-07,11,"Agriculture, Forestry, Fishing and Hunting",215854,213853
+2024-07,21,"Mining, Quarrying, and Oil and Gas Extraction",625491,624109
+2024-07,22,Utilities,594627,593433
+2024-07,23,Construction,8234239,8194474
+2024-07,31-33,Manufacturing,12790002,12752249
+2024-07,42,Wholesale Trade,6113956,6101185
+2024-07,44-45,Retail Trade,15553164,15516587
+2024-07,48-49,Transportation and Warehousing,6678934,6674161
+2024-07,51,Information,2910735,2909007
+2024-07,52-53,Financial Activities,9184971,9156753
+2024-07,54-56,Professional and Business Services,22503875,22476001
+2024-07,61,Educational Services,3870454,4011544
+2024-07,62,Health Care and Social Assistance,22820316,22783017
+2024-07,71-72,Leisure and Hospitality,16985255,16827457
+2024-07,81,Other Services (except Public Administration),5972660,5968830
+2024-07,92,Public Administration,23360391,23429804
+2024-07,99,Unclassified,365392,364870
+2024-08,11,"Agriculture, Forestry, Fishing and Hunting",215419,213590
+2024-08,21,"Mining, Quarrying, and Oil and Gas Extraction",625437,623642
+2024-08,22,Utilities,595081,593847
+2024-08,23,Construction,8244129,8203977
+2024-08,31-33,Manufacturing,12787216,12746674
+2024-08,42,Wholesale Trade,6115435,6097231
+2024-08,44-45,Retail Trade,15554424,15506280
+2024-08,48-49,Transportation and Warehousing,6679722,6669135
+2024-08,51,Information,2912256,2906371
+2024-08,52-53,Financial Activities,9188678,9159897
+2024-08,54-56,Professional and Business Services,22519238,22487174
+2024-08,61,Educational Services,4014770,4018300
+2024-08,62,Health Care and Social Assistance,22846285,22799738
+2024-08,71-72,Leisure and Hospitality,16987365,16821333
+2024-08,81,Other Services (except Public Administration),5992709,5972892
+2024-08,92,Public Administration,23516199,23452081
+2024-08,99,Unclassified,366912,365373
+2024-09,11,"Agriculture, Forestry, Fishing and Hunting",213639,213523
+2024-09,21,"Mining, Quarrying, and Oil and Gas Extraction",623660,623072
+2024-09,22,Utilities,594992,594533
+2024-09,23,Construction,8224718,8214168
+2024-09,31-33,Manufacturing,12752632,12744525
+2024-09,42,Wholesale Trade,6099889,6094341
+2024-09,44-45,Retail Trade,15466200,15486584
+2024-09,48-49,Transportation and Warehousing,6658561,6662703
+2024-09,51,Information,2907614,2904445
+2024-09,52-53,Financial Activities,9177697,9166433
+2024-09,54-56,Professional and Business Services,22514690,22503506
+2024-09,61,Educational Services,4046014,4022584
+2024-09,62,Health Care and Social Assistance,22830626,22826703
+2024-09,71-72,Leisure and Hospitality,16789146,16813404
+2024-09,81,Other Services (except Public Administration),5978624,5979202
+2024-09,92,Public Administration,23502973,23476024
+2024-09,99,Unclassified,365888,365576
+2024-10,11,"Agriculture, Forestry, Fishing and Hunting",213383,213607
+2024-10,21,"Mining, Quarrying, and Oil and Gas Extraction",623011,622537
+2024-10,22,Utilities,595694,595185
+2024-10,23,Construction,8227998,8225081
+2024-10,31-33,Manufacturing,12745541,12736687
+2024-10,42,Wholesale Trade,6099806,6093484
+2024-10,44-45,Retail Trade,15494388,15481135
+2024-10,48-49,Transportation and Warehousing,6661976,6657048
+2024-10,51,Information,2905573,2901716
+2024-10,52-53,Financial Activities,9185066,9173380
+2024-10,54-56,Professional and Business Services,22540572,22516360
+2024-10,61,Educational Services,4057838,4024860
+2024-10,62,Health Care and Social Assistance,22862678,22848197
+2024-10,71-72,Leisure and Hospitality,16770150,16817523
+2024-10,81,Other Services (except Public Administration),5983999,5982440
+2024-10,92,Public Administration,23526502,23492316
+2024-10,99,Unclassified,366038,365931
+2024-11,11,"Agriculture, Forestry, Fishing and Hunting",212770,213418
+2024-11,21,"Mining, Quarrying, and Oil and Gas Extraction",621799,621764
+2024-11,22,Utilities,595766,595808
+2024-11,23,Construction,8223276,8233276
+2024-11,31-33,Manufacturing,12734082,12728566
+2024-11,42,Wholesale Trade,6096486,6093335
+2024-11,44-45,Retail Trade,15519687,15473972
+2024-11,48-49,Transportation and Warehousing,6669593,6651674
+2024-11,51,Information,2900354,2898543
+2024-11,52-53,Financial Activities,9183185,9178367
+2024-11,54-56,Professional and Business Services,22533356,22527970
+2024-11,61,Educational Services,4062670,4027926
+2024-11,62,Health Care and Social Assistance,22872280,22871033
+2024-11,71-72,Leisure and Hospitality,16763420,16824185
+2024-11,81,Other Services (except Public Administration),5986244,5986659
+2024-11,92,Public Administration,23534919,23521174
+2024-11,99,Unclassified,366474,366940
+2024-12,11,"Agriculture, Forestry, Fishing and Hunting",211901,213020
+2024-12,21,"Mining, Quarrying, and Oil and Gas Extraction",620558,621401
+2024-12,22,Utilities,595512,596397
+2024-12,23,Construction,8215997,8242736
+2024-12,31-33,Manufacturing,12707009,12720008
+2024-12,42,Wholesale Trade,6086257,6093644
+2024-12,44-45,Retail Trade,15503169,15469389
+2024-12,48-49,Transportation and Warehousing,6660347,6647900
+2024-12,51,Information,2892579,2895143
+2024-12,52-53,Financial Activities,9173577,9184737
+2024-12,54-56,Professional and Business Services,22506336,22539615
+2024-12,61,Educational Services,4061226,4031684
+2024-12,62,Health Care and Social Assistance,22878780,22896386
+2024-12,71-72,Leisure and Hospitality,16753868,16826150
+2024-12,81,Other Services (except Public Administration),5977750,5985583
+2024-12,92,Public Administration,23540217,23541771
+2024-12,99,Unclassified,366749,367524
+2025-01,11,"Agriculture, Forestry, Fishing and Hunting",211521,212802
+2025-01,21,"Mining, Quarrying, and Oil and Gas Extraction",619854,620647
+2025-01,22,Utilities,596726,596997
+2025-01,23,Construction,8232341,8252823
+2025-01,31-33,Manufacturing,12701514,12713159
+2025-01,42,Wholesale Trade,6084781,6091279
+2025-01,44-45,Retail Trade,15456658,15462903
+2025-01,48-49,Transportation and Warehousing,6646846,6642313
+2025-01,51,Information,2892744,2890228
+2025-01,52-53,Financial Activities,9182821,9190442
+2025-01,54-56,Professional and Business Services,22551821,22544413
+2025-01,61,Educational Services,4074791,4034018
+2025-01,62,Health Care and Social Assistance,22908185,22917303
+2025-01,71-72,Leisure and Hospitality,16727059,16822658
+2025-01,81,Other Services (except Public Administration),5982910,5986462
+2025-01,92,Public Administration,23571852,23557012
+2025-01,99,Unclassified,367679,368319
+2025-02,11,"Agriculture, Forestry, Fishing and Hunting",211069,212567
+2025-02,21,"Mining, Quarrying, and Oil and Gas Extraction",619149,620310
+2025-02,22,Utilities,596580,597718
+2025-02,23,Construction,8230538,8259872
+2025-02,31-33,Manufacturing,12670347,12704236
+2025-02,42,Wholesale Trade,6072621,6087233
+2025-02,44-45,Retail Trade,15400712,15457200
+2025-02,48-49,Transportation and Warehousing,6623546,6637583
+2025-02,51,Information,2883164,2887629
+2025-02,52-53,Financial Activities,9172240,9194673
+2025-02,54-56,Professional and Business Services,22523815,22549818
+2025-02,61,Educational Services,4073821,4036449
+2025-02,62,Health Care and Social Assistance,22904271,22934657
+2025-02,71-72,Leisure and Hospitality,16701196,16819432
+2025-02,81,Other Services (except Public Administration),5975631,5985839
+2025-02,92,Public Administration,23546922,23555435
+2025-02,99,Unclassified,368174,369100
+2025-03,11,"Agriculture, Forestry, Fishing and Hunting",211322,212324
+2025-03,21,"Mining, Quarrying, and Oil and Gas Extraction",618495,619412
+2025-03,22,Utilities,597513,598480
+2025-03,23,Construction,8244752,8269897
+2025-03,31-33,Manufacturing,12671436,12700651
+2025-03,42,Wholesale Trade,6072807,6085562
+2025-03,44-45,Retail Trade,15398335,15450516
+2025-03,48-49,Transportation and Warehousing,6617570,6632374
+2025-03,51,Information,2881899,2884865
+2025-03,52-53,Financial Activities,9180714,9200529
+2025-03,54-56,Professional and Business Services,22534794,22559038
+2025-03,61,Educational Services,4077359,4037297
+2025-03,62,Health Care and Social Assistance,22928368,22953976
+2025-03,71-72,Leisure and Hospitality,16736140,16815509
+2025-03,81,Other Services (except Public Administration),5981037,5985983
+2025-03,92,Public Administration,23537978,23571002
+2025-03,99,Unclassified,368599,369289
+2025-04,11,"Agriculture, Forestry, Fishing and Hunting",211360,212014
+2025-04,21,"Mining, Quarrying, and Oil and Gas Extraction",617072,618059
+2025-04,22,Utilities,597956,599149
+2025-04,23,Construction,8253049,8276711
+2025-04,31-33,Manufacturing,12662766,12695337
+2025-04,42,Wholesale Trade,6070925,6083822
+2025-04,44-45,Retail Trade,15393634,15443338
+2025-04,48-49,Transportation and Warehousing,6609542,6625447
+2025-04,51,Information,2878499,2884047
+2025-04,52-53,Financial Activities,9179883,9207048
+2025-04,54-56,Professional and Business Services,22521709,22566399
+2025-04,61,Educational Services,4074919,4038103
+2025-04,62,Health Care and Social Assistance,22932397,22972714
+2025-04,71-72,Leisure and Hospitality,16767194,16813661
+2025-04,81,Other Services (except Public Administration),5983031,5986217
+2025-04,92,Public Administration,23524171,23553819
+2025-04,99,Unclassified,369202,369591
+2025-05,11,"Agriculture, Forestry, Fishing and Hunting",212439,211604
+2025-05,21,"Mining, Quarrying, and Oil and Gas Extraction",617239,617327
+2025-05,22,Utilities,599750,599818
+2025-05,23,Construction,8292780,8283936
+2025-05,31-33,Manufacturing,12683283,12685601
+2025-05,42,Wholesale Trade,6081330,6081202
+2025-05,44-45,Retail Trade,15429926,15437453
+2025-05,48-49,Transportation and Warehousing,6612486,6618906
+2025-05,51,Information,2878283,2880924
+2025-05,52-53,Financial Activities,9197482,9210739
+2025-05,54-56,Professional and Business Services,22558576,22560627
+2025-05,61,Educational Services,4023727,4034723
+2025-05,62,Health Care and Social Assistance,22980508,22984085
+2025-05,71-72,Leisure and Hospitality,16904064,16809655
+2025-05,81,Other Services (except Public Administration),5988818,5983341
+2025-05,92,Public Administration,23530713,23521221
+2025-05,99,Unclassified,370585,369803
+2025-06,11,"Agriculture, Forestry, Fishing and Hunting",213131,211335
+2025-06,21,"Mining, Quarrying, and Oil and Gas Extraction",616988,615893
+2025-06,22,Utilities,601377,600144
+2025-06,23,Construction,8326119,8290787
+2025-06,31-33,Manufacturing,12705547,12679247
+2025-06,42,Wholesale Trade,6088722,6077314
+2025-06,44-45,Retail Trade,15457184,15429101
+2025-06,48-49,Transportation and Warehousing,6615628,6612670
+2025-06,51,Information,2878214,2878013
+2025-06,52-53,Financial Activities,9230133,9213668
+2025-06,54-56,Professional and Business Services,22585295,22556918
+2025-06,61,Educational Services,3919126,4030734
+2025-06,62,Health Care and Social Assistance,23030831,22998318
+2025-06,71-72,Leisure and Hospitality,16955689,16814758
+2025-06,81,Other Services (except Public Administration),5983649,5979375
+2025-06,92,Public Administration,23467388,23483404
+2025-06,99,Unclassified,371176,370338
+2025-07,11,"Agriculture, Forestry, Fishing and Hunting",212945,211132
+2025-07,21,"Mining, Quarrying, and Oil and Gas Extraction",616097,614796
+2025-07,22,Utilities,602117,600918
+2025-07,23,Construction,8334577,8297508
+2025-07,31-33,Manufacturing,12707716,12672599
+2025-07,42,Wholesale Trade,6089496,6078045
+2025-07,44-45,Retail Trade,15457810,15420226
+2025-07,48-49,Transportation and Warehousing,6611113,6605896
+2025-07,51,Information,2876791,2874859
+2025-07,52-53,Financial Activities,9246484,9218067
+2025-07,54-56,Professional and Business Services,22588479,22562096
+2025-07,61,Educational Services,3896846,4030472
+2025-07,62,Health Care and Social Assistance,23047896,23013504
+2025-07,71-72,Leisure and Hospitality,16953941,16805335
+2025-07,81,Other Services (except Public Administration),5980216,5979273
+2025-07,92,Public Administration,23406972,23465921
+2025-07,99,Unclassified,371399,370964
+2025-08,11,"Agriculture, Forestry, Fishing and Hunting",212554,210923
+2025-08,21,"Mining, Quarrying, and Oil and Gas Extraction",614581,613179
+2025-08,22,Utilities,602586,601398
+2025-08,23,Construction,8339181,8301856
+2025-08,31-33,Manufacturing,12701329,12665035
+2025-08,42,Wholesale Trade,6091043,6075371
+2025-08,44-45,Retail Trade,15457497,15413391
+2025-08,48-49,Transportation and Warehousing,6608104,6598156
+2025-08,51,Information,2877947,2872738
+2025-08,52-53,Financial Activities,9249174,9221481
+2025-08,54-56,Professional and Business Services,22591718,22564655
+2025-08,61,Educational Services,4018598,4026379
+2025-08,62,Health Care and Social Assistance,23061899,23023446
+2025-08,71-72,Leisure and Hospitality,16948364,16797353
+2025-08,81,Other Services (except Public Administration),5995982,5979900
+2025-08,92,Public Administration,23509467,23451678
+2025-08,99,Unclassified,372925,371524
+2025-09,11,"Agriculture, Forestry, Fishing and Hunting",210964,210916
+2025-09,21,"Mining, Quarrying, and Oil and Gas Extraction",612566,612186
+2025-09,22,Utilities,602422,602009
+2025-09,23,Construction,8316681,8307710
+2025-09,31-33,Manufacturing,12670514,12664047
+2025-09,42,Wholesale Trade,6077505,6073579
+2025-09,44-45,Retail Trade,15388942,15409779
+2025-09,48-49,Transportation and Warehousing,6589293,6593186
+2025-09,51,Information,2874230,2871397
+2025-09,52-53,Financial Activities,9239189,9227490
+2025-09,54-56,Professional and Business Services,22583013,22574120
+2025-09,61,Educational Services,4040195,4023241
+2025-09,62,Health Care and Social Assistance,23038564,23037862
+2025-09,71-72,Leisure and Hospitality,16754727,16786857
+2025-09,81,Other Services (except Public Administration),5979736,5981960
+2025-09,92,Public Administration,23462868,23443672
+2025-09,99,Unclassified,372143,371934
+2025-10,11,"Agriculture, Forestry, Fishing and Hunting",210402,210693
+2025-10,21,"Mining, Quarrying, and Oil and Gas Extraction",611173,610884
+2025-10,22,Utilities,602657,602220
+2025-10,23,Construction,8316075,8313218
+2025-10,31-33,Manufacturing,12666886,12658875
+2025-10,42,Wholesale Trade,6076060,6071271
+2025-10,44-45,Retail Trade,15410308,15405011
+2025-10,48-49,Transportation and Warehousing,6590020,6586214
+2025-10,51,Information,2872024,2868836
+2025-10,52-53,Financial Activities,9242771,9230761
+2025-10,54-56,Professional and Business Services,22600196,22578952
+2025-10,61,Educational Services,4047671,4020453
+2025-10,62,Health Care and Social Assistance,23061124,23050094
+2025-10,71-72,Leisure and Hospitality,16732325,16784302
+2025-10,81,Other Services (except Public Administration),5982594,5982423
+2025-10,92,Public Administration,23350646,23321421
+2025-10,99,Unclassified,372718,372667
+2025-11,11,"Agriculture, Forestry, Fishing and Hunting",209738,210345
+2025-11,21,"Mining, Quarrying, and Oil and Gas Extraction",610057,610092
+2025-11,22,Utilities,602471,602565
+2025-11,23,Construction,8309641,8319161
+2025-11,31-33,Manufacturing,12657169,12652811
+2025-11,42,Wholesale Trade,6071033,6068719
+2025-11,44-45,Retail Trade,15431718,15397951
+2025-11,48-49,Transportation and Warehousing,6593938,6578321
+2025-11,51,Information,2867234,2866089
+2025-11,52-53,Financial Activities,9237001,9232062
+2025-11,54-56,Professional and Business Services,22584753,22581318
+2025-11,61,Educational Services,4048868,4018133
+2025-11,62,Health Care and Social Assistance,23059693,23058398
+2025-11,71-72,Leisure and Hospitality,16720829,16780716
+2025-11,81,Other Services (except Public Administration),5982187,5982388
+2025-11,92,Public Administration,23338541,23327734
+2025-11,99,Unclassified,372541,373039
+2025-12,11,"Agriculture, Forestry, Fishing and Hunting",209042,209973
+2025-12,21,"Mining, Quarrying, and Oil and Gas Extraction",608715,609778
+2025-12,22,Utilities,602299,603129
+2025-12,23,Construction,8301403,8324615
+2025-12,31-33,Manufacturing,12639245,12648174
+2025-12,42,Wholesale Trade,6062219,6067491
+2025-12,44-45,Retail Trade,15423966,15396432
+2025-12,48-49,Transportation and Warehousing,6584996,6574656
+2025-12,51,Information,2861757,2863272
+2025-12,52-53,Financial Activities,9227216,9236552
+2025-12,54-56,Professional and Business Services,22557935,22585307
+2025-12,61,Educational Services,4045134,4015900
+2025-12,62,Health Care and Social Assistance,23064296,23076512
+2025-12,71-72,Leisure and Hospitality,16716357,16779107
+2025-12,81,Other Services (except Public Administration),5979119,5984247
+2025-12,92,Public Administration,23331782,23331894
+2025-12,99,Unclassified,372809,373571
+2026-01,11,"Agriculture, Forestry, Fishing and Hunting",208766,209959
+2026-01,21,"Mining, Quarrying, and Oil and Gas Extraction",607223,607973
+2026-01,22,Utilities,603275,603513
+2026-01,23,Construction,8310171,8330755
+2026-01,31-33,Manufacturing,12631516,12644528
+2026-01,42,Wholesale Trade,6060013,6066472
+2026-01,44-45,Retail Trade,15381547,15391821
+2026-01,48-49,Transportation and Warehousing,6570411,6569669
+2026-01,51,Information,2860282,2858757
+2026-01,52-53,Financial Activities,9229605,9239895
+2026-01,54-56,Professional and Business Services,22589626,22587325
+2026-01,61,Educational Services,4049426,4013346
+2026-01,62,Health Care and Social Assistance,23080425,23094677
+2026-01,71-72,Leisure and Hospitality,16690628,16782507
+2026-01,81,Other Services (except Public Administration),5980717,5984511
+2026-01,92,Public Administration,23343336,23332561
+2026-01,99,Unclassified,373077,373745
+2026-02,11,"Agriculture, Forestry, Fishing and Hunting",208455,209756
+2026-02,21,"Mining, Quarrying, and Oil and Gas Extraction",605871,606771
+2026-02,22,Utilities,602896,603942
+2026-02,23,Construction,8310710,8336917
+2026-02,31-33,Manufacturing,12608936,12639443
+2026-02,42,Wholesale Trade,6051822,6064421
+2026-02,44-45,Retail Trade,15329764,15378064
+2026-02,48-49,Transportation and Warehousing,6554491,6566455
+2026-02,51,Information,2850982,2855200
+2026-02,52-53,Financial Activities,9218262,9239884
+2026-02,54-56,Professional and Business Services,22570693,22592972
+2026-02,61,Educational Services,4047317,4011284
+2026-02,62,Health Care and Social Assistance,23077149,23103128
+2026-02,71-72,Leisure and Hospitality,16668811,16773095
+2026-02,81,Other Services (except Public Administration),5977017,5984575
+2026-02,92,Public Administration,23313742,23317421
+2026-02,99,Unclassified,373333,374112
+2026-03,11,"Agriculture, Forestry, Fishing and Hunting",208708,209545
+2026-03,21,"Mining, Quarrying, and Oil and Gas Extraction",605471,606088
+2026-03,22,Utilities,603441,604356
+2026-03,23,Construction,8319401,8342121
+2026-03,31-33,Manufacturing,12610118,12636450
+2026-03,42,Wholesale Trade,6052491,6063265
+2026-03,44-45,Retail Trade,15325826,15369946
+2026-03,48-49,Transportation and Warehousing,6550703,6563570
+2026-03,51,Information,2849040,2851461
+2026-03,52-53,Financial Activities,9218522,9237552
+2026-03,54-56,Professional and Business Services,22578838,22599315
+2026-03,61,Educational Services,4049161,4008045
+2026-03,62,Health Care and Social Assistance,23094555,23115384
+2026-03,71-72,Leisure and Hospitality,16704369,16774168
+2026-03,81,Other Services (except Public Administration),5983149,5985151
+2026-03,92,Public Administration,23322514,23356317
+2026-03,99,Unclassified,374348,374889
+2026-04,11,"Agriculture, Forestry, Fishing and Hunting",208812,209353
+2026-04,21,"Mining, Quarrying, and Oil and Gas Extraction",604852,605499
+2026-04,22,Utilities,603524,604726
+2026-04,23,Construction,8325855,8347488
+2026-04,31-33,Manufacturing,12602093,12630852
+2026-04,42,Wholesale Trade,6051422,6062090
+2026-04,44-45,Retail Trade,15323522,15363365
+2026-04,48-49,Transportation and Warehousing,6544185,6557536
+2026-04,51,Information,2843919,2848777
+2026-04,52-53,Financial Activities,9211227,9237446
+2026-04,54-56,Professional and Business Services,22562350,22601340
+2026-04,61,Educational Services,4046010,4004877
+2026-04,62,Health Care and Social Assistance,23094855,23127380
+2026-04,71-72,Leisure and Hospitality,16732745,16769738
+2026-04,81,Other Services (except Public Administration),5987001,5986404
+2026-04,92,Public Administration,23323993,23351029
+2026-04,99,Unclassified,375165,375388
+2026-05,11,"Agriculture, Forestry, Fishing and Hunting",209795,209021
+2026-05,21,"Mining, Quarrying, and Oil and Gas Extraction",604782,604674
+2026-05,22,Utilities,604929,604992
+2026-05,23,Construction,8358125,8350339
+2026-05,31-33,Manufacturing,12621575,12623685
+2026-05,42,Wholesale Trade,6058758,6058118
+2026-05,44-45,Retail Trade,15351398,15352313
+2026-05,48-49,Transportation and Warehousing,6549480,6553594
+2026-05,51,Information,2840539,2842715
+2026-05,52-53,Financial Activities,9220202,9234118
+2026-05,54-56,Professional and Business Services,22599024,22599521
+2026-05,61,Educational Services,3996877,4001743
+2026-05,62,Health Care and Social Assistance,23132769,23133575
+2026-05,71-72,Leisure and Hospitality,16851220,16758306
+2026-05,81,Other Services (except Public Administration),5992510,5986400
+2026-05,92,Public Administration,23350933,23338994
+2026-05,99,Unclassified,376796,375917
+2026-06,11,"Agriculture, Forestry, Fishing and Hunting",210260,208670
+2026-06,21,"Mining, Quarrying, and Oil and Gas Extraction",605306,604215
+2026-06,22,Utilities,606852,605629
+2026-06,23,Construction,8390073,8357802
+2026-06,31-33,Manufacturing,12645997,12622334
+2026-06,42,Wholesale Trade,6067529,6057105
+2026-06,44-45,Retail Trade,15371137,15342636
+2026-06,48-49,Transportation and Warehousing,6548724,6545357
+2026-06,51,Information,2838757,2838393
+2026-06,52-53,Financial Activities,9246722,9231057
+2026-06,54-56,Professional and Business Services,22634664,22607903
+2026-06,61,Educational Services,3893628,3998305
+2026-06,62,Health Care and Social Assistance,23175214,23144492
+2026-06,71-72,Leisure and Hospitality,16887010,16754552
+2026-06,81,Other Services (except Public Administration),5989182,5987737
+2026-06,92,Public Administration,23319159,23330281
+2026-06,99,Unclassified,376805,376078
+2026-07,11,"Agriculture, Forestry, Fishing and Hunting",209989,208353
+2026-07,21,"Mining, Quarrying, and Oil and Gas Extraction",604878,603672
+2026-07,22,Utilities,607173,605965
+2026-07,23,Construction,8398467,8363979
+2026-07,31-33,Manufacturing,12651273,12618415
+2026-07,42,Wholesale Trade,6064348,6054056
+2026-07,44-45,Retail Trade,15377500,15339745
+2026-07,48-49,Transportation and Warehousing,6545772,6540329
+2026-07,51,Information,2835964,2833737
+2026-07,52-53,Financial Activities,9256247,9227711
+2026-07,54-56,Professional and Business Services,22634159,22608893
+2026-07,61,Educational Services,3871191,3995463
+2026-07,62,Health Care and Social Assistance,23184614,23153074
+2026-07,71-72,Leisure and Hospitality,16889655,16750293
+2026-07,81,Other Services (except Public Administration),5985695,5987531
+2026-07,92,Public Administration,23277584,23325614
+2026-07,99,Unclassified,376955,376611
+2026-08,11,"Agriculture, Forestry, Fishing and Hunting",209649,208192
+2026-08,21,"Mining, Quarrying, and Oil and Gas Extraction",604498,603493
+2026-08,22,Utilities,607514,606370
+2026-08,23,Construction,8406007,8371378
+2026-08,31-33,Manufacturing,12649080,12616748
+2026-08,42,Wholesale Trade,6065931,6052644
+2026-08,44-45,Retail Trade,15383247,15344064
+2026-08,48-49,Transportation and Warehousing,6546839,6538052
+2026-08,51,Information,2833341,2828811
+2026-08,52-53,Financial Activities,9256095,9229784
+2026-08,54-56,Professional and Business Services,22637352,22615323
+2026-08,61,Educational Services,3980513,3992962
+2026-08,62,Health Care and Social Assistance,23202839,23172943
+2026-08,71-72,Leisure and Hospitality,16892672,16756135
+2026-08,81,Other Services (except Public Administration),6000707,5988280
+2026-08,92,Public Administration,23403184,23352171
+2026-08,99,Unclassified,377896,376651
+2026-09,11,"Agriculture, Forestry, Fishing and Hunting",207786,207766
+2026-09,21,"Mining, Quarrying, and Oil and Gas Extraction",603044,602858
+2026-09,22,Utilities,607203,606820
+2026-09,23,Construction,8387003,8378996
+2026-09,31-33,Manufacturing,12617687,12612225
+2026-09,42,Wholesale Trade,6054644,6051997
+2026-09,44-45,Retail Trade,15333480,15354721
+2026-09,48-49,Transportation and Warehousing,6531818,6535748
+2026-09,51,Information,2825515,2823027
+2026-09,52-53,Financial Activities,9241514,9229488
+2026-09,54-56,Professional and Business Services,22625139,22618187
+2026-09,61,Educational Services,4000377,3990494
+2026-09,62,Health Care and Social Assistance,23186224,23188473
+2026-09,71-72,Leisure and Hospitality,16738243,16775854
+2026-09,81,Other Services (except Public Administration),5984953,5988454
+2026-09,92,Public Administration,23392723,23381122
+2026-09,99,Unclassified,377365,377254
+2026-10,11,"Agriculture, Forestry, Fishing and Hunting",207007,207315
+2026-10,21,"Mining, Quarrying, and Oil and Gas Extraction",602493,602350
+2026-10,22,Utilities,607766,607379
+2026-10,23,Construction,8387130,8383506
+2026-10,31-33,Manufacturing,12615704,12607719
+2026-10,42,Wholesale Trade,6054228,6050499
+2026-10,44-45,Retail Trade,15355980,15357641
+2026-10,48-49,Transportation and Warehousing,6534822,6532266
+2026-10,51,Information,2820986,2818426
+2026-10,52-53,Financial Activities,9242871,9230473
+2026-10,54-56,Professional and Business Services,22642060,22623001
+2026-10,61,Educational Services,4008416,3987543
+2026-10,62,Health Care and Social Assistance,23213592,23205119
+2026-10,71-72,Leisure and Hospitality,16719008,16772427
+2026-10,81,Other Services (except Public Administration),5989149,5989692
+2026-10,92,Public Administration,23414101,23389091
+2026-10,99,Unclassified,377675,377658
+2026-11,11,"Agriculture, Forestry, Fishing and Hunting",206637,207151
+2026-11,21,"Mining, Quarrying, and Oil and Gas Extraction",601648,601692
+2026-11,22,Utilities,607720,607845
+2026-11,23,Construction,8382118,8390153
+2026-11,31-33,Manufacturing,12609231,12605050
+2026-11,42,Wholesale Trade,6051748,6049614
+2026-11,44-45,Retail Trade,15381395,15357675
+2026-11,48-49,Transportation and Warehousing,6546228,6532735
+2026-11,51,Information,2814388,2813839
+2026-11,52-53,Financial Activities,9237849,9232623
+2026-11,54-56,Professional and Business Services,22629517,22626939
+2026-11,61,Educational Services,4010957,3984448
+2026-11,62,Health Care and Social Assistance,23223464,23220531
+2026-11,71-72,Leisure and Hospitality,16710367,16765549
+2026-11,81,Other Services (except Public Administration),5991035,5990009
+2026-11,92,Public Administration,23424157,23415801
+2026-11,99,Unclassified,377573,378060

@@ -1,0 +1,47 @@
+{
+  "title": "Revelio Public Labor Statistics (RPLS): US and Global Monthly Labor Market Indicators",
+  "upload_type": "dataset",
+  "description": "Monthly release of U.S. and global labor market statistics covering employment, job openings, hiring and attrition, advertised salaries, and WARN mass-layoff notices, published by Revelio Labs under CC-BY-4.0. Includes U.S. national, sector (NAICS), occupation (SOC), and state timeseries alongside harmonized national indicators across more than 170 countries. Interactive reports and full methodology: https://www.reveliolabs.com/public-labor-statistics. Workforce data and products: https://www.reveliolabs.com/data.",
+  "creators": [
+    {
+      "name": "Revelio Labs",
+      "affiliation": "Revelio Labs, Inc."
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Revelio Labs",
+    "Revelio Public Labor Statistics",
+    "RPLS",
+    "labor market",
+    "employment",
+    "job openings",
+    "hiring",
+    "attrition",
+    "advertised salaries",
+    "WARN layoff notices",
+    "macroeconomics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.reveliolabs.com/public-labor-statistics",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.reveliolabs.com/public-labor-statistics/methodology",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/RevelioLabs/revelio-public-labor-statistics",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/RevelioLabs/revelio-public-labor-statistics-global",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
