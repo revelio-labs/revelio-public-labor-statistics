@@ -1,5 +1,6 @@
 # Revelio Public Labor Statistics (RPLS)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24942756.svg)](https://doi.org/10.5281/zenodo.24942756)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Interactive Reports](https://img.shields.io/badge/Interactive_Reports-reveliolabs.com-1c293f)](https://www.reveliolabs.com/public-labor-statistics)
 [![Hugging Face US](https://img.shields.io/badge/Hugging_Face-RPLS_US-ffd21e)](https://huggingface.co/datasets/RevelioLabs/revelio-public-labor-statistics)
@@ -13,6 +14,7 @@ RPLS Global covers more than 170 countries: job postings for 169, and employment
 - **Methodology:** [reveliolabs.com/public-labor-statistics/methodology](https://www.reveliolabs.com/public-labor-statistics/methodology)
 - **Hugging Face (U.S. release):** [RevelioLabs/revelio-public-labor-statistics](https://huggingface.co/datasets/RevelioLabs/revelio-public-labor-statistics)
 - **Hugging Face (Global release):** [RevelioLabs/revelio-public-labor-statistics-global](https://huggingface.co/datasets/RevelioLabs/revelio-public-labor-statistics-global)
+- **Zenodo permanent archive (DOI):** [10.5281/zenodo.24942756](https://doi.org/10.5281/zenodo.24942756)
 - **Official press release:** [PR Newswire](https://www.prnewswire.com/news-releases/revelio-labs-launches-first-ever-global-labor-market-monthly-report-302952348.html)
 - **Workforce data & products:** [reveliolabs.com/data](https://www.reveliolabs.com/data)
 
@@ -149,8 +151,9 @@ This dataset is released under **[Creative Commons Attribution 4.0 International
   author       = {{Revelio Labs}},
   title        = {Revelio Public Labor Statistics (RPLS): US and Global Monthly Labor Market Indicators},
   year         = {2026},
-  publisher    = {Revelio Labs},
-  url          = {https://www.reveliolabs.com/public-labor-statistics}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24942756},
+  url          = {https://doi.org/10.5281/zenodo.24942756}
 }
 ```
 
