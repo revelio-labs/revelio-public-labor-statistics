@@ -30,8 +30,8 @@ Revelio Labs uses advanced data science and statistical modeling to transform pu
 
 ## Latest Releases Included
 
-- **United States (RPLS US):** November 2026 (`2026-11`), released December 3, 2026 (next release: January 7, 2027). Includes 38 CSV tables across 5 report categories.
-- **Global (RPLS Global):** October 2026 (`2026-10`). Includes stacked multi-country panels covering 171 countries.
+- **United States (RPLS US):** November 2026 (`2026-11`). Includes 38 CSV tables across 5 report categories.
+- **Global (RPLS Global):** November 2026 (`2026-11`). Includes stacked multi-country panels covering 171 countries.
 
 ### November 2026 U.S. Release Highlights (`2026-11`)
 
@@ -88,9 +88,9 @@ us_emp <- read_csv(
 
 | Panel File | Countries | Rows | Size (KB) | Contents |
 |---|---:|---:|---:|---|
-| `data/global/global_employment_national.csv` | 67 | 4,690 | 166.9 | National monthly employment series by country |
-| `data/global/global_job_openings_national.csv` | 168 | 7,528 | 287.8 | National monthly job postings by country |
-| `data/global/global_salaries_national.csv` | 69 | 3,028 | 210.8 | National monthly advertised salaries by country |
+| `data/global/global_employment_national.csv` | 67 | 4,757 | 169.3 | National monthly employment series by country |
+| `data/global/global_job_openings_national.csv` | 168 | 7,696 | 293.8 | National monthly job postings by country |
+| `data/global/global_salaries_national.csv` | 68 | 3,050 | 212.1 | National monthly advertised salaries by country |
 | `data/global/country_catalog.csv` | 171 | 171 | 48.3 | Country directory with links to country pages and granular downloads |
 
 ## United States Tables (`data/us/`)
